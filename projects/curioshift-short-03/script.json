@@ -1,0 +1,70 @@
+{
+  "slug": "curioshift-short-03",
+  "title": "Your Brain Loses 10 IQ Points Switching Tabs #shorts",
+  "lang": "en",
+  "voice": {
+    "engine": "kokoro",
+    "voice": "am_michael",
+    "speed": 1.12,
+    "tempo": 1.0
+  },
+  "chapters": [
+    {
+      "id": "a1",
+      "title": "[SHORT_03]",
+      "sentences": [
+        {
+          "shot": "a01_hook",
+          "say": "Stop pretending you can multitask.",
+          "show": "STOP PRETENDING|YOU CAN MULTITASK."
+        },
+        {
+          "shot": "a02_iq_drop",
+          "say": "Switching tabs under alerts drops your working IQ by ten full points.",
+          "show": "TAB SWITCHING DROPS|WORKING IQ -10 PTS."
+        },
+        {
+          "shot": "a03_pingpong",
+          "say": "Your brain cannot run two thoughts together. It just ping-pongs.",
+          "show": "YOUR BRAIN JUST|MENTAL PING-PONGS."
+        },
+        {
+          "shot": "a04_tax",
+          "say": "Every rapid jump forces your mind to reboot, burning forty percent of your output.",
+          "show": "EVERY QUICK SWITCH|BURNS 40% OUTPUT."
+        },
+        {
+          "shot": "a05_stanford",
+          "say": "Stanford tested heavy jugglers and found they scored worst at filtering distractions.",
+          "show": "HEAVY MULTITASKERS|FILTER WORST."
+        },
+        {
+          "shot": "a06_residue",
+          "say": "Worse, Professor Sophie Leroy named the hangover: attention residue.",
+          "show": "THE HIDDEN HANGOVER:|ATTENTION RESIDUE."
+        },
+        {
+          "shot": "a07_twentythree",
+          "say": "Check just one message, and your brain takes twenty-three minutes to recover full depth.",
+          "show": "ONE QUICK MESSAGE =|23 MINUTES LOST."
+        },
+        {
+          "shot": "a08_zeigarnik",
+          "say": "Because open loops trigger a loud mental alarm until you capture the next step.",
+          "show": "OPEN LOOPS TRIGGER|A LOUD BRAIN ALARM."
+        },
+        {
+          "shot": "a09_bookmark",
+          "say": "Before switching tabs, write your exact next physical step on paper in ten seconds.",
+          "show": "WRITE YOUR NEXT STEP|IN 10 SECONDS."
+        },
+        {
+          "shot": "a10_cta",
+          "say": "I unpacked all three residue clearing protocols in the full video right below.",
+          "show": "3 RESIDUE FIXES|FULL VIDEO BELOW"
+        }
+      ]
+    }
+  ]
+}
+

@@ -1,0 +1,58 @@
+{
+ "intro": "The attached image shows the MASCOT and the exact flat 2D vector art style (Kurzgesagt-like editorial infographic on #0F172A navy with warm amber #F59E0B, coral #F43F5E, soft teal #2DD4BF). We will generate 24 separate illustration assets for ONE animated explainer video about how cheap dopamine hijacks the brain. Each message requests exactly ONE image. Keep consistent style, clean geometric shapes, NO TEXT anywhere.",
+ "chat": "https://gemini.google.com/app/a86b06f214e4cda9",
+ "invariants": "STYLE for every image: flat 2D vector illustration, modern minimalist editorial infographic style (like Kurzgesagt), clean geometric shapes, crisp edges, subtle cel-shading, palette: deep navy #0F172A, slate #1E293B, warm amber #F59E0B, coral #F43F5E, off-white #F8FAFC, soft teal #2DD4BF, sky blue #38BDF8.",
+ "refs": [
+  "projects/brain-procrastination-ep01/assets/ref_mascot.png"
+ ],
+ "steps": [
+  [
+   "H1_scroll_trap",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Atmospheric dark navy bedroom desk at midnight: the same minimalist thinker mascot character sits slumped staring hypnotized at a glowing smartphone while floating coral short-video play cards swirl around his head; an untouched warm amber textbook sits in shadow on the side. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H3_seesaw_crash",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Dramatic studio lighting on deep navy #0F172A: a giant balanced golden seesaw beam; the left pan is weighed down heavily by a glowing smartphone, candy donut, and red alert bells while three tiny cute coral gremlin figures push down hard on the right pan. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H5_reset_protocol",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Three-panel clean editorial infographic divided subtly on deep navy #0F172A: left panel shows a calm sunlit morning desk with a coffee mug and closed book; center panel shows a spinning golden coin above an hourglass; right panel shows a peaceful thinker looking out a window as bright ideas float up. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "T1_thumb_seesaw",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). YouTube thumbnail focal illustration on solid dark navy #0F172A: giant cut-open human head silhouette containing a glowing golden seesaw steeply tilted down by glowing coral notification bells and short-video play icons, launching a tiny rational suit-wearing brain planner upward into shadow, clean empty negative space on top left. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "T3_thumb_battery",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). YouTube thumbnail focal illustration on solid dark navy #0F172A: dramatic high-contrast close-up of a cracked almost-empty glowing red glass battery cylinder connected to a tilted flask spilling glowing neon-coral drops while a warm golden book gleams untouched in the right corner, clean empty negative space on top left. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "O61_thermostat",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A sleek round wall thermostat dial with a clean navy frame and a warm glowing amber-to-coral curved arc gauge (no numbers or letters). Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O63_battery_full",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. An upright sleek transparent glass battery cylinder charged 100 percent full with bright glowing golden amber and teal energy bars. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O65_ice_tub",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A minimalist round wooden cold-plunge tub filled with clear icy blue water, crisp ice cubes, and cool soft teal mist rising gently. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O67_donut_sugar",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A round frosted doughnut with shiny pink glaze and bright coral-amber sprinkles glowing intensely like candy. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O69_receptor_lock",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A curved blue-slate cell membrane segment with clean glowing teal U-shaped receptor sockets and small floating amber dopamine spheres docking into one socket. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O71_bird_egg",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A small cute blue songbird sitting next to a comically giant bright neon-amber and coral spotted decoy egg beside one tiny speckled real egg. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O73_memory_cubes",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. Three floating glowing translucent sky-blue geometric crystal cubes stacked neatly together with clean crisp edges. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ]
+ ]
+}

@@ -19,7 +19,10 @@ const mode = process.argv[3] || "props";
 const props = { items: tl.items, total: tl.total, tail: 1.5, withAudio: mode === "film", assets, ep: cfg.ep };
 writeFileSync(join(RM, "brain_props.json"), JSON.stringify(props));
 console.log(`props: ${tl.items.length} beats, ${assets.length} assets`);
-const cli = (args) => execFileSync("node", ["node_modules/@remotion/cli/remotion-cli.js", ...args], { cwd: RM, stdio: "inherit" });
+const PORT = process.env.REMOTION_PORT || "3311";
+const CONCURRENCY = process.env.REMOTION_CONCURRENCY || "4";
+const LOG = process.env.REMOTION_LOG || "info";
+const cli = (args) => execFileSync("node", ["node_modules/@remotion/cli/remotion-cli.js", ...args, `--port=${PORT}`], { cwd: RM, stdio: "inherit" });
 if (mode === "stills") {
   mkdirSync(join(ROOT, "out/review"), { recursive: true });
   const only = process.argv[4] ? process.argv[4].split(",").map(Number) : null;
@@ -30,7 +33,7 @@ if (mode === "stills") {
   });
 }
 if (mode === "film")
-  cli(["render", "src/index.ts", "BrainEpisode", join(ROOT, "out", `${slug}.mp4`), "--props=brain_props.json", "--codec=h264", "--crf=18", "--audio-bitrate=320k", "--concurrency=8", "--log=error"]);
+  cli(["render", "src/index.ts", "BrainEpisode", join(ROOT, "out", `${slug}.mp4`), "--props=brain_props.json", "--codec=h264", "--crf=18", "--audio-bitrate=320k", `--concurrency=${CONCURRENCY}`, `--log=${LOG}`]);
 if (mode === "stills") {
   // contact sheets of 9 for quick review (open them and LOOK before the long render)
   execFileSync("python", ["-c", `

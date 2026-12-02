@@ -1,0 +1,42 @@
+{
+ "intro": "The attached image shows the MASCOT and the exact flat 2D vector art style (Kurzgesagt-like editorial infographic on #0F172A navy with warm amber #F59E0B, coral #F43F5E, soft teal #2DD4BF). We will generate 25 separate illustration assets for ONE animated explainer video about The Habit Loop and Basal Ganglia Neuroscience. Each message requests exactly ONE image. Keep consistent style, clean geometric shapes, NO TEXT anywhere.",
+ "chat": "https://gemini.google.com/app/df66a68e013e6bce",
+ "invariants": "STYLE for every image: flat 2D vector illustration, modern minimalist editorial infographic style (like Kurzgesagt), clean geometric shapes, crisp edges, subtle cel-shading, palette: deep navy #0F172A, slate #1E293B, warm amber #F59E0B, coral #F43F5E, off-white #F8FAFC, soft teal #2DD4BF, sky blue #38BDF8.",
+ "refs": [
+  "projects/brain-procrastination-ep01/assets/ref_mascot.png"
+ ],
+ "steps": [
+  [
+   "O118_two_min_sand",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A minimal sleek amber mini sand-timer hourglass with only a tiny pinch of glowing golden sand at the top. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O119_calendar_66",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A crisp minimalist dark-slate wall calendar grid filled with glowing teal checkmark squares and just one tiny coral skip-dot. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O120_charger_plug",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A sleek off-white smartphone charging cable plugged into a glowing amber wall adapter outlet. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O121_cortisol_drop",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A glowing coral warning droplet with tiny jagged stress sparks inside a sleek laboratory glass vial. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O122_cue_chain",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. Three sleek interlocking metallic-slate chain links glowing warmly with amber light at the connection points. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O123_radar_eye",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A glowing teal wide-open minimalist eye icon inspecting a floating coral scroll-feed card with a magnifying lens. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O124_guitar_sketch",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A sleek minimalist wooden-amber acoustic guitar resting cleanly beside a crisp blank sketchbook pad. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O125_plastic_switch",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A chunky industrial toggle switch flipped firmly onto the glowing teal active side with bright amber sparks. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ]
+ ]
+}

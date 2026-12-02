@@ -1,0 +1,58 @@
+{
+ "intro": "The attached image shows the MASCOT and the exact flat 2D vector art style (Kurzgesagt-like editorial infographic on #0F172A navy with warm amber #F59E0B, coral #F43F5E, soft teal #2DD4BF). We will generate 24 separate illustration assets for ONE animated explainer video about how cheap dopamine hijacks the brain. Each message requests exactly ONE image. Keep consistent style, clean geometric shapes, NO TEXT anywhere.",
+ "chat": "https://gemini.google.com/app/b649035e510d967f",
+ "invariants": "STYLE for every image: flat 2D vector illustration, modern minimalist editorial infographic style (like Kurzgesagt), clean geometric shapes, crisp edges, subtle cel-shading, palette: deep navy #0F172A, slate #1E293B, warm amber #F59E0B, coral #F43F5E, off-white #F8FAFC, soft teal #2DD4BF, sky blue #38BDF8.",
+ "refs": [
+  "projects/brain-procrastination-ep01/assets/ref_mascot.png"
+ ],
+ "steps": [
+  [
+   "H2_slot_brain",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Cross-section editorial infographic of a human brain on deep navy #0F172A, filled inside the center with glowing golden gears and an ornate brass slot-machine lever firing bright amber prediction sparks upward. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H4_brain_drain",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Clean overhead perspective of a desk workspace on deep navy #0F172A: a calm thinker works at an open laptop beside a silenced phone lying face-down that emits subtle pulsing coral waves pulling glowing blue memory cubes away from his head. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H6_attention_bridge",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Modern studio desk workspace on deep navy #0F172A: stacked glowing teal and amber work cards tied back by thin stretching coral elastic threads toward an interrupted open laptop window in the background, dramatic depth. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "T2_thumb_slotmachine",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character. Editorial widescreen focal artwork on solid dark navy #0F172A: the friendly charcoal-turtleneck mascot holding a glowing smartphone beside a giant playful golden arcade reel wheel with floating amber lightning stars and clean empty negative space on top left. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "O60_slot_machine",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A minimalist vintage casino slot machine with shiny amber bells visible inside three reel windows and a coral-red lever pulled down, three-quarter front view. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O62_battery_low",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. An upright transparent glass battery cylinder almost completely empty with only a tiny glowing coral-red sliver at the bottom and a subtle crack. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O64_coin_flip",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A shiny circular golden coin frozen mid-spin in the air with crisp bevelled rim and bright amber specular shine (minimalist star/dot symbol, no text). Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O66_running_shoe",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A sleek modern athletic running shoe facing right in teal, navy, and amber accents with subtle motion energy lines. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O68_scroll_feed",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A tall glowing vertical smartphone screen glass panel showing three stacked colorful video-thumbnail tiles and floating coral heart icons (no text). Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O70_gremlin_pain",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A tiny cute mischievous coral-slate little gremlin creature leaning downward with both hands pushing heavily on whatever is below it, full body. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O72_coffee_cup",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A minimalist matte slate ceramic coffee mug filled with warm coffee and soft curling amber-white steam wisps. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O74_notebook_window",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A minimalist open blank paper notebook with a pen resting beside a calm dark-blue window pane with soft moonlight rays. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ]
+ ]
+}

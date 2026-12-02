@@ -1,0 +1,9 @@
+{
+  "ep": "ep06",
+  "audioDir": "short06",
+  "tail": 0.48,
+  "short": true,
+  "ticks": ["s6_03_keys", "s6_08_walk"],
+  "alarms": [["s6_01_hook", 0.5], ["s6_04_grind", 0.55]]
+}
+

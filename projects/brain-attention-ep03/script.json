@@ -1,0 +1,367 @@
+{
+  "slug": "brain-attention-ep03",
+  "title": "The Attention Residue Trap: Why Multitasking Destroys IQ",
+  "lang": "en",
+  "voice": {
+    "engine": "kokoro",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "tempo": 1.12
+  },
+  "note": "CurioShift S1E03 (links from EP02 bridge, leads to EP04 Analysis Paralysis). ~1,490 words targeting 10:15-10:45 at ~143 WPM. c6=[BRIDGE_TRANSITION], c7=[SINGLE_OUTRO].",
+  "chapters": [
+    {
+      "id": "c1",
+      "title": "The 12-Tab Illusion",
+      "sentences": [
+        {
+          "shot": "hook_tabs",
+          "say": "Count the browser tabs open on your computer right now: twelve articles, two chat windows, an inbox, and the single serious document you actually meant to finish.",
+          "show": "12 tabs · 2 chats · 1 deadline"
+        },
+        {
+          "shot": "hook_juggle",
+          "say": "All afternoon, your fingers fly across the keyboard. You answer a quick message, glance at a tab, tweak one slide, and feel heroically productive.",
+          "show": "Busy all day ≠ Real progress"
+        },
+        {
+          "shot": "hook_clock",
+          "say": "Yet when six PM arrives, your brain feels mashed like wet cardboard—and that core project barely crawled forward by two paragraphs.",
+          "show": "6:00 PM · Exhausted · Unfinished"
+        },
+        {
+          "shot": "hook_myth",
+          "say": "Most people blame weak willpower or claim they are terrible at multitasking. Here is the truth: your brain was never built to multitask in the first place.",
+          "show": "Brain CANNOT truly multitask"
+        },
+        {
+          "shot": "hook_cost",
+          "say": "Worse still, cognitive studies show rapid task switching silently drains up to forty percent of your productive power and drops effective focus like losing a night of sleep.",
+          "show": "Up to 40% productivity burned"
+        },
+        {
+          "shot": "hook_residue",
+          "say": "Even after you close the chat window, an invisible piece of your working memory stays trapped inside the previous task—a drag psychologists call Attention Residue.",
+          "show": "ATTENTION RESIDUE · Cognitive Glue"
+        },
+        {
+          "shot": "hook_promise",
+          "say": "Over the next ten minutes, we are going inside your prefrontal cortex to see what tab switching actually costs your brain, and why heavy multitaskers test worst at filtering noise.",
+          "show": "Inside the switch penalty"
+        },
+        {
+          "shot": "hook_loop",
+          "say": "Plus, you will learn three rapid protocols to clear mental residue in seconds—starting with a deceptively tiny trick discovered inside a nineteen twenty-seven memory experiment.",
+          "show": "3 Residue-Clearing Protocols"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "title": "Why Multitasking Is Ping-Pong",
+      "sentences": [
+        {
+          "shot": "bot_serial",
+          "say": "Let us clear up the biggest productivity myth on earth. When you juggle two thinking tasks at once, your brain is not running two parallel engines side by side.",
+          "show": "MYTH: Parallel Brain Processing"
+        },
+        {
+          "shot": "bot_tunnel",
+          "say": "Aside from automatic physical routines like walking while chewing gum, your prefrontal cortex behaves like a narrow single-lane railway bridge.",
+          "show": "Prefrontal Cortex = Single-Lane Track"
+        },
+        {
+          "shot": "bot_pingpong",
+          "say": "Only one conscious problem can cross that bridge at any instant. So called multitasking is actually rapid, exhausting mental ping-pong back and forth.",
+          "show": "REALITY: Rapid Mental Ping-Pong"
+        },
+        {
+          "shot": "rubinstein_2001",
+          "say": "In two thousand one, cognitive psychologists Joshua Rubinstein, Jeffrey Evans, and David Meyer measured what happens inside your brain every single time you flip between two rules.",
+          "show": "Rubinstein, Evans & Meyer (2001)"
+        },
+        {
+          "shot": "two_stages",
+          "say": "They discovered that every switch forces your executive network to pay two hidden time tolls before you can do useful work again.",
+          "show": "2 Hidden Brain Switch Tolls"
+        },
+        {
+          "shot": "goal_shift",
+          "say": "Toll number one is goal shifting: telling your brain to drop writing the report and care about answering that urgent client email instead.",
+          "show": "Toll 1: Goal Shifting (Unload Task A)"
+        },
+        {
+          "shot": "rule_activation",
+          "say": "Toll number two is rule activation: shutting off the mental rules of writing prose and loading a completely different rule set for email triage.",
+          "show": "Toll 2: Rule Activation (Boot Task B)"
+        },
+        {
+          "shot": "switch_tax",
+          "say": "One switch only wastes fractions of a second. Repeat that hop dozens of times an hour on complex tasks, and Rubinstein estimated up to forty percent of your productive time evaporates.",
+          "show": "Repeated switches → ~40% time lost"
+        },
+        {
+          "shot": "weinberg_curve",
+          "say": "Systems thinker Gerald Weinberg illustrated this tax bluntly: work on one project, and nearly one hundred percent of your hours produce output.",
+          "show": "1 Project ≈ 100% Output"
+        },
+        {
+          "shot": "weinberg_crash",
+          "say": "Split your week across five concurrent tasks, and switching overhead swells until roughly seventy-five percent of your day vanishes just reloading context.",
+          "show": "5 Concurrent Tasks → ~75% Overhead"
+        },
+        {
+          "shot": "rehook_confident",
+          "say": "Now wait a second. If rapid switching is that wasteful, why do people who live across ten screens feel sharper and faster than everyone else?",
+          "show": "RE-HOOK: Why do jugglers feel faster?"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "title": "The IQ Drop & Stanford Surprise",
+      "sentences": [
+        {
+          "shot": "ophir_2009",
+          "say": "Scientists at Stanford University wondered the exact same thing—assuming chronic multitaskers must have trained special superhuman focus muscles.",
+          "show": "Stanford Multitasking Lab (2009)"
+        },
+        {
+          "shot": "stanford_test",
+          "say": "In a landmark study published in two thousand nine, researchers Eyal Ophir, Clifford Nass, and Anthony Wagner compared heavy media multitaskers against light single-taskers.",
+          "show": "Ophir, Nass & Wagner (2009 · PNAS)"
+        },
+        {
+          "shot": "stanford_shock",
+          "say": "They tested filtering irrelevant shapes, spotting memory changes, and switching tasks. Every single prediction flipped upside down.",
+          "show": "Prediction: Heavy wins · Result: FLIPPED"
+        },
+        {
+          "shot": "stanford_filter",
+          "say": "Chronic multitaskers were not better at switching. They performed measurably worse at ignoring irrelevant distractions and worse at task switching itself.",
+          "show": "Heavy multitaskers: WORST at filtering"
+        },
+        {
+          "shot": "supertasker_25",
+          "say": "What about the rare friend who claims they thrive on chaos? Psychologists Jason Watson and David Strayer tested hundreds of drivers in demanding dual-task trials.",
+          "show": "Watson & Strayer (2010 · Supertaskers)"
+        },
+        {
+          "shot": "supertasker_odds",
+          "say": "Only roughly two point five percent of participants qualified as genuine supertaskers without severe decay—meaning ninety-seven point five percent of brains simply degrade.",
+          "show": "2.5% Supertaskers · 97.5% Degrade"
+        },
+        {
+          "shot": "switch_iq",
+          "say": "Even more striking, British psychiatrist Glenn Wilson ran controlled cognitive tests comparing steady single-task focus against workers interrupted by incoming messages.",
+          "show": "Dr. Glenn Wilson (2005 · Interruption Study)"
+        },
+        {
+          "shot": "iq_ten_points",
+          "say": "Participants juggling alerts scored an average of ten points lower on functional IQ tests—roughly double the cognitive dip observed in classic sleep-loss comparisons.",
+          "show": "Constant switching = -10 IQ points"
+        },
+        {
+          "shot": "dopamine_fake",
+          "say": "So why does jumping tabs still feel great in the moment? Because every tiny email reply delivers a quick completion spark—fooling your brain into mistaking motion for mastery.",
+          "show": "Quick replies = Fake dopamine progress"
+        },
+        {
+          "shot": "glucose_burn",
+          "say": "Meanwhile, constant switching burns oxygenated glucose in your prefrontal cortex fast, leaving you drained and irritable before lunch.",
+          "show": "Metabolic fatigue hits by noon"
+        },
+        {
+          "shot": "rehook_linger",
+          "say": "Still, that raises an even weirder puzzle: suppose you shut Slack completely and swear off checking messages. Why does the previous task still hijack your brain fifteen minutes later?",
+          "show": "LATE RE-HOOK: Why does fog linger?"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "title": "Attention Residue Explained",
+      "sentences": [
+        {
+          "shot": "leroy_2009",
+          "say": "Meet business school professor Sophie Leroy, who uncovered the missing link in a famous two thousand nine paper.",
+          "show": "Prof. Sophie Leroy (2009)"
+        },
+        {
+          "shot": "leroy_setup",
+          "say": "Leroy gave volunteers puzzles to solve, then abruptly pulled half of them away mid-puzzle under time pressure to evaluate job resumes next.",
+          "show": "Group A: Interrupted · Group B: Finished"
+        },
+        {
+          "shot": "residue_glue",
+          "say": "Even though everyone physically stared at the new resume task, the interrupted group performed dramatically worse on hiring decisions.",
+          "show": "Interrupted brains underperformed badly"
+        },
+        {
+          "shot": "residue_threads",
+          "say": "Leroy named this phenomenon Attention Residue. When your body moves from Task A to Task B, your attention does not automatically follow you.",
+          "show": "ATTENTION RESIDUE = Attention stuck on A"
+        },
+        {
+          "shot": "ghost_loop",
+          "say": "Because Task A ended abruptly or lacked closure, your brain keeps background threads silently rehearsing it—stealing active working-memory cubes meant for Task B.",
+          "show": "Background loops steal working memory"
+        },
+        {
+          "shot": "one_email",
+          "say": "Think of glancing at one stressful Slack message before an important presentation. Even if you lock your phone, thirty percent of your mind keeps writing replies underneath.",
+          "show": "One peek → 30% mind trapped"
+        },
+        {
+          "shot": "mark_self",
+          "say": "And here is the sting in UC Irvine researcher Gloria Mark's workplace tracking: roughly forty-four percent of interruptions are not from noisy coworkers or pings.",
+          "show": "Gloria Mark: ~44% self-interruptions"
+        },
+        {
+          "shot": "self_sabotage",
+          "say": "Nearly half the time, we interrupt ourselves—clicking to check headlines or unread badges the exact second a problem gets mildly uncomfortable.",
+          "show": "Discomfort → self-inflicted tab hop"
+        },
+        {
+          "shot": "recovery_23_drag",
+          "say": "Remember Mark's benchmark: every single interruption triggers an average twenty-three minute and fifteen second drag before full immersion returns.",
+          "show": "23m 15s to regain full focus"
+        },
+        {
+          "shot": "flow_clock",
+          "say": "Psychologist Mihaly Csikszentmihalyi showed deep Flow state needs sustained friction-free ramp-up. Checking a tab every twelve minutes means your brain lives permanently in shallow water.",
+          "show": "Flow clock resets to 00:00 every peek"
+        },
+        {
+          "shot": "dual_decay",
+          "say": "Combine cheap dopamine spikes from scrolling with lingering attention residue from switching, and smart capable minds feel foggy all week.",
+          "show": "Dopamine spikes + Residue = Fog"
+        },
+        {
+          "shot": "sleep_carryover",
+          "say": "Even after dinner, unresolved tabs from four PM keep humming quietly beneath your conscious awareness—turning ordinary tiredness into midnight rumination.",
+          "show": "Unclosed tabs linger past midnight"
+        },
+        {
+          "shot": "rehook_zeigarnik",
+          "say": "Wait—why do unfinished tasks cling inside memory so aggressively while finished ones evaporate? And how do you trick your brain into releasing an unfinished task in ten seconds flat?",
+          "show": "LATE RE-HOOK: The 10-second release trick"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "title": "The 3-Step Residue Reset",
+      "sentences": [
+        {
+          "shot": "zeigarnik_1927",
+          "say": "The answer goes back to Berlin in nineteen twenty-seven, when psychologist Bluma Zeigarnik noticed waiters remembered complicated unpaid bills perfectly—then forgot them the second customers paid.",
+          "show": "Zeigarnik Effect (1927)"
+        },
+        {
+          "shot": "zeigarnik_nag",
+          "say": "Your unconscious mind acts like an anxious assistant: it keeps nagging you with unfinished tasks purely because it fears you will lose the thread.",
+          "show": "Unfinished = Loud alarm in memory"
+        },
+        {
+          "shot": "baumeister_2011",
+          "say": "For decades people assumed the only cure was finishing everything first. Then in two thousand eleven, researchers E. J. Masicampo and Roy Baumeister tested a brilliant twist.",
+          "show": "Masicampo & Baumeister (2011 · JPSP)"
+        },
+        {
+          "shot": "plan_shuts_alarm",
+          "say": "They had students start a frustrating unfinished task, then let half write down exactly where, when, and how they would tackle it next.",
+          "show": "Specific next-step plan written down"
+        },
+        {
+          "shot": "baumeister_win",
+          "say": "Simply writing a concrete next action silenced intrusive thoughts completely—solving attention residue even though the actual work remained unfinished.",
+          "show": "Plan written → Residue drops near 0"
+        },
+        {
+          "shot": "step_bookmark",
+          "say": "That gives us Step One: the Ten-Second Switch Bookmark. Never abandon Task A mid-sentence; scribble your exact next micro-action on a paper card before touching Task B.",
+          "show": "STEP 1 · 10-Second Switch Bookmark"
+        },
+        {
+          "shot": "bookmark_visual",
+          "say": "Writing, resume paragraph three using Tuesday sales figures, gives your unconscious permission to stand down cleanly—cutting residue before the next meeting starts.",
+          "show": "Exact physical cue frees RAM"
+        },
+        {
+          "shot": "step_batching",
+          "say": "Step Two: switch from open-door reactive work to Monotask Batching Windows. Instead of checking messages forty times a day, batch email and chat into two fixed blocks.",
+          "show": "STEP 2 · Monotask Batching Windows"
+        },
+        {
+          "shot": "batching_hourglass",
+          "say": "Run a visible twenty-five to forty-five minute single-tab timer with messaging closed. You handle urgent threads cleanly inside the batching window without poisoning deep hours.",
+          "show": "25–45 min single-tab · 2 inbox batches"
+        },
+        {
+          "shot": "step_shutdown",
+          "say": "And Step Three: end every deep block with a Sixty-Second Tab Audit and Cognitive Shutdown.",
+          "show": "STEP 3 · 60-Sec Shutdown & Tab Audit"
+        },
+        {
+          "shot": "tab_audit_close",
+          "say": "Bookmark useful articles into one quiet reading folder, close every leftover tab down to one clean window, and say a physical closing phrase like shutdown complete.",
+          "show": "1 window open · Clear workspace"
+        },
+        {
+          "shot": "residue_cleared",
+          "say": "With open loops externalized on paper and tabs swept clear, your working memory snaps back to full bandwidth—and deep concentration feels crisp again.",
+          "show": "Full bandwidth restored"
+        },
+        {
+          "shot": "daily_payoff",
+          "say": "And by Friday evening, instead of dragging fifty half-finished threads into the weekend, you close your laptop knowing every open project is parked cleanly.",
+          "show": "50 loose threads → Cleanly parked"
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "title": "[BRIDGE_TRANSITION]",
+      "sentences": [
+        {
+          "shot": "bridge_recap",
+          "say": "Step back and look at the chain we have uncovered so far. First, your amygdala avoids hard tasks; second, cheap dopamine lowers your baseline drive.",
+          "show": "EP01 + EP02: Threat + Dopamine"
+        },
+        {
+          "shot": "bridge_chain",
+          "say": "Third, rapid task switching smears sticky attention residue across your afternoon—costing up to forty percent of your output and slashing effective IQ.",
+          "show": "EP03 ✓ Clear attention residue"
+        },
+        {
+          "shot": "bridge_pause",
+          "say": "Now imagine you tame your phone, bookmark switches cleanly, and sit down at a spotless desk with one blank tab ready for action.",
+          "show": "Clean desk. Phone off. Zero tabs..."
+        },
+        {
+          "shot": "bridge_ep04",
+          "say": "Why can staring at six exciting goals and twenty reasonable ways to start still paralyze your prefrontal cortex solid? Next, we solve Analysis Paralysis.",
+          "show": "NEXT: ANALYSIS PARALYSIS (EP 04)"
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "title": "[SINGLE_OUTRO]",
+      "sentences": [
+        {
+          "shot": "outro_ep04",
+          "say": "Click this episode right here to see how option overload freezes human decision circuitry—and the two-option filter that breaks stalemate immediately.",
+          "show": "Watch Ep 04: Analysis Paralysis →"
+        },
+        {
+          "shot": "outro_signoff",
+          "say": "Thanks for watching CurioShift, and I will see you in the next chapter.",
+          "show": "Thanks for watching CurioShift!"
+        }
+      ]
+    }
+  ]
+}
+

@@ -1,0 +1,14 @@
+{
+ "intro": "The attached image shows the MASCOT and the exact flat 2D vector art style (Kurzgesagt-like editorial infographic on #0F172A navy with warm amber #F59E0B, coral #F43F5E, soft teal #2DD4BF). We will generate 24 separate illustration assets for ONE animated explainer video about how cheap dopamine hijacks the brain. Each message requests exactly ONE image. Keep consistent style, clean geometric shapes, NO TEXT anywhere.",
+ "chat": "https://gemini.google.com/app/62fd8c5e79e18bf1",
+ "invariants": "STYLE for every image: flat 2D vector illustration, modern minimalist editorial infographic style (like Kurzgesagt), clean geometric shapes, crisp edges, subtle cel-shading, palette: deep navy #0F172A, slate #1E293B, warm amber #F59E0B, coral #F43F5E, off-white #F8FAFC, soft teal #2DD4BF, sky blue #38BDF8.",
+ "refs": [
+  "projects/brain-procrastination-ep01/assets/ref_mascot.png"
+ ],
+ "steps": [
+  [
+   "O73_memory_cubes",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. Three floating glowing translucent sky-blue geometric crystal cubes stacked neatly together with clean crisp edges. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ]
+ ]
+}

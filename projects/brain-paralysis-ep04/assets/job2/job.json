@@ -1,0 +1,42 @@
+{
+ "intro": "The attached image shows the MASCOT and the exact flat 2D vector art style (Kurzgesagt-like editorial infographic on #0F172A navy with warm amber #F59E0B, coral #F43F5E, soft teal #2DD4BF). We will generate 24 separate illustration assets for ONE animated explainer video about Analysis Paralysis and Overchoice. Each message requests exactly ONE image. Keep consistent style, clean geometric shapes, NO TEXT anywhere.",
+ "chat": "https://gemini.google.com/app/4d1dd0fc6e4b87a4",
+ "invariants": "STYLE for every image: flat 2D vector illustration, modern minimalist editorial infographic style (like Kurzgesagt), clean geometric shapes, crisp edges, subtle cel-shading, palette: deep navy #0F172A, slate #1E293B, warm amber #F59E0B, coral #F43F5E, off-white #F8FAFC, soft teal #2DD4BF, sky blue #38BDF8.",
+ "refs": [
+  "projects/brain-procrastination-ep01/assets/ref_mascot.png"
+ ],
+ "steps": [
+  [
+   "T3_thumb_scale",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). YouTube thumbnail focal illustration on solid dark navy #0F172A: dramatic split balance inside a human head silhouette—ten tangled coral option threads crushing one side down while a single bright golden door glows calmly on the right, clean empty negative space on top left. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "O95_signpost_maze",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A tall minimalist dark-slate signpost pole branching into ten chaotic glowing amber and coral directional arrows pointing in opposite directions. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O96_jam_jars_24",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A crowded dark-slate shelf packed tightly with twenty-four tiny colorful round jam jars with bright lids stacked awkwardly. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O97_jam_jars_6",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A clean neat brushed-slate tasting tray holding just six tidy luminous golden-amber and ruby-berry jam jars spaced evenly. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O98_ram_chip_full",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A glowing sky-blue square brain microchip with four neat memory slots overflowing violently with jagged coral warning blocks. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O99_scale_overload",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A sleek metallic balance scale overflowing with eight glowing golden spheres piled unevenly on one side tilting sharply downward. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O100_brain_freeze_ice",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A translucent glowing sky-blue crystal ice block encasing and freezing a bright golden human brain solid inside. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O101_two_doors",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. Two sleek minimal geometric doors side by side: a luminous glowing teal light swinging door on the left and a massive locked steel vault door on the right. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ]
+ ]
+}

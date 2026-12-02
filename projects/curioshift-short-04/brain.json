@@ -1,0 +1,9 @@
+{
+  "ep": "ep04",
+  "audioDir": "short04",
+  "tail": 0.48,
+  "short": true,
+  "ticks": ["p02_six", "p08_door"],
+  "alarms": [["p04_fmri", 0.5], ["p06_fatigue", 0.55]]
+}
+

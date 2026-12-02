@@ -1,0 +1,6 @@
+{
+  "ep": "ep02",
+  "ticks": ["hook_scroll", "kushlev_alerts", "morning_window"],
+  "alarms": [["slot_pull", 1.2], ["alarm_overdose", 1.8]]
+}
+

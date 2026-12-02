@@ -1,0 +1,42 @@
+{
+ "intro": "The attached image shows the MASCOT and the exact flat 2D vector art style (Kurzgesagt-like editorial infographic on #0F172A navy with warm amber #F59E0B, coral #F43F5E, soft teal #2DD4BF). We will generate 24 separate illustration assets for ONE animated explainer video about Attention Residue and Task Switching. Each message requests exactly ONE image. Keep consistent style, clean geometric shapes, NO TEXT anywhere.",
+ "chat": null,
+ "invariants": "STYLE for every image: flat 2D vector illustration, modern minimalist editorial infographic style (like Kurzgesagt), clean geometric shapes, crisp edges, subtle cel-shading, palette: deep navy #0F172A, slate #1E293B, warm amber #F59E0B, coral #F43F5E, off-white #F8FAFC, soft teal #2DD4BF, sky blue #38BDF8.",
+ "refs": [
+  "projects/brain-procrastination-ep01/assets/ref_mascot.png"
+ ],
+ "steps": [
+  [
+   "O87_clipboard_plan",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. An upright dark slate clipboard holding a crisp off-white plan sheet with three clean teal check bars and a glowing golden bookmark ribbon. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O88_inbox_tray",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A sleek brushed-slate desk inbox organizer tray overflowing slightly with glowing coral and amber paper envelopes. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O89_timer_25",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A modern minimalist dark-slate and glass desk hourglass filled with bright glowing golden sand trickling cleanly downward. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O90_compass_arrows",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A sleek metallic compass base branching upward into eight confusing glowing amber and coral directional arrows pointing in opposite ways. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O91_head_spotlight",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A clean minimalist side-profile silhouette of a human head with a bright calm golden-white light beam shining steadily forward from the forehead. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O92_shredder_gear",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. Two interlocking notched steel and brass mechanical gears colliding awkwardly with small coral sparks at the teeth. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O93_quiet_folder",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A calm matte slate-and-teal sealed archival document folder featuring a clean glowing amber seal emblem. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O94_pen_note",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A sleek slate-and-gold fountain pen resting diagonally across a crisp cream pocket index card with a subtle warm amber glow. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ]
+ ]
+}

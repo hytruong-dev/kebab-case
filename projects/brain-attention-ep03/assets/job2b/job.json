@@ -1,0 +1,26 @@
+{
+ "intro": "The attached image shows the MASCOT and the exact flat 2D vector art style (Kurzgesagt-like editorial infographic on #0F172A navy with warm amber #F59E0B, coral #F43F5E, soft teal #2DD4BF). We will generate 24 separate illustration assets for ONE animated explainer video about Attention Residue and Task Switching. Each message requests exactly ONE image. Keep consistent style, clean geometric shapes, NO TEXT anywhere.",
+ "chat": "https://gemini.google.com/app/cc79556feb11ddfe",
+ "invariants": "STYLE for every image: flat 2D vector illustration, modern minimalist editorial infographic style (like Kurzgesagt), clean geometric shapes, crisp edges, subtle cel-shading, palette: deep navy #0F172A, slate #1E293B, warm amber #F59E0B, coral #F43F5E, off-white #F8FAFC, soft teal #2DD4BF, sky blue #38BDF8.",
+ "refs": [
+  "projects/brain-procrastination-ep01/assets/ref_mascot.png"
+ ],
+ "steps": [
+  [
+   "O83_sieve_filter",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A sleek tilted geometric laboratory funnel sieve with clean golden spheres passing through and messy jagged coral triangles jamming the top mesh. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O84_iq_gauge",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A minimalist semicircular brass-and-slate performance speedometer gauge whose glowing coral needle points sharply down toward the red left zone. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O85_flow_wave",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A sleek smooth glowing golden ribbon curve ascending calmly upward across a subtle curved dark-slate wave arch. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O86_sticky_thread",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A glowing translucent sky-blue memory crystal cube wrapped tightly inside sticky tangled coral-red elastic threads. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ]
+ ]
+}

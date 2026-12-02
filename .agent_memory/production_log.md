@@ -77,3 +77,43 @@
 ### Video: curioshift-short-01 - "Stop Calling Yourself Lazy. It's a Brain Glitch. #shorts" (2026-11-27 07:20)
 - **Thời lượng:** 38.0s
 - **Bài học rút ra:** IfverseTales-inspired 9:16 60fps Short with top escalating status pill, bold 2-color ALL-CAPS captions above safe zone, @CurioShiftMind watermark, and EP01 Related Video funnel
+
+### Video: brain-dopamine-ep02 - "How Cheap Dopamine Hijacks Your Brain (S1E02 — CurioShift)" (2026-11-27 10:02)
+- **Thời lượng:** 647.2s
+- **Bài học rút ra:** 64 scenes, 24 new Gemini assets (6 heroes, 3 thumbs, 15 props) + 50 verified EP01 assets, single-bundle brain-stills, motion-check caught bridge_ep03 pre-render, mastered -14.0 LUFS / -2.0 dBTP QA PASS
+
+### Video: curioshift-short-02 - "43.6" (2026-11-28 01:53)
+- **Thời lượng:** -14.0s
+- **Bài học rút ra:** -1.5
+
+### Video: brain-attention-ep03 - "The Attention Residue Trap: Why Multitasking Destroys IQ" (2026-11-28 03:49)
+- **Thời lượng:** 616.3s
+- **Bài học rút ra:** EP03 completed cleanly: 62 beats, 89 assets (24 new Gemini arts + H1..H6 + T1..T3 + O80..O94), QA PASS -14.0 LUFS / -1.7 dBTP. brain-motion-check --min 9 caught still HeroOr beat step_bookmark before render.
+
+### Video: curioshift-short-03 - "Your Brain Loses 10 IQ Points Switching Tabs #shorts" (2026-11-29 06:02)
+- **Thời lượng:** 48.0s
+- **Bài học rút ra:** Short 03 completed: 10 beats, 15 SRT cues, QA PASS -14.0 LUFS / -2.0 dBTP, activity 6.74. Visual check caught 3-line subtitle wraps and pointing mascot reuse before shipping.
+
+### Video: brain-paralysis-ep04 - "Analysis Paralysis: Why Too Many Goals Freeze Your Brain" (2026-11-30 11:37)
+- **Thời lượng:** 617.3s
+- **Bài học rút ra:** Fixed Title align-center offsets & lowered Remotion render concurrency=4 to eliminate ffmpeg EPIPE
+
+### Video: curioshift-short-04 - "24 Choices Made People Buy 10x Less Jam #shorts" (2026-11-30 11:37)
+- **Thời lượng:** 57.1s
+- **Bài học rút ra:** Custom EP04 Jam/RAM/Door icons inside BrainShort 10-beat funnel staying under 59.5s QA cap
+
+### Video: brain-habit-ep05 - "The Habit Loop: Why You Avoid Goals You Actually Love" (2026-12-01 05:14)
+- **Thời lượng:** 595.5s
+- **Bài học rút ra:** 60-beat MIT Graybiel/Schultz/Wood/Milkman/Fogg/Lally explainer + 2 late re-hooks + H1..H6/O110..O125; QA PASS -14.0 LUFS / -1.9 dBTP
+
+### Video: curioshift-short-05 - "Motivation vs Habit Loop: Why Discipline Fails #shorts" (2026-12-01 05:14)
+- **Thời lượng:** 50.1s
+- **Bài học rút ra:** 10-beat 9:16 Short funneling to EP05; trimmed AAC tail to 50.11s for QA PASS
+
+### Video: brain-reset-ep06 - "The 7-Day Neuroplasticity Reset That Rewires Your Brain" (2026-12-01 05:14)
+- **Thời lượng:** 569.4s
+- **Bài học rút ra:** 56-beat Season 1 Finale (Merzenich/Lembke/Mark/Buzsaki/Walker/Stanford/Scullin) + Season 2 EP07 Spotlight Effect bridge; QA PASS -14.0 LUFS / -2.0 dBTP
+
+### Video: curioshift-short-06 - "10 Minutes of Boredom Rewires Your Dopamine #shorts" (2026-12-01 05:14)
+- **Thời lượng:** 51.8s
+- **Bài học rút ra:** 10-beat 9:16 Short funneling to EP06; QA PASS -14.0 LUFS / -2.0 dBTP

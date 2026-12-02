@@ -1,0 +1,9 @@
+{
+  "ep": "ep05",
+  "audioDir": "short05",
+  "tail": 0.48,
+  "short": true,
+  "ticks": ["s5_02_chunk", "s5_08_bundle"],
+  "alarms": [["s5_04_cue", 0.5], ["s5_06_threat", 0.55]]
+}
+

@@ -214,3 +214,38 @@
 - **Symptom:** Asset Gemini trong iconsImg.tsx hien sai vat the (Clock ra may MRI, Heart ra anh H4 nen den, M11 dinh vien xanh)
 - **Ruled-out Dead-end:** Tin ten file raw sau khi chay batch download Gemini ma khong doi chieu sheet_all.jpg
 - **Verified Golden Path:** Luon mo xem assets/sheet_all.jpg bang read_file de doi chieu tung ten file voi hinh that truoc khi map trong iconsImg.tsx va truoc khi render
+
+### [LESSON-44] (2026-11-27)
+- **Symptom:** Render 64 anh tinh review qua CLI mat ~10 phut vi bundle lai moi anh
+- **Ruled-out Dead-end:** Goi node remotion-cli still tung anh mot
+- **Verified Golden Path:** Dung remotion/brain-stills.mjs bundle 1 lan (~70s cho 64 anh) va --shot trong brain-motion-check.mjs
+
+### [LESSON-45] (2026-11-27)
+- **Symptom:** master-audio.mjs --tp -1.5 van ra TP -0.8 dBTP (> -1.0) do AAC encode overshoot
+- **Ruled-out Dead-end:** Giu mac dinh --tp -1.5 khi master AAC 320k
+- **Verified Golden Path:** Chay node scripts/master-audio.mjs <mp4> --tp -2.0 -> -2.0 dBTP, -14.0 LUFS, QA PASS
+
+### [LESSON-46] (2026-11-28)
+- **Symptom:** Short 9:16 co 0.8s nen den trong o dau video do timeline bat dau VO o 0.8s
+- **Ruled-out Dead-end:** Dung truc tiep fromF = Math.round(it.start * FPS) cho beat dau
+- **Verified Golden Path:** Trong BrainShort.tsx, beat dau (idx === 0) dat startS = 0 de Hook va TopStatusPill hien ngay tu frame 0
+
+### [LESSON-47] (2026-11-30)
+- **Symptom:** Remotion render fails with 404 on /public/brain/epNN/*.png when another app uses localhost:3000
+- **Ruled-out Dead-end:** Retrying render without --port flag on Remotion CLI
+- **Verified Golden Path:** Pin --port=3311 (render.mjs) and --port=3312 (render-short.mjs) via REMOTION_PORT so Remotion static server never collides with localhost:3000 dev apps
+
+### [LESSON-48] (2026-11-30)
+- **Symptom:** Long 10-min 1080p60 Remotion renders crash mid-way with prespawn-ffmpeg write EPIPE under --concurrency=8
+- **Ruled-out Dead-end:** Retrying --concurrency=8 with --log=error
+- **Verified Golden Path:** Set default --concurrency=4 and --log=info in scripts/brain/render.mjs (configurable via REMOTION_CONCURRENCY/REMOTION_LOG)
+
+### [LESSON-49] (2026-11-30)
+- **Symptom:** Title component in kit.tsx clips left-side text when placed at x<=430 without align=left
+- **Ruled-out Dead-end:** Adjusting text size only while leaving x<=430 centered
+- **Verified Golden Path:** Title defaults to align=center (translateX -50%); use x=960 (full canvas), x=1255..1275 (right of mascot), or explicit align=left with x>=120 and Sub x>=430
+
+### [LESSON-50] (2026-12-01)
+- **Symptom:** Shared M/C/O icons 404 or missing when rendering EP05/EP06 and Shorts
+- **Ruled-out Dead-end:** Only copying shared assets from ep04 into new epNN folder
+- **Verified Golden Path:** Copy M*, C*, and O* icons from ALL prior episodes ep01..ep0(n-1) without clobbering new epNN assets

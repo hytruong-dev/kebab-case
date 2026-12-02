@@ -1,0 +1,376 @@
+{
+  "slug": "brain-dopamine-ep02",
+  "title": "How Cheap Dopamine Hijacks Your Brain",
+  "lang": "en",
+  "voice": {
+    "engine": "kokoro",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "tempo": 1.12
+  },
+  "note": "CurioShift S1E02 (links from EP01 bridge, leads to EP03 Attention Residue). ~1,490 words targeting 10:15-10:40 at ~143 WPM. c6=[BRIDGE_TRANSITION], c7=[SINGLE_OUTRO].",
+  "chapters": [
+    {
+      "id": "c1",
+      "title": "The 5-Minute Scroll Trap",
+      "sentences": [
+        {
+          "shot": "hook_scroll",
+          "say": "You tell yourself a harmless little lie: I will only check my phone for five minutes before starting work.",
+          "show": "\"Just 5 minutes...\""
+        },
+        {
+          "shot": "hook_vanish",
+          "say": "Ninety minutes later, you have watched forty unrelated short clips, learned how medieval cheese was aged, and somehow feel more exhausted than before.",
+          "show": "5 MIN → 90 MIN · drained"
+        },
+        {
+          "shot": "hook_pain",
+          "say": "Now when you finally open your blank work document or textbook, your chest actually tightens and your brain screams to quit within thirty seconds.",
+          "show": "Normal work feels painful"
+        },
+        {
+          "shot": "hook_broken",
+          "say": "It is easy to conclude your focus is permanently broken. Yet the strange paradox is that you can still binge a six-hour series without blinking.",
+          "show": "Focus broken? Watch 6 hrs straight?"
+        },
+        {
+          "shot": "hook_thermostat",
+          "say": "Neuroscience shows your discipline did not evaporate. Your brain's internal reward thermostat was simply pushed too high by cheap dopamine.",
+          "show": "Reward thermostat recalibrated"
+        },
+        {
+          "shot": "hook_cost",
+          "say": "Every effortless surge of digital novelty quietly shrinks what normal life feels worth pursuing, leaving quiet goals gray and flat.",
+          "show": "High spikes → flat ordinary life"
+        },
+        {
+          "shot": "hook_promise",
+          "say": "Over the next ten minutes, we are going inside your midbrain to trace the slot-machine circuit and the pleasure-pain seesaw hijacking your drive.",
+          "show": "Inside the hijack + the seesaw"
+        },
+        {
+          "shot": "hook_loop",
+          "say": "And you will learn a practical three-step reset protocol that works without hiding in a dark room—especially step three, which reverses what most people assume about boredom.",
+          "show": "3-Step Baseline Reset (+ the boredom twist)"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "title": "Wanting vs. Liking",
+      "sentences": [
+        {
+          "shot": "myth_pleasure",
+          "say": "Step one in taking back control is fixing a huge misunderstanding: almost everyone calls dopamine the pleasure chemical.",
+          "show": "MYTH: Dopamine = Pleasure"
+        },
+        {
+          "shot": "vta_pump",
+          "say": "In reality, neuroscientists found dopamine has much less to do with enjoying something and almost everything to do with craving it.",
+          "show": "REALITY: Dopamine = Craving & Drive"
+        },
+        {
+          "shot": "berridge_split",
+          "say": "Researchers Kent Berridge and Terry Robinson at the University of Michigan proved that your brain separates wanting from liking into two distinct systems.",
+          "show": "Berridge & Robinson: WANTING ≠ LIKING"
+        },
+        {
+          "shot": "berridge_proof",
+          "say": "Wanting is driven by your mesolimbic dopamine pathway—the urge that makes you reach for your phone. Liking relies on tiny opioid hotspots that trigger genuine satisfaction.",
+          "show": "Dopamine = Urge · Opioids = Enjoyment"
+        },
+        {
+          "shot": "zombie_scroll",
+          "say": "That split explains why you can keep scrolling at one in the morning long after you stopped laughing or enjoying a single video. Wanting is stuck at one hundred percent while liking sits near zero.",
+          "show": "Wanting 100% · Enjoying ~0%"
+        },
+        {
+          "shot": "schultz_1997",
+          "say": "Even more revealing was a landmark nineteen ninety-seven experiment by neuroscientist Wolfram Schultz recording directly from reward neurons inside the ventral tegmental area.",
+          "show": "Wolfram Schultz (1997) · VTA Neurons"
+        },
+        {
+          "shot": "schultz_prediction",
+          "say": "Schultz discovered that dopamine neurons do not fire just because a reward arrives. They fire for reward prediction error—the gap between what you expected and what just happened.",
+          "show": "Reward Prediction Error"
+        },
+        {
+          "shot": "schultz_cue",
+          "say": "When a predictable treat appears right on schedule, the neuron barely flickers. When a surprise reward hits out of nowhere, firing explodes.",
+          "show": "Expected = flat · Surprise = SPIKE"
+        },
+        {
+          "shot": "schultz_dip",
+          "say": "And if a cue promises a reward that fails to show up, firing plunges sharply below resting baseline—a biological sting your brain rushes to fix.",
+          "show": "Missing reward → drop below baseline"
+        },
+        {
+          "shot": "skinner_ratio",
+          "say": "Decades earlier, psychologist B. F. Skinner showed how pigeons tapped a lever far more obsessively under a variable-ratio schedule—when payouts came randomly rather than every press.",
+          "show": "Skinner: Variable-Ratio Reinforcement"
+        },
+        {
+          "shot": "slot_pull",
+          "say": "Now look at your thumb pulling down to refresh a feed. Three boring clips, two annoying ads, then one hilarious surprise—every swipe is a digital slot-machine pull inside your pocket.",
+          "show": "Pull-to-refresh = pocket slot machine"
+        },
+        {
+          "shot": "rehook_drain",
+          "say": "Hold on, though. If unpredictable hits give your neurons a tiny burst of excitement, why do you end up feeling empty, sluggish, and irritable right after closing the app?",
+          "show": "RE-HOOK: Why do spikes leave you empty?"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "title": "The Pleasure-Pain Seesaw",
+      "sentences": [
+        {
+          "shot": "seesaw_intro",
+          "say": "To solve that puzzle, meet one of your brain's strictest rules: homeostasis. Just like body temperature, your nervous system fights to stay balanced.",
+          "show": "Homeostasis: the brain stays balanced"
+        },
+        {
+          "shot": "solomon_1974",
+          "say": "In nineteen seventy-four, psychologists Richard Solomon and John Corbit mapped this in their Opponent-Process Theory, and Stanford psychiatrist Anna Lembke popularized a brilliant image for it.",
+          "show": "Solomon & Corbit (1974) · Anna Lembke"
+        },
+        {
+          "shot": "seesaw_level",
+          "say": "Imagine a playground seesaw inside your brain. Pleasure sits on the left side, pain sits on the right side, and normally the beam rests level.",
+          "show": "The Pleasure — Pain Seesaw"
+        },
+        {
+          "shot": "seesaw_cheap",
+          "say": "When you flood your senses with cheap dopamine—ultrapalatable snacks, bingeable reels, nonstop notifications—the seesaw slams down hard on the pleasure side.",
+          "show": "Cheap dopamine slams Pleasure down"
+        },
+        {
+          "shot": "gremlins_pain",
+          "say": "Instantly, your brain hates the tilt. Tiny self-regulating gremlins hop onto the opposite pain side to drag the beam back toward level.",
+          "show": "Brain gremlins weigh down Pain"
+        },
+        {
+          "shot": "seesaw_crash",
+          "say": "The catch is timing. The moment you lock your phone, the pleasure weight vanishes—but those pain gremlins stay on the beam for minutes or hours, tipping you into craving and restlessness.",
+          "show": "Phone off → seesaw crashes to PAIN"
+        },
+        {
+          "shot": "volkow_d2",
+          "say": "Worse still, if you repeat massive artificial spikes all day, brain imaging led by Nora Volkow at the National Institutes of Health reveals what happens next.",
+          "show": "Nora Volkow (NIH PET Scans)"
+        },
+        {
+          "shot": "receptor_pruning",
+          "say": "To protect its circuits from flooding, your brain turns down the sensitivity of its dopamine D two receptors—creating classic tolerance.",
+          "show": "D2 receptors pruned = tolerance"
+        },
+        {
+          "shot": "gray_world",
+          "say": "Suddenly you need louder stimulation just to feel normal, while slow everyday rewards—studying, reading, deep conversation—drop below your detection threshold.",
+          "show": "Quiet effort falls below threshold"
+        },
+        {
+          "shot": "earned_contrast",
+          "say": "Now compare cheap dopamine with what neuroscientists contrast as earned dopamine: tackling a hard problem, a tough workout, or even a brisk cold shower.",
+          "show": "CHEAP vs. EARNED Dopamine"
+        },
+        {
+          "shot": "ice_rebound",
+          "say": "Earned effort presses the pain side of the seesaw first through friction and discomfort. Because your brain restores balance from the opposite direction, those gremlins hop onto the pleasure side afterward.",
+          "show": "Press Pain first → calm upward rebound"
+        },
+        {
+          "shot": "steady_curve",
+          "say": "Instead of a sharp spike followed by a harsh crash, effort produces a steady rise above baseline with zero hangover afterward.",
+          "show": "Earned rise = zero crash"
+        },
+        {
+          "shot": "rehook_detox_fail",
+          "say": "This explains why a morning scroll hijacks your entire afternoon—and it reveals why eighty percent of extreme twenty-four-hour dopamine detoxes fail by day two.",
+          "show": "LATE RE-HOOK: Why extreme detoxes fail"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "title": "Supernormal Stimuli & Brain Drain",
+      "sentences": [
+        {
+          "shot": "tinbergen_eggs",
+          "say": "Before looking at why extreme detoxes backfire, consider a classic biology experiment by Nobel laureate Nikolaas Tinbergen.",
+          "show": "Nikolaas Tinbergen (1951)"
+        },
+        {
+          "shot": "decoy_egg",
+          "say": "Tinbergen placed bright, oversized plaster decoy eggs beside real songbird eggs. Given the choice, birds abandoned their real eggs to sit obsessively on the giant fake ones.",
+          "show": "Supernormal Stimuli hijack instincts"
+        },
+        {
+          "shot": "ancestral_dose",
+          "say": "He called this a supernormal stimulus. For thousands of generations, human brains evolved for scarce food, slow stories, and small tribal rewards.",
+          "show": "Ancient brain vs. infinite novelty"
+        },
+        {
+          "shot": "feed_dose",
+          "say": "Your phone compresses an entire village's worth of gossip, comedy, shock, and social applause into sixty seconds—supernormal stimuli your dopamine pathways never evolved to resist.",
+          "show": "15s loops = 1,000x ancestral novelty"
+        },
+        {
+          "shot": "gloria_mark_span",
+          "say": "And the damage shows up in hard workplace data. Researcher Gloria Mark at UC Irvine tracked how long knowledge workers stay on a single screen before switching.",
+          "show": "Gloria Mark (UC Irvine Attention Study)"
+        },
+        {
+          "shot": "span_drop",
+          "say": "In two thousand four, average screen focus lasted two and a half minutes. Over the following years of feeds and pings, that median dropped to roughly forty-seven seconds.",
+          "show": "2004: 2.5 min → Now: ~47 sec"
+        },
+        {
+          "shot": "recovery_23",
+          "say": "Even more sobering, once an interruption pulls you off track, Mark's research showed it takes an average of twenty-three minutes and fifteen seconds to fully regain your deep focus.",
+          "show": "1 ping = 23m 15s to recover"
+        },
+        {
+          "shot": "kushlev_alerts",
+          "say": "Psychologist Kostadin Kushlev tested what happens when everyday adults simply maximize their notification alerts for a single week.",
+          "show": "Kostadin Kushlev et al. (2016)"
+        },
+        {
+          "shot": "kushlev_result",
+          "say": "Healthy participants with zero prior attention diagnosis reported measurable surges in distractibility, restlessness, and fragmented focus just from living with noisy chimes.",
+          "show": "Notifications create ADHD-like symptoms"
+        },
+        {
+          "shot": "ward_2017",
+          "say": "Maybe you think putting your phone on silent solves it. In two thousand seventeen, Adrian Ward and colleagues at UT Austin ran a clever test called Brain Drain.",
+          "show": "Adrian Ward et al. (2017) · 'Brain Drain'"
+        },
+        {
+          "shot": "ward_desks",
+          "say": "Participants took memory and reasoning tests with their own silenced phone either face-down on the desk, zipped in a pocket, or left in another room.",
+          "show": "Desk vs. Pocket vs. Another Room"
+        },
+        {
+          "shot": "ward_cubes",
+          "say": "The group with phones in another room scored significantly higher. Just seeing your phone face-down drains active working memory because part of your brain works overtime to resist checking it.",
+          "show": "Even silent phones drain working memory"
+        },
+        {
+          "shot": "rehook_reset",
+          "say": "So if a silent phone on your desk drains your mind—and trying to quit all pleasure overnight makes people relapse harder—how do you actually restore your baseline in daily life?",
+          "show": "LATE RE-HOOK: How to reset realistically?"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "title": "The 3-Step Baseline Reset",
+      "sentences": [
+        {
+          "shot": "myth_zero",
+          "say": "First, clear up the internet myth around dopamine fasting. You do not want zero dopamine—without dopamine, you could not stand up, speak, or move your fingers.",
+          "show": "MYTH: Zero dopamine ≠ goal"
+        },
+        {
+          "shot": "calibrate_contrast",
+          "say": "The goal is not ascetic misery. The goal is removing artificial supernormal peaks while rebuilding natural contrast so everyday effort feels rewarding again.",
+          "show": "Goal: Fix contrast & friction"
+        },
+        {
+          "shot": "morning_window",
+          "say": "Step one: protect the first forty-five minutes after waking. Notice what most people do before their feet even touch the floor—they fire up a glowing feed.",
+          "show": "STEP 1 · Guard the first 45 minutes"
+        },
+        {
+          "shot": "morning_contrast",
+          "say": "Flooding your brain at seven AM sets the day's baseline painfully high. Delaying feeds for forty-five minutes keeps quiet morning work, coffee, and planning genuinely engaging.",
+          "show": "Low-dopamine morning = easy deep work"
+        },
+        {
+          "shot": "intermittent_intro",
+          "say": "Step two sounds strange until you remember Wolfram Schultz's discovery: flip intermittent prediction error from your phone onto your work.",
+          "show": "STEP 2 · Flip Prediction Error"
+        },
+        {
+          "shot": "coin_flip",
+          "say": "When you finish a demanding forty-five-minute focus sprint, flip a real coin. Heads, enjoy a favorite treat, playlist, or snack. Tails, just take a quiet five-minute walk with water.",
+          "show": "Coin-Flip Focus: Heads = treat · Tails = walk"
+        },
+        {
+          "shot": "coin_why",
+          "say": "Because your brain never knows whether this effort block pays out, your dopamine stays steady across the week without building tolerance—instead of burning out after predictable rewards.",
+          "show": "Random celebration protects D2 sensitivity"
+        },
+        {
+          "shot": "boredom_intro",
+          "say": "And step three is the twist almost nobody teaches: schedule fifteen minutes a day of intentional, zero-input boredom.",
+          "show": "STEP 3 · 15 min of intentional boredom"
+        },
+        {
+          "shot": "sandi_mann",
+          "say": "Psychologist Sandi Mann at the University of Central Lancashire tested volunteers assigned an excruciatingly boring task like copying numbers from a directory.",
+          "show": "Sandi Mann (2014) · Boredom Study"
+        },
+        {
+          "shot": "mann_creativity",
+          "say": "Compared with rested controls, bored participants generated far more creative solutions afterward. Unplugged boredom lets your Default Mode Network connect ideas while clearing excess seesaw debt.",
+          "show": "Boredom unlocks Default Mode Network"
+        },
+        {
+          "shot": "boredom_apply",
+          "say": "Leave the earbuds home during a short walk, stare out a window, or carry a pocket notebook. Within days, your urge to compulsively reach for stimulation begins to quiet.",
+          "show": "Walk + notebook · no inputs"
+        },
+        {
+          "shot": "reset_summary",
+          "say": "Protect your mornings, randomize your earned rewards, and let your mind breathe in stillness—suddenly deep work stops feeling like climbing a cliff.",
+          "show": "3 Habits → Effort feels natural again"
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "title": "[BRIDGE_TRANSITION]",
+      "sentences": [
+        {
+          "shot": "bridge_recap",
+          "say": "Take a step back and look at what is actually happening inside your skull. Cheap dopamine does not make you happy; it exploits prediction error and tips your pleasure-pain seesaw into chronic deficit.",
+          "show": "STEP 2 ✓ Why cheap dopamine crashes focus"
+        },
+        {
+          "shot": "bridge_habits",
+          "say": "When you lower artificial peaks and earn your dopamine slowly, your natural drive comes roaring back.",
+          "show": "Lower peaks → Rebuild baseline"
+        },
+        {
+          "shot": "bridge_catch",
+          "say": "Wait—there is still one hidden trap waiting even after you delete social apps and put your phone in another room.",
+          "show": "One trap still remains..."
+        },
+        {
+          "shot": "bridge_ep03",
+          "say": "Every time you glance at a single email mid-project or jump between two browser tabs, an invisible piece of your working memory stays stuck behind on the unfinished task—a cognitive drag psychologists call Attention Residue.",
+          "show": "NEXT: THE ATTENTION RESIDUE TRAP"
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "title": "[SINGLE_OUTRO]",
+      "sentences": [
+        {
+          "shot": "outro_ep03",
+          "say": "Click this video right here to see why switching tasks silently shreds your effective IQ—and how to clear mental residue in minutes.",
+          "show": "Watch Ep 03: The Attention Residue Trap →"
+        },
+        {
+          "shot": "outro_signoff",
+          "say": "Thanks for watching CurioShift, and I will see you in the next chapter.",
+          "show": "Thanks for watching CurioShift!"
+        }
+      ]
+    }
+  ]
+}

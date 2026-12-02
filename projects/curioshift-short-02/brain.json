@@ -1,0 +1,9 @@
+{
+  "ep": "ep02",
+  "audioDir": "short02",
+  "tail": 0.45,
+  "short": true,
+  "ticks": ["d01_hook", "d09_reset"],
+  "alarms": [["d02_vanish", 0.5], ["d07_crash", 0.7]]
+}
+

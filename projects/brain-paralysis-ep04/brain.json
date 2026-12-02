@@ -1,0 +1,6 @@
+{
+  "ep": "ep04",
+  "ticks": ["hook_two_hours", "hick_law_curve", "maximizer_trap", "step_two_door", "step_funnel_two"],
+  "alarms": [["fmri_crash_24", 1.2], ["loss_killing_nine", 1.1], ["bridge_ep05", 1.4]]
+}
+

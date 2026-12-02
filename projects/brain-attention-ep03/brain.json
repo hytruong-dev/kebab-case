@@ -1,0 +1,6 @@
+{
+  "ep": "ep03",
+  "ticks": ["hook_tabs", "switch_tax", "flow_clock", "step_bookmark", "step_batching"],
+  "alarms": [["switch_iq", 1.2], ["residue_glue", 1.1], ["bridge_ep04", 1.4]]
+}
+

@@ -1,0 +1,387 @@
+{
+  "slug": "brain-paralysis-ep04",
+  "title": "Analysis Paralysis: Why Too Many Goals Freeze Your Brain",
+  "lang": "en",
+  "voice": {
+    "engine": "kokoro",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "tempo": 1.12
+  },
+  "note": "CurioShift S1E04 (links from EP03 bridge, leads to EP05 Habit Loop). ~1,490 words targeting 10:15-10:40 at ~143 WPM. c6=[BRIDGE_TRANSITION], c7=[SINGLE_OUTRO].",
+  "chapters": [
+    {
+      "id": "c1",
+      "title": "The Sunday-Morning Freeze",
+      "sentences": [
+        {
+          "shot": "hook_notebook",
+          "say": "Imagine doing everything right: you put your phone in another room, closed all twelve browser tabs, and opened a fresh notebook.",
+          "show": "Phone away · 1 blank notebook"
+        },
+        {
+          "shot": "hook_twenty_goals",
+          "say": "On page one sit six exciting life goals: launch a side business, learn coding, get fit, read twenty books, fix sleep, and build a budget.",
+          "show": "6 goals · 20 competing paths"
+        },
+        {
+          "shot": "hook_two_hours",
+          "say": "Two hours later, you are still staring at the same spotless page—exhausted, stressed, and with zero lines executed.",
+          "show": "2 hours later · Zero progress"
+        },
+        {
+          "shot": "hook_no_phone",
+          "say": "There wasn't even a scrolling feed distracting you. You turned off the noise, cleared the residue, and still hit an invisible brick wall.",
+          "show": "No alerts · Still frozen solid"
+        },
+        {
+          "shot": "hook_paradox",
+          "say": "Psychologists call this Analysis Paralysis—and brain scans prove that past a tiny threshold, giving your brain more good options actually shuts action down.",
+          "show": "ANALYSIS PARALYSIS · Choice Freeze"
+        },
+        {
+          "shot": "hook_promise",
+          "say": "Why does abundance make smart people freeze like a crashed laptop—and what three fast rules force your Prefrontal Cortex back into motion within sixty seconds?",
+          "show": "Why choices freeze · 3 fast rules"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "title": "24 Jams & The 4-Slot Brain Limit",
+      "sentences": [
+        {
+          "shot": "jam_booth_setup",
+          "say": "Our story begins in an ordinary California gourmet grocery store where researchers set up two simple jam tasting tables.",
+          "show": "Iyengar & Lepper (2000 · Columbia)"
+        },
+        {
+          "shot": "jam_24_crowd",
+          "say": "On Saturday morning, the table displayed twenty-four colorful flavors—everything from kiwi-lime to spiced fig—and shoppers swarmed in.",
+          "show": "Table A: 24 jam flavors"
+        },
+        {
+          "shot": "jam_24_drop",
+          "say": "Sixty percent of passersby stopped to sample. Yet when it came time to actually put a jar in their basket, only three percent bought.",
+          "show": "24 jams: 60% stopped → 3% bought"
+        },
+        {
+          "shot": "jam_6_table",
+          "say": "On another day, the exact same team cut the display down to just six flavors—four times fewer choices.",
+          "show": "Table B: Only 6 jam flavors"
+        },
+        {
+          "shot": "jam_6_win",
+          "say": "Fewer people stopped—only forty percent—but thirty percent walked away with a jar, a stunning ten-times surge in decisive action.",
+          "show": "6 jams: 30% bought (10× conversion)"
+        },
+        {
+          "shot": "jam_essay_study",
+          "say": "Columbia's Sheena Iyengar and Stanford's Mark Lepper repeated the test with college extra-credit essays—giving students six topics versus thirty.",
+          "show": "6 vs 30 college essay topics"
+        },
+        {
+          "shot": "jam_essay_result",
+          "say": "Students handed thirty topics didn't just turn in fewer papers; even the essays they did write scored significantly worse.",
+          "show": "30 topics → Fewer & weaker essays"
+        },
+        {
+          "shot": "restaurant_menu_joke",
+          "say": "You have felt this exact glitch when a twenty-page restaurant menu hits your table and you panic-order the same plain pasta you ate last week.",
+          "show": "20-page menu → Panic-order usual"
+        },
+        {
+          "shot": "cortex_bottleneck",
+          "say": "Here is the neurological reason: choice overload isn't poetry—it is a biological hardware bottleneck inside your Prefrontal Cortex.",
+          "show": "Hardware overload in PFC"
+        },
+        {
+          "shot": "miller_ram_4",
+          "say": "Decades of cognitive science from George Miller to Nelson Cowan show conscious working memory cleanly holds only about four chunks at a time.",
+          "show": "Working RAM limit: ~4±1 items"
+        },
+        {
+          "shot": "hick_law_curve",
+          "say": "Meanwhile, the classic Hick-Hyman Law proves decision time climbs logarithmically as options multiply because your brain compares pairs against pairs.",
+          "show": "Hick-Hyman Law: Time swells"
+        },
+        {
+          "shot": "cross_pairs_math",
+          "say": "Two goals create just one trade-off to weigh. Ten active goals create forty-five overlapping comparisons firing simultaneously in four slots of RAM.",
+          "show": "2 goals = 1 clash · 10 = 45"
+        },
+        {
+          "shot": "reutskaja_2018",
+          "say": "In twenty-eighteen, neuroscientists Elena Reutskaja and Colin Camerer at Caltech put shoppers inside fMRI scanners to watch overload unfold live.",
+          "show": "Reutskaja & Camerer (2018 · Nature)"
+        },
+        {
+          "shot": "fmri_peak_12",
+          "say": "They showed participants six, twelve, or twenty-four sets while tracking the Anterior Cingulate Cortex and the Striatum—circuits that weigh value and action.",
+          "show": "Tracked: ACC + Striatum circuits"
+        },
+        {
+          "shot": "fmri_crash_24",
+          "say": "Brain activity peaked around twelve choices—and then plunged at twenty-four because expected evaluation effort literally exceeded the joy of winning.",
+          "show": "Past 24 choices: Neural crash"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "title": "Why Picking One Feels Like Losing Nine",
+      "sentences": [
+        {
+          "shot": "rehook_freedom",
+          "say": "Wait a second—even when the spreadsheet is small, say four great career paths or two exciting projects, why does committing to one still sting?",
+          "show": "RE-HOOK: Why does choosing hurt?"
+        },
+        {
+          "shot": "tversky_shafir_1992",
+          "say": "In nineteen ninety-two, psychologists Amos Tversky and Eldar Shafir tested students with a ridiculously cheap twenty-dollar discount on a stereo.",
+          "show": "Tversky & Shafir (1992 · Psych Sci)"
+        },
+        {
+          "shot": "single_bargain_buy",
+          "say": "When offered one discounted model on the table, roughly two-thirds of students grabbed the deal immediately without overthinking.",
+          "show": "1 bargain option → 66% bought"
+        },
+        {
+          "shot": "double_bargain_freeze",
+          "say": "Yet when researchers added a second equally good discounted brand right beside it, purchases dropped sharply as students deferred and walked away empty-handed.",
+          "show": "2 good options → Majority froze"
+        },
+        {
+          "shot": "two_vs_two",
+          "say": "Both deals were objectively winners—yet having to reject one good option triggered conflict strong enough to paralyze the whole purchase.",
+          "show": "Conflict stops obvious wins"
+        },
+        {
+          "shot": "loss_aversion_2x",
+          "say": "That happens because of Loss Aversion, uncovered by Kahneman and Tversky: humans feel losses roughly twice as intensely as equivalent gains.",
+          "show": "Kahneman & Tversky: Losses feel ~2×"
+        },
+        {
+          "shot": "loss_killing_nine",
+          "say": "When ten open goals sit in front of you, picking Goal Number One feels to your Orbitofrontal Cortex like executing Goals Two through Ten.",
+          "show": "Pick 1 = Feels like killing 9"
+        },
+        {
+          "shot": "schwartz_2004",
+          "say": "Psychologist Barry Schwartz captured this personality split in his landmark book The Paradox of Choice between Maximizers and Satisficers.",
+          "show": "Barry Schwartz (2004)"
+        },
+        {
+          "shot": "maximizer_trap",
+          "say": "A Maximizer refuses to move until they inspect every tutorial, review, and contingency to guarantee the single optimal choice on earth.",
+          "show": "Maximizer = Hunts the 100% best"
+        },
+        {
+          "shot": "satisficer_calm",
+          "say": "A Satisficer sets clear good-enough criteria, selects the first option that meets them, and immediately starts executing while Maximizers keep scrolling.",
+          "show": "Satisficer = Good enough → Ships"
+        },
+        {
+          "shot": "regret_aftermath",
+          "say": "Crucially, Schwartz found Maximizers don't just hesitate longer—even after finishing, they obsess over phantom alternatives and report far higher regret.",
+          "show": "Maximizers: More stress & regret"
+        },
+        {
+          "shot": "opportunity_cost_brain",
+          "say": "Behavioral economists call this anticipated regret: instead of valuing what your chosen path builds, your mind keeps tallying imaginary wins from rejected doors.",
+          "show": "Anticipated regret steals joy"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "title": "Decision Fatigue & The Zero-Effort Default",
+      "sentences": [
+        {
+          "shot": "rehook_research",
+          "say": "And here is the sneakier trap nobody admits out loud: Analysis Paralysis rarely looks like panic—it wears a suit called productive research.",
+          "show": "LATE RE-HOOK: 'Careful Research' trap"
+        },
+        {
+          "shot": "research_disguise",
+          "say": "Opening forty comparison tabs, color-coding Notion roadmaps, and binge-watching startup advice gives you zero risk of failure and tiny hits of dopamine.",
+          "show": "Zero failure risk · Fake progress"
+        },
+        {
+          "shot": "amygdala_relief_cue",
+          "say": "Because the moment you actually pick one track, reality can grade your performance—so keeping twelve doors cracked open protects your ego safely.",
+          "show": "Open options = Zero real test"
+        },
+        {
+          "shot": "danziger_2011",
+          "say": "Then biology compounds the problem through Decision Fatigue, famously demonstrated in a twenty-eleven PNAS study by Danziger, Levav, and Avnaim-Pesso.",
+          "show": "Danziger et al. (2011 · PNAS)"
+        },
+        {
+          "shot": "status_quo_curve",
+          "say": "Tracking over one thousand consecutive legal rulings, researchers noticed favorable decisions dropped steadily toward zero right before lunch breaks.",
+          "show": "1,100+ rulings: Approval sank pre-meal"
+        },
+        {
+          "shot": "fatigue_status_quo",
+          "say": "Whenever an exhausted executive brain had to evaluate complex trade-offs late in a session, it defaulted cleanly to the lowest-risk option: keep things unchanged.",
+          "show": "Tired PFC defaults to 'Delay'"
+        },
+        {
+          "shot": "micro_decision_drain",
+          "say": "Notice how that mirrors your workday: after choosing outfits, breakfast, fifty emails, and meeting replies, your evening Prefrontal Cortex runs on fumes.",
+          "show": "Morning micro-choices drain fuel"
+        },
+        {
+          "shot": "routine_shield",
+          "say": "That is why surgeons, pilots, and high-output builders automate boring morning choices—same desk, same start window—to guard executive glucose for real bets.",
+          "show": "Fixed routines protect decision fuel"
+        },
+        {
+          "shot": "status_quo_statue",
+          "say": "By the time you face your actual big creative goals at night, one extra wrinkle flips your tired mind straight to the default setting: postpone until tomorrow.",
+          "show": "Default option = Wait until tomorrow"
+        },
+        {
+          "shot": "combined_paralysis",
+          "say": "Combine an overcrowded menu, fear of losing other paths, and a drained decision tank—and smart, ambitious people stay frozen at mile zero for months.",
+          "show": "Overchoice + Regret + Fatigue = Freeze"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "title": "The 3-Step Decisive Action Protocol",
+      "sentences": [
+        {
+          "shot": "rehook_cure",
+          "say": "So how do you smash through Analysis Paralysis without turning reckless—or spending another month rewriting goal lists you never touch?",
+          "show": "LATE RE-HOOK: How to unfreeze fast"
+        },
+        {
+          "shot": "rules_overview",
+          "say": "You don't need more clarity or another productivity app. You just need three structural rules that take your Prefrontal Cortex out of the bottleneck.",
+          "show": "3 structural decision protocols"
+        },
+        {
+          "shot": "step_funnel_two",
+          "say": "Protocol one: build a brutal Two-Option Funnel and a Parking Lot, inspired by the classic twenty-five-goals priority filter.",
+          "show": "STEP 1 · 2-Option Funnel + Parking Lot"
+        },
+        {
+          "shot": "funnel_visual",
+          "say": "Write all twenty tempting goals down, circle your top two or three for the next ninety days, and lock items four through twenty in an Avoid-At-All-Costs box.",
+          "show": "Top 2–3 active · Lock #4–20 away"
+        },
+        {
+          "shot": "kill_killers",
+          "say": "Because items four through twenty aren't weak—they are dangerous half-attractive traps designed solely to steal focus from your top two.",
+          "show": "Decent alternatives kill mastery"
+        },
+        {
+          "shot": "step_two_door",
+          "say": "Protocol two: separate One-Way Doors from Two-Way Doors before allowing yourself to agonize over any choice.",
+          "show": "STEP 2 · One-Way vs Two-Way Doors"
+        },
+        {
+          "shot": "door_split_logic",
+          "say": "Most daily agonizing—which camera, which book, which workout template, which headline—is a lightweight Two-Way Door you can walk right back out of next week.",
+          "show": "90% of stress = Reversible doors"
+        },
+        {
+          "shot": "door_60s_timer",
+          "say": "Reserve deep spreadsheets for rare irreversible bets. For every reversible Two-Way Door, set a sixty-second timer, choose, and step through.",
+          "show": "Reversible bet → 60-second rule"
+        },
+        {
+          "shot": "step_if_then",
+          "say": "Protocol three: combine Timeboxed Satisficing with an Implementation Intention, proven across ninety-four studies by psychologist Peter Gollwitzer.",
+          "show": "STEP 3 · Timebox + 'If-Then' Trigger"
+        },
+        {
+          "shot": "gollwitzer_rule",
+          "say": "Instead of open-ended researching, give yourself fifteen minutes to pick any option scoring eighty percent—then write an exact If-Then starting cue.",
+          "show": "Peter Gollwitzer (1999 · 94 studies)"
+        },
+        {
+          "shot": "if_then_example",
+          "say": "For example: after pouring morning coffee at eight AM, I write three hundred messy words on Project One—zero debate allowed.",
+          "show": "IF 8:00 AM coffee → THEN 300 messy words"
+        },
+        {
+          "shot": "ninety_percent_rule",
+          "say": "Pair that with the Ninety-Percent Rule: rate any tempting new project from zero to one hundred, and if it scores below ninety, cut it cleanly.",
+          "show": "Score < 90% → Automatic cut"
+        },
+        {
+          "shot": "feedback_beats_guess",
+          "say": "Action teaches your brain in ten minutes what twelve hours of hypothetical pros-and-cons lists will never reveal.",
+          "show": "10 min feedback > 12h guessing"
+        },
+        {
+          "shot": "unfrozen_payoff",
+          "say": "Once your workbench drops from twenty fuzzy possibilities down to one reversible two-way door and a scripted first cue, mental freeze vanishes instantly.",
+          "show": "1 active cue → Paralysis cleared"
+        },
+        {
+          "shot": "momentum_shift",
+          "say": "And the second that timer counts down and small real-world results appear, nervous tension turns into calm forward momentum.",
+          "show": "First tiny output flips momentum"
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "title": "[BRIDGE_TRANSITION]",
+      "sentences": [
+        {
+          "shot": "bridge_chain_fear",
+          "say": "Look how tightly Season One connects so far: Episode One exposed the Amygdala fear hiding behind procrastination, and Episode Two showed cheap dopamine crashing your baseline.",
+          "show": "EP01: Threat · EP02: Dopamine"
+        },
+        {
+          "shot": "bridge_chain_residue",
+          "say": "Then Episode Three revealed how endless tab-switching leaves Attention Residue clogging your working memory all afternoon.",
+          "show": "EP03: Attention Residue"
+        },
+        {
+          "shot": "bridge_ep04_done",
+          "say": "And today in Episode Four, you broke Analysis Paralysis by shrinking bloated goal menus down into decisive, reversible two-way doors.",
+          "show": "EP04 ✓ Choice overload solved"
+        },
+        {
+          "shot": "bridge_warning",
+          "say": "Yet there is one silent danger left—even after you know exactly what to start, why do old lazy routines still hijack your hands automatically?",
+          "show": "Why do old habits still take over?"
+        },
+        {
+          "shot": "bridge_basal_ganglia",
+          "say": "Because every time fear, scrolling, or indecision repeats long enough, a deeper ancient cluster called the Basal Ganglia records the whole loop on autopilot.",
+          "show": "Basal Ganglia automates avoidance"
+        },
+        {
+          "shot": "bridge_ep05",
+          "say": "In Episode Five—The Habit Loop: How Your Brain Automates Laziness—we open up that neural loop and show how to overwrite bad habits from the inside out.",
+          "show": "NEXT: THE HABIT LOOP (EP 05)"
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "title": "[SINGLE_OUTRO]",
+      "sentences": [
+        {
+          "shot": "outro_card",
+          "say": "Click Episode Five on screen now to dismantle The Habit Loop—and hit subscribe to CurioShift so you don't miss the final Season One protocol.",
+          "show": "Watch Ep 05: The Habit Loop →"
+        },
+        {
+          "shot": "outro_end",
+          "say": "Thanks for watching CurioShift—shrink your choices down to two, step through one door today, and see you inside Episode Five.",
+          "show": "Thanks for watching CurioShift!"
+        }
+      ]
+    }
+  ]
+}
+

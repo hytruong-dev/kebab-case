@@ -1,0 +1,69 @@
+{
+  "voice": {
+    "engine": "kokoro",
+    "voice": "am_michael",
+    "speed": 1.14,
+    "tempo": 1.08
+  },
+  "chapters": [
+    {
+      "id": "s6",
+      "title": "[SHORT_06]",
+      "sentences": [
+        {
+          "shot": "s6_01_hook",
+          "say": "Ten minutes of pure boredom can actually start rewiring your dopamine receptors.",
+          "show": "10 MIN OF BOREDOM|REWIRES DOPAMINE."
+        },
+        {
+          "shot": "s6_02_detox",
+          "say": "Most dopamine detoxes crash by Day Three because willpower fights your biology.",
+          "show": "WHY DAY-3 DETOXES|ALWAYS CRASH."
+        },
+        {
+          "shot": "s6_03_keys",
+          "say": "Adult brains only rewire when acetylcholine tags circuits during focused strain.",
+          "show": "FOCUS ONLY TAGS|YOUR SYNAPSES."
+        },
+        {
+          "shot": "s6_04_grind",
+          "say": "Grinding ten nonstop hours fails because wiring happens during offline rest.",
+          "show": "WIRING HAPPENS|DURING OFFLINE REST."
+        },
+        {
+          "shot": "s6_05_replay",
+          "say": "Brain scans show twenty minutes of quiet rest replays learning up to twenty times faster.",
+          "show": "20-MIN QUIET REST:|20X FASTER REPLAY."
+        },
+        {
+          "shot": "s6_06_morning",
+          "say": "Step one: zero scrolling for thirty minutes after waking—let sunlight set cortisol.",
+          "show": "NO SCROLL 30 MIN|AFTER WAKING UP."
+        },
+        {
+          "shot": "s6_07_boredom",
+          "say": "Step two: take ten minutes of zero-audio boredom to lower your craving threshold.",
+          "show": "10 MIN ZERO AUDIO|LOWERS CRAVINGS."
+        },
+        {
+          "shot": "s6_08_walk",
+          "say": "Stanford found a twenty-minute screen-free walk boosts creative ideas sixty percent.",
+          "show": "20-MIN WALK:|+60% NEW IDEAS."
+        },
+        {
+          "shot": "s6_09_sleep",
+          "say": "And write a five-minute tomorrow list before bed so deep sleep cements myelin.",
+          "show": "5-MIN BED LIST:|CEMENTS NEW WIRING."
+        },
+        {
+          "shot": "s6_10_cta",
+          "say": "Watch the full Seven-Day Neuroplasticity Reset Season Finale on CurioShift below.",
+          "show": "7-DAY BRAIN RESET|FULL FINALE ↓"
+        }
+      ]
+    }
+  ],
+  "slug": "curioshift-short-06",
+  "title": "10 Minutes of Boredom Rewires Your Dopamine #shorts",
+  "lang": "en"
+}

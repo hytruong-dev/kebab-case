@@ -1,0 +1,42 @@
+{
+ "intro": "The attached image shows the MASCOT and the exact flat 2D vector art style (Kurzgesagt-like editorial infographic on #0F172A navy with warm amber #F59E0B, coral #F43F5E, soft teal #2DD4BF). We will generate 25 separate illustration assets for ONE animated explainer video about The Habit Loop and Basal Ganglia Neuroscience. Each message requests exactly ONE image. Keep consistent style, clean geometric shapes, NO TEXT anywhere.",
+ "chat": "https://gemini.google.com/app/6063874ef66601a4",
+ "invariants": "STYLE for every image: flat 2D vector illustration, modern minimalist editorial infographic style (like Kurzgesagt), clean geometric shapes, crisp edges, subtle cel-shading, palette: deep navy #0F172A, slate #1E293B, warm amber #F59E0B, coral #F43F5E, off-white #F8FAFC, soft teal #2DD4BF, sky blue #38BDF8.",
+ "refs": [
+  "projects/brain-procrastination-ep01/assets/ref_mascot.png"
+ ],
+ "steps": [
+  [
+   "H1_loved_goal_dodge",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Atmospheric dark navy evening scene #0F172A: the same minimalist charcoal-turtleneck mascot character sits slumped on a dark couch holding a glowing phone while behind him a glowing golden acoustic guitar and clean canvas sit untouched inside a warm spotlight. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H2_mit_basal_maze",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Clean dramatic editorial illustration on deep navy #0F172A: glowing cross-section of a human brain showing the deep central Basal Ganglia glowing bright amber like an autopilot gear hub connected to a sleek geometric glowing T-maze. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H3_cue_hijack_wave",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Dramatic glowing editorial scene on deep navy #0F172A: a bright golden lightning cue button fires an electric amber shockwave across a dark room straight toward a glowing smartphone and sofa. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H4_identity_shield",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Atmospheric dark navy scene #0F172A: the minimalist thinker stands nervously in front of a massive glowing blank canvas while a dark coral shadow mirror looms behind him casting micro stress sparks. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H5_loop_rewriter",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Serene focused dark navy workspace #0F172A: three massive interlocking circular habit-loop gears—amber Cue, bright teal new Routine, glowing gold Reward—spinning smoothly in harmony beside a morning coffee mug. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H6_plasticity_bridge",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Atmospheric wide perspective on deep navy #0F172A: a dark dormant human brain circuit waking up with brilliant golden and teal electrical synapses ready for a seven-day neural upgrade. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "T1_thumb_habit",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). YouTube thumbnail focal illustration on solid dark navy #0F172A: dramatic close-up of the charcoal-turtleneck mascot tangled inside a glowing coral-and-amber circular gear loop while a bright golden goal door shines just out of reach on the right, clean empty negative space on top left. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "T2_thumb_autopilot",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). YouTube thumbnail focal illustration on solid dark navy #0F172A: large dramatic glowing human brain side-profile driven by a mechanical golden autopilot steering wheel inside the center while the front cortex sleeps dim, clean empty negative space on top left. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ]
+ ]
+}

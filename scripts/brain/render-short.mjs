@@ -36,9 +36,10 @@ const outDir = join(ROOT, "out");
 mkdirSync(outDir, { recursive: true });
 const outFile = join(outDir, `${slug}.mp4`);
 console.log(`Rendering BrainShort -> ${outFile} (${(props.total + props.tail).toFixed(2)}s @ 60fps 1080x1920)`);
+const PORT = process.env.REMOTION_PORT || "3312";
 execFileSync(
   process.execPath,
-  [CLI, "render", "src/index.ts", "BrainShort", outFile, `--props=${propsPath}`, "--codec=h264", "--crf=17", "--pixel-format=yuv420p"],
+  [CLI, "render", "src/index.ts", "BrainShort", outFile, `--props=${propsPath}`, `--port=${PORT}`, "--codec=h264", "--crf=17", "--pixel-format=yuv420p"],
   { cwd: REM, stdio: "inherit" }
 );
 console.log(`Rendered: ${outFile}`);

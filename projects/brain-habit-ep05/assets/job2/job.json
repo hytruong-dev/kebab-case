@@ -1,0 +1,46 @@
+{
+ "intro": "The attached image shows the MASCOT and the exact flat 2D vector art style (Kurzgesagt-like editorial infographic on #0F172A navy with warm amber #F59E0B, coral #F43F5E, soft teal #2DD4BF). We will generate 25 separate illustration assets for ONE animated explainer video about The Habit Loop and Basal Ganglia Neuroscience. Each message requests exactly ONE image. Keep consistent style, clean geometric shapes, NO TEXT anywhere.",
+ "chat": "https://gemini.google.com/app/d85933e0c66b3ae8",
+ "invariants": "STYLE for every image: flat 2D vector illustration, modern minimalist editorial infographic style (like Kurzgesagt), clean geometric shapes, crisp edges, subtle cel-shading, palette: deep navy #0F172A, slate #1E293B, warm amber #F59E0B, coral #F43F5E, off-white #F8FAFC, soft teal #2DD4BF, sky blue #38BDF8.",
+ "refs": [
+  "projects/brain-procrastination-ep01/assets/ref_mascot.png"
+ ],
+ "steps": [
+  [
+   "T3_thumb_cue",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). YouTube thumbnail focal illustration on solid dark navy #0F172A: dramatic split visual—a glowing coral lightning spark hijacking a smartphone on the left vs a calm glowing golden gear lock snapping shut on the right, clean empty negative space on top left. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "O110_t_maze",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A clean geometric dark-slate T-shaped maze track with a bright golden star target at one arm and glowing coral neural dots at the start entrance. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O111_oscilloscope_flat",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A sleek dark-slate oscilloscope monitor screen showing a bright teal waveform spiking high on the left and right edges while flatlining calm and quiet across the middle. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O112_cue_lightning",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A luminous golden lightning bolt spark striking a glowing ring button trigger on a dark-slate base. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O113_popcorn_bucket",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A classic striped coral-and-off-white cinema popcorn tub overflowing with puffy golden popcorn kernels. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O114_sofa_couch",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A cozy dark-slate minimalist sofa couch with a glowing coral smartphone resting right on the cushion. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O115_audio_book",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. Sleek glowing amber over-ear headphones resting over a tidy dark-slate audiobook player card. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O116_fist_celebrate",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A bright stylized golden star bursting cleanly out of a tiny celebratory teal checkmark spark burst. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O117_ego_mirror",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A sleek silver-framed standing mirror reflecting a cracked amber crown glowing gently with a warning coral rim. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ]
+ ]
+}

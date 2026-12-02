@@ -1,0 +1,115 @@
+{
+ "total": 43.105,
+ "items": [
+  {
+   "id": "d1_01",
+   "chapter": "d1",
+   "chapterTitle": "[SHORT_02]",
+   "first": true,
+   "shot": "d01_hook",
+   "show": "\"JUST FIVE MINUTES\"|ON YOUR PHONE.",
+   "start": 0.8,
+   "dur": 1.642,
+   "file": "vo/d1_01.wav"
+  },
+  {
+   "id": "d1_02",
+   "chapter": "d1",
+   "chapterTitle": "[SHORT_02]",
+   "first": false,
+   "shot": "d02_vanish",
+   "show": "90 MINUTES VANISH.|WORK FEELS PAINFUL.",
+   "start": 2.792,
+   "dur": 3.582,
+   "file": "vo/d1_02.wav"
+  },
+  {
+   "id": "d1_03",
+   "chapter": "d1",
+   "chapterTitle": "[SHORT_02]",
+   "first": false,
+   "shot": "d03_dopamine",
+   "show": "DOPAMINE ISN'T PLEASURE.|IT'S PURE CRAVING.",
+   "start": 6.724,
+   "dur": 3.32,
+   "file": "vo/d1_03.wav"
+  },
+  {
+   "id": "d1_04",
+   "chapter": "d1",
+   "chapterTitle": "[SHORT_02]",
+   "first": false,
+   "shot": "d04_slot",
+   "show": "EVERY SWIPE =|A SLOT MACHINE.",
+   "start": 10.393,
+   "dur": 4.715,
+   "file": "vo/d1_04.wav"
+  },
+  {
+   "id": "d1_05",
+   "chapter": "d1",
+   "chapterTitle": "[SHORT_02]",
+   "first": false,
+   "shot": "d05_wanting",
+   "show": "WANTING 100%.|ENJOYING ZERO.",
+   "start": 15.458,
+   "dur": 5.11,
+   "file": "vo/d1_05.wav"
+  },
+  {
+   "id": "d1_06",
+   "chapter": "d1",
+   "chapterTitle": "[SHORT_02]",
+   "first": false,
+   "shot": "d06_seesaw",
+   "show": "PLEASURE & PAIN|SHARE ONE SEESAW.",
+   "start": 20.918,
+   "dur": 2.987,
+   "file": "vo/d1_06.wav"
+  },
+  {
+   "id": "d1_07",
+   "chapter": "d1",
+   "chapterTitle": "[SHORT_02]",
+   "first": false,
+   "shot": "d07_crash",
+   "show": "CHEAP SPIKES SLAM|YOU BELOW ZERO.",
+   "start": 24.255,
+   "dur": 4.391,
+   "file": "vo/d1_07.wav"
+  },
+  {
+   "id": "d1_08",
+   "chapter": "d1",
+   "chapterTitle": "[SHORT_02]",
+   "first": false,
+   "shot": "d08_silent",
+   "show": "EVEN ON SILENT,|IT DRAINS YOUR BRAIN.",
+   "start": 28.996,
+   "dur": 4.183,
+   "file": "vo/d1_08.wav"
+  },
+  {
+   "id": "d1_09",
+   "chapter": "d1",
+   "chapterTitle": "[SHORT_02]",
+   "first": false,
+   "shot": "d09_reset",
+   "show": "ANOTHER ROOM.|45 MINUTES.",
+   "start": 33.53,
+   "dur": 4.455,
+   "file": "vo/d1_09.wav"
+  },
+  {
+   "id": "d1_10",
+   "chapter": "d1",
+   "chapterTitle": "[SHORT_02]",
+   "first": false,
+   "shot": "d10_cta",
+   "show": "3 RESET STEPS|FULL VIDEO BELOW",
+   "start": 38.334,
+   "dur": 4.421,
+   "file": "vo/d1_10.wav"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "intro": "The attached image shows the MASCOT and the exact flat 2D vector art style (Kurzgesagt-like editorial infographic on #0F172A navy with warm amber #F59E0B, coral #F43F5E, soft teal #2DD4BF). We will generate 24 separate illustration assets for ONE animated explainer video about Attention Residue and Task Switching. Each message requests exactly ONE image. Keep consistent style, clean geometric shapes, NO TEXT anywhere.",
+ "chat": null,
+ "invariants": "STYLE for every image: flat 2D vector illustration, modern minimalist editorial infographic style (like Kurzgesagt), clean geometric shapes, crisp edges, subtle cel-shading, palette: deep navy #0F172A, slate #1E293B, warm amber #F59E0B, coral #F43F5E, off-white #F8FAFC, soft teal #2DD4BF, sky blue #38BDF8.",
+ "refs": [
+  "projects/brain-procrastination-ep01/assets/ref_mascot.png"
+ ],
+ "steps": [
+  [
+   "H1_tab_storm",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Atmospheric dark navy evening desk workspace: the same minimalist charcoal-turtleneck mascot character stares exhausted at a laptop surrounded by a swirling storm of glowing coral and sky-blue browser tab frames. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H2_switch_track",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Dramatic overhead cross-section of a glowing human prefrontal cortex on deep navy #0F172A acting like a narrow golden single-lane railway bridge where glowing sparks ping-pong frantically back and forth. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H3_stanford_filter",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Clean editorial infographic chamber on deep navy #0F172A: a gleaming golden mesh funnel clogged by chaotic bouncing coral triangles and notifications while a calm blue beam struggles to get through. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H4_residue_threads",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Dramatic moody scene on deep navy #0F172A: the minimalist thinker works at a blank laptop on the right while glowing coral elastic threads stretch backward from his head toward a ghostly hovering unread message. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H5_clear_protocol",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Serene balanced desk workspace on deep navy #0F172A: warm amber lamp illuminating an open pocket index card beside a neat sealed slate folder, a sleek hourglass, and a single crisp glowing golden work window. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H6_paralysis_bridge",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Atmospheric wide perspective on deep navy #0F172A: the minimalist thinker stands at a clean glowing threshold looking up at eight towering glowing amber and coral branching signpost arrows splitting into shadow. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "T1_thumb_residue",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). YouTube thumbnail focal illustration on solid dark navy #0F172A: huge dramatic side-profile human head filled with a glowing golden brain being pulled backward by tangled neon-coral elastic threads attached to swirling glowing browser tabs and red alert envelopes, clean empty negative space on top left. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "T2_thumb_iq_drop",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). YouTube thumbnail focal illustration on solid dark navy #0F172A: dramatic close-up of the charcoal-turtleneck mascot gripping his head in shock as glowing blue energy drains out of his glowing brain into dozens of overlapping floating browser windows, clean empty negative space on top left. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ]
+ ]
+}

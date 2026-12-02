@@ -1,0 +1,355 @@
+{
+  "voice": {
+    "engine": "kokoro",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "tempo": 1.12
+  },
+  "chapters": [
+    {
+      "id": "c1",
+      "title": "Why You Dodge Goals You Love",
+      "sentences": [
+        {
+          "shot": "hook_loved_goal",
+          "say": "Look closely at the dream project sitting on your desk right now—coding your app, sketching, learning guitar, or building a side business.",
+          "show": "The dream goal you actually love"
+        },
+        {
+          "shot": "hook_thumb_hijack",
+          "say": "Nobody forced you to pick this goal; you genuinely love it, yet every evening your thumb taps a mindless feed before you even notice standing up.",
+          "show": "You love it · Yet you still dodge it"
+        },
+        {
+          "shot": "hook_shame_lie",
+          "say": "You tell yourself you must secretly lack discipline or passion, because if you truly cared, starting would feel effortless.",
+          "show": "Self-blame: 'Maybe I lack passion'"
+        },
+        {
+          "shot": "hook_months_lost",
+          "say": "So months slip past while you read tutorials and buy gear for the thing you love, yet never actually sit down to ship page one.",
+          "show": "Months lost · Endless prep, zero output"
+        },
+        {
+          "shot": "hook_basal_reveal",
+          "say": "That guilt is dead wrong: your prefrontal cortex did not change its mind—your Basal Ganglia quietly put avoidance on silent autopilot.",
+          "show": "Basal Ganglia automated your dodge"
+        },
+        {
+          "shot": "hook_promise",
+          "say": "Over the next ten minutes, we unlock MIT brain-chunking recordings, why passion triggers cortisol, and a three-step loop rewriter that works without willpower.",
+          "show": "MIT brain scans · 3-step loop rewriter"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "title": "MIT's Maze & Basal Ganglia Chunking",
+      "sentences": [
+        {
+          "shot": "graybiel_lab_2005",
+          "say": "In a landmark series of experiments at MIT, neuroscientist Ann Graybiel wired tiny electrodes inside the brains of rats navigating a chocolate maze.",
+          "show": "Ann Graybiel (MIT · Nature / PNAS)"
+        },
+        {
+          "shot": "maze_day_one",
+          "say": "On day one, every turn required full conscious effort: the rat sniffed every corner, and its prefrontal decision cortex lit up like a Christmas tree.",
+          "show": "Day 1: Prefrontal Cortex firing nonstop"
+        },
+        {
+          "shot": "maze_day_ten",
+          "say": "By week two, something uncanny appeared on the oscilloscope: once the rat entered the maze, its thinking cortex went almost completely silent in the middle.",
+          "show": "Week 2: Thinking brain goes silent"
+        },
+        {
+          "shot": "graybiel_maze_chunk",
+          "say": "Instead, a deep almond-sized hub called the Dorsolateral Striatum fired a crisp burst at the start click, shut off during the run, and fired again at the chocolate.",
+          "show": "Chunked into Basal Ganglia autopilot"
+        },
+        {
+          "shot": "chunking_power_save",
+          "say": "Neuroscientists call this chunking: your brain compresses a fifty-step sequence into one automatic macro so your expensive cortex can power down.",
+          "show": "50 steps → 1 automatic neural macro"
+        },
+        {
+          "shot": "chunking_blindspot",
+          "say": "The catch is brutal: the Basal Ganglia has zero moral compass—it chunks bad evening scroll loops using the exact same machinery as brushing your teeth.",
+          "show": "Cannot tell good habits from traps"
+        },
+        {
+          "shot": "wood_43_percent",
+          "say": "Researcher Wendy Wood at USC tracked real adults with experience-sampling diaries and found roughly forty-three percent of daily actions happen purely on habit autopilot.",
+          "show": "Wendy Wood (USC): ~43% on autopilot"
+        },
+        {
+          "shot": "wood_stale_popcorn",
+          "say": "In one famous experiment by Neal and Wood, moviegoers were handed week-old stale popcorn—yet regular cinema snackers ate seventy percent as much simply because the dark room fired their cue.",
+          "show": "Stale popcorn eaten on pure theater cue"
+        },
+        {
+          "shot": "tired_pfc_yield",
+          "say": "Even worse, whenever you feel stressed, hungry, or tired after work, your exhausted prefrontal CEO hands the steering wheel straight back to those old chunks.",
+          "show": "Tired PFC → Old chunks take control"
+        },
+        {
+          "shot": "striatum_energy_math",
+          "say": "Why does your brain guard those chunks so fiercely? Because conscious thinking burns nearly twenty percent of your body's resting glucose, while autopilot runs almost free.",
+          "show": "20% resting energy vs Free autopilot"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "title": "The Cue Hijack & Dopamine Prediction",
+      "sentences": [
+        {
+          "shot": "schultz_1997",
+          "say": "To understand why you sit down to work and suddenly grab your phone instead, look at Wolfram Schultz's famous nineteen ninety-seven dopamine discovery.",
+          "show": "Wolfram Schultz (1997 · Science)"
+        },
+        {
+          "shot": "schultz_cue_shift",
+          "say": "Before learning, dopamine spiked only when juice hit the monkey's tongue; weeks later, dopamine spiked the millisecond the predictive light cue flashed.",
+          "show": "Dopamine shifts from Reward → Cue"
+        },
+        {
+          "shot": "cue_craving_bridge",
+          "say": "That tiny neurochemical jump before the reward is craving—an electrical itch demanding you complete the routine to close the loop.",
+          "show": "Cue triggers an instant craving itch"
+        },
+        {
+          "shot": "schultz_rpe_crash",
+          "say": "If the cue flashes and you withhold the expected payoff, dopamine plunges sharply below baseline, creating a physical ache your brain reads as boredom or dread.",
+          "show": "Blocked reward → Dopamine crashes"
+        },
+        {
+          "shot": "four_hidden_cues",
+          "say": "Most people think habit cues are just phone pings, yet Wendy Wood's lab proved four invisible triggers hijack you silently: location, time, mood, and preceding action.",
+          "show": "4 invisible cues: Place · Time · Mood · Action"
+        },
+        {
+          "shot": "couch_trigger_example",
+          "say": "Walking past your bedroom couch at eight PM after dinner fires the exact same cue cascade as a slot machine lever, even with your phone on silent.",
+          "show": "8 PM Couch = Silent slot-machine cue"
+        },
+        {
+          "shot": "cue_blind_willpower",
+          "say": "Trying to fight a wired cue with pure motivation is like yelling at your knee not to jerk when a doctor taps your tendon with a rubber hammer.",
+          "show": "Willpower loses to wired reflexes"
+        },
+        {
+          "shot": "friction_20s_rule",
+          "say": "Behavioral researcher Shawn Achor demonstrated the twenty-second rule: adding just twenty seconds of physical friction collapses an automatic bad loop overnight.",
+          "show": "Shawn Achor: The 20-Second Friction Rule"
+        },
+        {
+          "shot": "twenty_sec_example",
+          "say": "Putting your phone charger in the kitchen rather than beside your bed turns an unconscious reflex back into a conscious decision your lazy brain skips.",
+          "show": "20s extra effort kills autopilot"
+        },
+        {
+          "shot": "ward_phone_drain",
+          "say": "Adrian Ward's University of Texas study even proved that keeping your silent phone face-down on your desk drains working memory just by reminding your brain the loop is one reach away.",
+          "show": "UT Austin: Silent phone on desk drains IQ"
+        },
+        {
+          "shot": "cue_stack_hidden",
+          "say": "Even subtle emotional states—feeling slightly lonely, bored, or mentally drained at four PM—act as reliable internal cues that launch your old phone-checking routine.",
+          "show": "4 PM fatigue = Hidden internal cue"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "title": "Identity Threat: Why Passion Triggers Avoidance",
+      "sentences": [
+        {
+          "shot": "rehook_love_paradox",
+          "say": "Wait a second: if habit loops just chase easy dopamine, why do you dodge the creative project or skill you genuinely love—even when no distractions are around?",
+          "show": "RE-HOOK: Why dodge goals you LOVE?"
+        },
+        {
+          "shot": "stakes_too_high",
+          "say": "Here is the hidden twist nobody talks about: chores you barely care about carry zero ego risk, while goals you love are wired straight to your identity.",
+          "show": "Loved goals = High identity stakes"
+        },
+        {
+          "shot": "identity_threat_pain",
+          "say": "When you open that music file, canvas, or business plan, your amygdala whispers: what if your best effort proves you are actually mediocre?",
+          "show": "'What if my best isn't good enough?'"
+        },
+        {
+          "shot": "micro_cortisol_cue",
+          "say": "That quiet flash of self-doubt releases a pinch of cortisol, and your Basal Ganglia immediately tags the blank page itself as a stress cue.",
+          "show": "Blank page tagged as a threat cue"
+        },
+        {
+          "shot": "relief_loop_switch",
+          "say": "Because your brain hates unresolved tension, it fires your fastest stress-relief habit: checking messages, cleaning your desk, or watching one quick breakdown.",
+          "show": "Stress cue → Instant relief loop"
+        },
+        {
+          "shot": "shame_relief_cycle",
+          "say": "Each time avoidance lowers your anxiety for five minutes, your Basal Ganglia stamps that dodge with relief dopamine—strengthening procrastination every night.",
+          "show": "Relief reinforces the avoidance loop"
+        },
+        {
+          "shot": "predictable_win_trap",
+          "say": "Notice the cruel math: finishing a hard song or codebase offers uncertain payoff weeks later, while scrolling delivers a guaranteed zero-risk dopamine hit in three seconds.",
+          "show": "Uncertain mastery vs Guaranteed 3s hit"
+        },
+        {
+          "shot": "brewer_craving_study",
+          "say": "Neuroscientist Judson Brewer at Brown University scanned habit loops and showed we keep repeating unhelpful routines because our brain remembers an outdated relief score.",
+          "show": "Judson Brewer (Brown Univ.): Outdated score"
+        },
+        {
+          "shot": "guilt_feeds_loop",
+          "say": "Worse still, beating yourself up afterward creates fresh emotional pain, which becomes the next cue that pushes you straight back into scrolling tomorrow.",
+          "show": "Guilt → Fresh stress → Next loop"
+        },
+        {
+          "shot": "delete_myth",
+          "say": "Once a neural habit pathway is myelinated inside your striatum, you can never surgically erase it—you can only overwrite the middle routine.",
+          "show": "Cannot delete loops · Only overwrite"
+        },
+        {
+          "shot": "perfection_shield",
+          "say": "To your amygdala, planning forever feels noble and safe, whereas shipping imperfect work exposes your identity to real-world judgment.",
+          "show": "Planning feels safe · Shipping feels exposed"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "title": "The 3-Step Habit Loop Rewriter",
+      "sentences": [
+        {
+          "shot": "rehook_rewriter",
+          "say": "So how do you overwrite an entrenched avoidance loop for a goal you love without relying on fragile willpower or quitting every screen on earth?",
+          "show": "LATE RE-HOOK: How to overwrite a loop?"
+        },
+        {
+          "shot": "golden_rule_overview",
+          "say": "Behavioral neuroscience converges on the Golden Rule of Habit Change: keep the old cue, slash start friction to zero, and swap in a wired sixty-second reward.",
+          "show": "Keep Cue · Swap Routine · Tag Reward"
+        },
+        {
+          "shot": "step1_keep_cue",
+          "say": "Step one: stop fighting your strongest daily cue—anchor your loved goal directly to an existing cue that already fires reliably like morning coffee or shutting your laptop.",
+          "show": "STEP 1 · Hijack an existing cue"
+        },
+        {
+          "shot": "cue_stacking_card",
+          "say": "Instead of vague intentions like work out more, write a tight trigger: after I pour my morning mug, I immediately open one draft for ten minutes.",
+          "show": "Cue + Existing habit = Zero decision"
+        },
+        {
+          "shot": "step2_two_min_bypass",
+          "say": "Step two: shrink the entry routine below your amygdala's identity-threat radar by setting a ridiculous minimum—two messy minutes or fifty awful words.",
+          "show": "STEP 2 · Shrink start below threat radar"
+        },
+        {
+          "shot": "zeigarnik_momentum",
+          "say": "You are not trying to finish the masterpiece in two minutes; you are sneaking past the Basal Ganglia gatekeeper before cortisol can trigger an escape.",
+          "show": "Sneak past threat · Momentum takes over"
+        },
+        {
+          "shot": "step3_temptation_bundle",
+          "say": "Step three: fix the missing immediate payoff using Wharton professor Katy Milkman's twenty fourteen Temptation Bundling breakthrough.",
+          "show": "STEP 3 · Temptation Bundling (Wharton)"
+        },
+        {
+          "shot": "milkman_51_stat",
+          "say": "In Milkman's randomized trial, participants who paired workouts exclusively with gripping audiobooks visited the gym fifty-one percent more often than controls.",
+          "show": "+51% follow-through with paired reward"
+        },
+        {
+          "shot": "fogg_shine_tag",
+          "say": "Pair that with Stanford researcher BJ Fogg's sixty-second rule: celebrate the instant you finish—fist pump, checkmark, or favorite espresso—so dopamine tags the new loop.",
+          "show": "BJ Fogg: Tag dopamine within 60s"
+        },
+        {
+          "shot": "brewer_update_value",
+          "say": "Finally, use Judson Brewer's curiosity lens whenever you slip into doomscrolling: notice the hollow eye strain so your cortex updates its outdated reward score to zero.",
+          "show": "Spot hollow scrolling → Score drops to 0"
+        },
+        {
+          "shot": "lally_66_days",
+          "say": "And ignore the twenty-one-day myth: Phillippa Lally's University College London study showed real habits take roughly sixty-six days on average—and missing a single day caused zero damage.",
+          "show": "UCL (66 days): Missing 1 day hurts 0%"
+        },
+        {
+          "shot": "never_miss_twice",
+          "say": "All that breaks a new habit is turning one tired slip into three straight nights of guilt, so adopt the simple rule: never miss twice in a row.",
+          "show": "Golden recovery rule: Never miss twice"
+        },
+        {
+          "shot": "loop_rewired_win",
+          "say": "Within weeks of pairing a reliable cue, zero-ego entry, and immediate sensory reward, your Basal Ganglia flips from dodging your passion to craving it.",
+          "show": "Weeks later → Passion runs on autopilot"
+        },
+        {
+          "shot": "environment_design",
+          "say": "Make your desired cue unmistakable too: leave your acoustic guitar on a stand in the hallway or your sketchbook open with a pen already uncapped.",
+          "show": "Make the right cue 10× more obvious"
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "title": "[BRIDGE_TRANSITION] -> Episode 06",
+      "sentences": [
+        {
+          "shot": "bridge_s1_chain",
+          "say": "Notice the five-step neural map we have uncovered across this series: Amygdala fear triggers avoidance, cheap dopamine wrecks baseline drive, and tab switching leaves residue.",
+          "show": "EP01 Fear · EP02 Dopamine · EP03 Residue"
+        },
+        {
+          "shot": "bridge_ep04_ep05",
+          "say": "Then choice overload freezes your prefrontal cortex, while your Basal Ganglia quietly locks those escape habits onto silent autopilot.",
+          "show": "EP04 Overchoice · EP05 Habit Loop"
+        },
+        {
+          "shot": "bridge_one_problem",
+          "say": "Yet one massive biological question remains before we wrap Season One: what if your dopamine receptors and attention circuits themselves feel burned out?",
+          "show": "Wait: What if your hardware feels fried?"
+        },
+        {
+          "shot": "bridge_plasticity_clue",
+          "say": "Adult brains cannot simply wish new wiring into existence—synapses only physically rewire when two rare neurochemicals fire during focused strain and offline replay.",
+          "show": "Synapses need 2 switches + offline replay"
+        },
+        {
+          "shot": "bridge_ep06",
+          "say": "In Episode Six, the Season One Finale, we assemble the exact Seven-Day Neuroplasticity Reset to rebuild your baseline focus from the cellular level up.",
+          "show": "NEXT FINALE: 7-Day Neuroplasticity Reset"
+        },
+        {
+          "shot": "bridge_mega_teaser",
+          "say": "When we finish Episode Six next, we also unlock the complete one-hour Season One Neuroscience Blueprint tying every brain lever together.",
+          "show": "Completes the 1-Hour Season 1 Blueprint"
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "title": "[SINGLE_OUTRO]",
+      "sentences": [
+        {
+          "shot": "outro_card",
+          "say": "Click the card on screen right now to watch Episode Six: The Seven-Day Neuroplasticity Reset That Rewires Your Brain.",
+          "show": "Watch Ep 06: 7-Day Neuroplasticity Reset →"
+        },
+        {
+          "shot": "outro_end",
+          "say": "Subscribe to CurioShift if you want science-backed upgrades for your mind—and I will see you in the Season One Finale.",
+          "show": "Thanks for watching CurioShift!"
+        }
+      ]
+    }
+  ],
+  "slug": "brain-habit-ep05",
+  "title": "The Habit Loop: Why You Avoid Goals You Actually Love",
+  "lang": "en"
+}

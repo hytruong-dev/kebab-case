@@ -1,0 +1,9 @@
+{
+  "ep": "ep03",
+  "audioDir": "short03",
+  "tail": 0.48,
+  "short": true,
+  "ticks": ["a07_twentythree", "a09_bookmark"],
+  "alarms": [["a02_iq_drop", 0.45], ["a08_zeigarnik", 0.55]]
+}
+

@@ -232,6 +232,121 @@ const DoorImg: React.FC<{ open: number }> = ({ open }) => {
 };
 export const Moon = obj<P>("O55_moon", 200, 200);
 
+/* ---------- EP02 cheap-dopamine objects (Gemini assets) ---------- */
+export const SlotMachine = obj<P & { pull?: number }>("O60_slot_machine", 280, 320, {
+  under: (p) => (p.pull ? <circle r={170} fill={C.coral} opacity={0.22 * p.pull} /> : null),
+});
+export const Thermostat = obj<P & { heat?: number }>("O61_thermostat", 260, 260, {
+  under: (p) => (p.heat ? <circle r={155} fill={p.heat > 0.6 ? C.coral : C.amber} opacity={0.22 * p.heat} /> : null),
+});
+export const BatteryLow = obj<P>("O62_battery_low", 190, 290);
+export const BatteryFull = obj<P>("O63_battery_full", 190, 290, {
+  under: () => <circle r={155} fill={C.teal} opacity={0.18} />,
+});
+export const CoinFlip: React.FC<P & { spin?: number }> = (p) => (
+  <G {...p} rot={(p.rot ?? 0) + (p.spin ?? 0) * 360}><Im n="O64_coin_flip" w={190} h={190} /></G>
+);
+export const IceTub = obj<P>("O65_ice_tub", 300, 260);
+export const RunningShoe = obj<P>("O66_running_shoe", 270, 200);
+export const Donut = obj<P>("O67_donut_sugar", 220, 220);
+export const ScrollFeed = obj<P>("O68_scroll_feed", 220, 340);
+export const Receptor = obj<P & { dim?: number }>("O69_receptor_lock", 300, 260, {
+  over: (p) => (p.dim ? <circle r={120} fill="#0F172A" opacity={0.45 * p.dim} /> : null),
+});
+export const Gremlin: React.FC<P & { t?: number }> = (p) => (
+  <G {...p} y={p.y + Math.sin((p.t ?? 0) * 8) * 6}><Im n="O70_gremlin_pain" w={190} h={210} /></G>
+);
+export const DecoyEgg = obj<P>("O71_bird_egg", 300, 250);
+export const CoffeeCup = obj<P>("O72_coffee_cup", 210, 230);
+export const MemoryCubes: React.FC<P & { pull?: number }> = (p) => (
+  <G {...p} x={p.x + (p.pull ?? 0) * 40}><Im n="O73_memory_cubes" w={250} h={250} /></G>
+);
+export const NotebookWindow = obj<P>("O74_notebook_window", 300, 270);
+
+/* ---------- EP03 attention-residue objects (Gemini assets) ---------- */
+export const BrowserTabs = obj<P>("O80_browser_tabs", 320, 270);
+export const RailwaySwitch = obj<P>("O81_railway_switch", 310, 240);
+export const GhostTab = obj<P & { t?: number }>("O82_ghost_tab", 270, 240, {
+  under: (p) => <circle r={150} fill={C.coral} opacity={0.18 + 0.08 * Math.sin((p.t ?? 0) * 5)} />,
+});
+export const SieveFilter = obj<P>("O83_sieve_filter", 290, 290);
+export const IqGauge = obj<P>("O84_iq_gauge", 310, 220);
+export const FlowWave = obj<P>("O85_flow_wave", 330, 220);
+export const StickyThread = obj<P>("O86_sticky_thread", 270, 270);
+export const ClipboardPlan = obj<P>("O87_clipboard_plan", 260, 310);
+export const InboxTray = obj<P>("O88_inbox_tray", 300, 230);
+export const TimerHourglass = obj<P>("O89_timer_25", 230, 300);
+export const CompassArrows = obj<P>("O90_compass_arrows", 290, 290);
+export const HeadSpotlight = obj<P>("O91_head_spotlight", 310, 270);
+export const ShredderGear = obj<P & { t?: number }>("O92_shredder_gear", 280, 260, {
+  under: (p) => <circle r={145} fill={C.amber} opacity={0.14 + 0.08 * Math.sin((p.t ?? 0) * 6)} />,
+});
+export const QuietFolder = obj<P>("O93_quiet_folder", 260, 290);
+export const PenNote = obj<P>("O94_pen_note", 290, 240);
+
+/* ---------- EP04 analysis-paralysis objects (Gemini assets) ---------- */
+export const SignpostMaze = obj<P>("O95_signpost_maze", 290, 310);
+export const JamJars24 = obj<P>("O96_jam_jars_24", 310, 270);
+export const JamJars6 = obj<P>("O97_jam_jars_6", 310, 240);
+export const RamChipFull = obj<P & { t?: number }>("O98_ram_chip_full", 280, 280, {
+  under: (p) => <circle r={150} fill={C.coral} opacity={0.16 + 0.08 * Math.sin((p.t ?? 0) * 7)} />,
+});
+export const ScaleOverload = obj<P>("O99_scale_overload", 310, 270);
+export const BrainFreezeIce = obj<P>("O100_brain_freeze_ice", 280, 280);
+export const TwoDoors = obj<P>("O101_two_doors", 320, 250);
+export const ParkingLot = obj<P>("O102_parking_lot", 290, 270);
+export const MagnifyingLoop = obj<P>("O103_magnifying_loop", 280, 280);
+export const CheckeredFinish = obj<P>("O104_checkered_finish", 270, 290);
+export const StoneStatue = obj<P>("O105_stone_statue", 260, 300);
+export const DiceChoice = obj<P>("O106_dice_choice", 280, 250);
+export const BasalLoop = obj<P & { t?: number }>("O107_basal_loop", 280, 280, {
+  under: (p) => <circle r={145} fill={C.amber} opacity={0.15 + 0.08 * Math.sin((p.t ?? 0) * 5)} />,
+});
+export const RadarPing = obj<P & { t?: number }>("O108_radar_ping", 280, 280, {
+  under: (p) => <circle r={145} fill={C.coral} opacity={0.16 + 0.08 * Math.sin((p.t ?? 0) * 6)} />,
+});
+export const FunnelTwo = obj<P>("O109_funnel_two", 280, 300);
+
+/* ---------- EP05 habit-loop objects (Gemini assets) ---------- */
+export const TMaze = obj<P>("O110_t_maze", 300, 270);
+export const OscilloscopeFlat = obj<P>("O111_oscilloscope_flat", 310, 260);
+export const CueLightning = obj<P & { t?: number }>("O112_cue_lightning", 270, 270, {
+  under: (p) => <circle r={140} fill={C.amber} opacity={0.16 + 0.08 * Math.sin((p.t ?? 0) * 7)} />,
+});
+export const PopcornBucket = obj<P>("O113_popcorn_bucket", 260, 290);
+export const SofaCouch = obj<P>("O114_sofa_couch", 320, 240);
+export const AudioBook = obj<P>("O115_audio_book", 290, 260);
+export const FistCelebrate = obj<P>("O116_fist_celebrate", 270, 270);
+export const EgoMirror = obj<P>("O117_ego_mirror", 260, 310);
+export const TwoMinSand = obj<P>("O118_two_min_sand", 240, 290);
+export const Calendar66 = obj<P>("O119_calendar_66", 290, 290);
+export const ChargerPlug = obj<P>("O120_charger_plug", 280, 260);
+export const CortisolDrop = obj<P>("O121_cortisol_drop", 250, 290);
+export const CueChain = obj<P>("O122_cue_chain", 300, 250);
+export const RadarEye = obj<P>("O123_radar_eye", 290, 270);
+export const GuitarSketch = obj<P>("O124_guitar_sketch", 310, 270);
+export const PlasticSwitch = obj<P>("O125_plastic_switch", 290, 260);
+
+/* ---------- EP06 neuroplasticity-reset objects (Gemini assets) ---------- */
+export const WetClayBrain = obj<P>("O126_wet_clay_brain", 300, 270);
+export const SynapseLock = obj<P>("O127_synapse_lock", 300, 270);
+export const ChemKeyPair = obj<P>("O128_chem_key_pair", 300, 270);
+export const SpotlightEye = obj<P>("O129_spotlight_eye", 300, 270);
+export const SeesawPain = obj<P>("O130_seesaw_pain", 320, 260);
+export const UltradianWave = obj<P>("O131_ultradian_wave", 300, 280);
+export const NsdrMoon = obj<P & { t?: number }>("O132_nsdr_moon", 290, 280, {
+  under: (p) => <circle r={145} fill={C.teal} opacity={0.14 + 0.06 * Math.sin((p.t ?? 0) * 4)} />,
+});
+export const MyelinWrap = obj<P>("O133_myelin_wrap", 310, 260);
+export const SunlightOrb = obj<P>("O134_sunlight_orb", 290, 280);
+export const GrayscalePhone = obj<P>("O135_grayscale_phone", 240, 310);
+export const WalkingShoe = obj<P>("O136_walking_shoe", 300, 240);
+export const BedsidePad = obj<P>("O137_bedside_pad", 280, 280);
+export const SevenBlocks = obj<P>("O138_seven_blocks", 320, 260);
+export const StageSpotlight = obj<P>("O139_stage_spotlight", 300, 280);
+export const ReceptorsUp = obj<P>("O140_receptors_up", 300, 270);
+export const Season1Compass = obj<P>("O141_season1_compass", 290, 290);
+
 /** O22 balance scale (900x692, w=560). Pans sit around (±174, 58); props rest INSIDE the pans instead of floating above ropes. */
 export const Scale: React.FC<P & { tilt?: number; left?: React.ReactNode; right?: React.ReactNode }> = ({ tilt = 0, left, right, ...p }) => {
   const a = tilt * 7;

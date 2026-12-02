@@ -1,0 +1,42 @@
+{
+ "intro": "The attached image shows the MASCOT and the exact flat 2D vector art style (Kurzgesagt-like editorial infographic on #0F172A navy with warm amber #F59E0B, coral #F43F5E, soft teal #2DD4BF). We will generate 24 separate illustration assets for ONE animated explainer video about Analysis Paralysis and Overchoice. Each message requests exactly ONE image. Keep consistent style, clean geometric shapes, NO TEXT anywhere.",
+ "chat": "https://gemini.google.com/app/fdacbc55dabe6d92",
+ "invariants": "STYLE for every image: flat 2D vector illustration, modern minimalist editorial infographic style (like Kurzgesagt), clean geometric shapes, crisp edges, subtle cel-shading, palette: deep navy #0F172A, slate #1E293B, warm amber #F59E0B, coral #F43F5E, off-white #F8FAFC, soft teal #2DD4BF, sky blue #38BDF8.",
+ "refs": [
+  "projects/brain-procrastination-ep01/assets/ref_mascot.png"
+ ],
+ "steps": [
+  [
+   "O102_parking_lot",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A clean dark-slate organizer tray holding two bright glowing golden priority tokens on top and a sealed grey compartment locked below. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O103_magnifying_loop",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A sleek amber-and-slate magnifying glass circling endlessly along a glowing circular coral dashed track loop. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O104_checkered_finish",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A clean glowing teal podium holding a bright golden star emblem illuminated inside an upright beam of light. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O105_stone_statue",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A minimalist stylized dark-slate hourglass figure locked stationary behind translucent glowing coral pause bars. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O106_dice_choice",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A sleek single golden minimalist cube die resting calmly beside a glowing bright teal check badge. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O107_basal_loop",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. Three clean geometric curved arrows—two amber and one coral—interlocked into a tight glowing circular perpetual motion ring. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O108_radar_ping",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. Concentric glowing coral sonar target rings radiating around a confused spinning metallic compass needle. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O109_funnel_two",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A sleek tilted dark-slate funnel narrowing ten falling coral spheres smoothly down into only two bright glowing golden spheres exiting the bottom. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ]
+ ]
+}

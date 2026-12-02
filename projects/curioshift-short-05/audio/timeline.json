@@ -1,0 +1,115 @@
+{
+ "total": 49.608,
+ "items": [
+  {
+   "id": "s5_01",
+   "chapter": "s5",
+   "chapterTitle": "[SHORT_05]",
+   "first": true,
+   "shot": "s5_01_hook",
+   "show": "WHY DO YOU DODGE|GOALS YOU LOVE?",
+   "start": 0.8,
+   "dur": 3.45,
+   "file": "vo/s5_01.wav"
+  },
+  {
+   "id": "s5_02",
+   "chapter": "s5",
+   "chapterTitle": "[SHORT_05]",
+   "first": false,
+   "shot": "s5_02_chunk",
+   "show": "43% OF YOUR DAY|IS PURE AUTOPILOT.",
+   "start": 4.6,
+   "dur": 4.785,
+   "file": "vo/s5_02.wav"
+  },
+  {
+   "id": "s5_03",
+   "chapter": "s5",
+   "chapterTitle": "[SHORT_05]",
+   "first": false,
+   "shot": "s5_03_mit",
+   "show": "MIT SCANS: THINKING|BRAIN SHUTS OFF.",
+   "start": 9.735,
+   "dur": 4.33,
+   "file": "vo/s5_03.wav"
+  },
+  {
+   "id": "s5_04",
+   "chapter": "s5",
+   "chapterTitle": "[SHORT_05]",
+   "first": false,
+   "shot": "s5_04_cue",
+   "show": "DOPAMINE SPIKES|AT THE CUE FIRST.",
+   "start": 14.415,
+   "dur": 4.669,
+   "file": "vo/s5_04.wav"
+  },
+  {
+   "id": "s5_05",
+   "chapter": "s5",
+   "chapterTitle": "[SHORT_05]",
+   "first": false,
+   "shot": "s5_05_friction",
+   "show": "WILLPOWER LOSES|TO WIRED CUES.",
+   "start": 19.434,
+   "dur": 4.363,
+   "file": "vo/s5_05.wav"
+  },
+  {
+   "id": "s5_06",
+   "chapter": "s5",
+   "chapterTitle": "[SHORT_05]",
+   "first": false,
+   "shot": "s5_06_threat",
+   "show": "EGO DOUBT TRIGGERS|EASY RELIEF SCROLLS.",
+   "start": 24.148,
+   "dur": 5.07,
+   "file": "vo/s5_06.wav"
+  },
+  {
+   "id": "s5_07",
+   "chapter": "s5",
+   "chapterTitle": "[SHORT_05]",
+   "first": false,
+   "shot": "s5_07_twenty",
+   "show": "ADD 20 SECONDS|OF FRICTION FIRST.",
+   "start": 29.568,
+   "dur": 4.422,
+   "file": "vo/s5_07.wav"
+  },
+  {
+   "id": "s5_08",
+   "chapter": "s5",
+   "chapterTitle": "[SHORT_05]",
+   "first": false,
+   "shot": "s5_08_bundle",
+   "show": "PAIR AN INSTANT WIN:|+51% FOLLOW-THROUGH.",
+   "start": 34.34,
+   "dur": 4.975,
+   "file": "vo/s5_08.wav"
+  },
+  {
+   "id": "s5_09",
+   "chapter": "s5",
+   "chapterTitle": "[SHORT_05]",
+   "first": false,
+   "shot": "s5_09_never",
+   "show": "66 DAYS TO WIRE:|NEVER MISS TWICE.",
+   "start": 39.666,
+   "dur": 4.342,
+   "file": "vo/s5_09.wav"
+  },
+  {
+   "id": "s5_10",
+   "chapter": "s5",
+   "chapterTitle": "[SHORT_05]",
+   "first": false,
+   "shot": "s5_10_cta",
+   "show": "FULL HABIT LOOP GUIDE|ON CURIOSHIFT ↓",
+   "start": 44.357,
+   "dur": 4.901,
+   "file": "vo/s5_10.wav"
+  }
+ ]
+}

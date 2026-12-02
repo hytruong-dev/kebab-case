@@ -2,6 +2,7 @@ node_modules/
 out/
 .playwright-mcp/
 remotion/brain_props.json
+remotion/brain_short_props.json
 
 # Gemini runner: Chrome profiles hold Google logins — never commit
 tools/gemini-alt/chrome-profile*/

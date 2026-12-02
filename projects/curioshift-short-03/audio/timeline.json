@@ -1,0 +1,115 @@
+{
+ "total": 47.447,
+ "items": [
+  {
+   "id": "a1_01",
+   "chapter": "a1",
+   "chapterTitle": "[SHORT_03]",
+   "first": true,
+   "shot": "a01_hook",
+   "show": "STOP PRETENDING|YOU CAN MULTITASK.",
+   "start": 0.8,
+   "dur": 2.052,
+   "file": "vo/a1_01.wav"
+  },
+  {
+   "id": "a1_02",
+   "chapter": "a1",
+   "chapterTitle": "[SHORT_03]",
+   "first": false,
+   "shot": "a02_iq_drop",
+   "show": "TAB SWITCHING DROPS|WORKING IQ -10 PTS.",
+   "start": 3.202,
+   "dur": 4.343,
+   "file": "vo/a1_02.wav"
+  },
+  {
+   "id": "a1_03",
+   "chapter": "a1",
+   "chapterTitle": "[SHORT_03]",
+   "first": false,
+   "shot": "a03_pingpong",
+   "show": "YOUR BRAIN JUST|MENTAL PING-PONGS.",
+   "start": 7.894,
+   "dur": 3.666,
+   "file": "vo/a1_03.wav"
+  },
+  {
+   "id": "a1_04",
+   "chapter": "a1",
+   "chapterTitle": "[SHORT_03]",
+   "first": false,
+   "shot": "a04_tax",
+   "show": "EVERY QUICK SWITCH|BURNS 40% OUTPUT.",
+   "start": 11.911,
+   "dur": 4.809,
+   "file": "vo/a1_04.wav"
+  },
+  {
+   "id": "a1_05",
+   "chapter": "a1",
+   "chapterTitle": "[SHORT_03]",
+   "first": false,
+   "shot": "a05_stanford",
+   "show": "HEAVY MULTITASKERS|FILTER WORST.",
+   "start": 17.069,
+   "dur": 4.827,
+   "file": "vo/a1_05.wav"
+  },
+  {
+   "id": "a1_06",
+   "chapter": "a1",
+   "chapterTitle": "[SHORT_03]",
+   "first": false,
+   "shot": "a06_residue",
+   "show": "THE HIDDEN HANGOVER:|ATTENTION RESIDUE.",
+   "start": 22.246,
+   "dur": 3.938,
+   "file": "vo/a1_06.wav"
+  },
+  {
+   "id": "a1_07",
+   "chapter": "a1",
+   "chapterTitle": "[SHORT_03]",
+   "first": false,
+   "shot": "a07_twentythree",
+   "show": "ONE QUICK MESSAGE =|23 MINUTES LOST.",
+   "start": 26.534,
+   "dur": 4.734,
+   "file": "vo/a1_07.wav"
+  },
+  {
+   "id": "a1_08",
+   "chapter": "a1",
+   "chapterTitle": "[SHORT_03]",
+   "first": false,
+   "shot": "a08_zeigarnik",
+   "show": "OPEN LOOPS TRIGGER|A LOUD BRAIN ALARM.",
+   "start": 31.617,
+   "dur": 4.62,
+   "file": "vo/a1_08.wav"
+  },
+  {
+   "id": "a1_09",
+   "chapter": "a1",
+   "chapterTitle": "[SHORT_03]",
+   "first": false,
+   "shot": "a09_bookmark",
+   "show": "WRITE YOUR NEXT STEP|IN 10 SECONDS.",
+   "start": 36.587,
+   "dur": 5.172,
+   "file": "vo/a1_09.wav"
+  },
+  {
+   "id": "a1_10",
+   "chapter": "a1",
+   "chapterTitle": "[SHORT_03]",
+   "first": false,
+   "shot": "a10_cta",
+   "show": "3 RESIDUE FIXES|FULL VIDEO BELOW",
+   "start": 42.109,
+   "dur": 4.988,
+   "file": "vo/a1_10.wav"
+  }
+ ]
+}

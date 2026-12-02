@@ -11,7 +11,8 @@ import { join, resolve } from "node:path";
 const ROOT = resolve(import.meta.dirname, "..");
 const RM = join(ROOT, "remotion");
 const slug = process.argv[2];
-const MIN = Number(process.argv[process.argv.indexOf("--min") + 1]) || 8;
+const MIN = (process.argv.includes("--min") && Number(process.argv[process.argv.indexOf("--min") + 1])) || 8;
+const ONLY_SHOT = process.argv.includes("--shot") ? process.argv[process.argv.indexOf("--shot") + 1] : null;
 execFileSync("node", [join(ROOT, "scripts/brain/render.mjs"), slug, "props"], { stdio: "inherit" });
 const props = JSON.parse(readFileSync(join(RM, "brain_props.json"), "utf8"));
 const FPS = Number(/export const FPS = (\d+)/.exec(readFileSync(join(RM, "src/brain/kit.tsx"), "utf8"))[1]);
@@ -21,7 +22,7 @@ const tmp = join(ROOT, "out/motion");
 rmSync(tmp, { recursive: true, force: true });
 mkdirSync(tmp, { recursive: true });
 const bad = [];
-for (const it of props.items.filter((i) => i.dur >= MIN)) {
+for (const it of props.items.filter((i) => i.dur >= MIN && (!ONLY_SHOT || i.shot === ONLY_SHOT))) {
   const n = Math.floor(it.dur * 2);
   const files = [];
   for (let k = 0; k <= n; k++) {

@@ -1,0 +1,69 @@
+{
+  "slug": "curioshift-short-04",
+  "title": "24 Choices Made People Buy 10x Less Jam #shorts",
+  "lang": "en",
+  "voice": {
+    "engine": "kokoro",
+    "voice": "am_michael",
+    "speed": 1.14,
+    "tempo": 1.08
+  },
+  "chapters": [
+    {
+      "id": "p1",
+      "title": "[SHORT_04]",
+      "sentences": [
+        {
+          "shot": "p01_hook",
+          "say": "A famous jam test proved why more options freeze your brain.",
+          "show": "24 JAM FLAVORS:|ONLY 3% BOUGHT."
+        },
+        {
+          "shot": "p02_six",
+          "say": "Offer twenty-four flavors and three percent buy. Cut to six, and sales jump ten times.",
+          "show": "ONLY 6 FLAVORS:|10X MORE SALES."
+        },
+        {
+          "shot": "p03_ram",
+          "say": "Because your Prefrontal Cortex holds only four options at once.",
+          "show": "BRAIN WORKING RAM:|4 OPTIONS MAX."
+        },
+        {
+          "shot": "p04_fmri",
+          "say": "Brain scans peak near twelve choices, then crash past twenty-four.",
+          "show": "PAST 24 OPTIONS,|BRAIN SCANS CRASH."
+        },
+        {
+          "shot": "p05_loss",
+          "say": "Picking one path feels like killing nine others, triggering double loss pain.",
+          "show": "PICKING ONE FEELS|LIKE LOSING NINE."
+        },
+        {
+          "shot": "p06_fatigue",
+          "say": "Under overload, your tired brain hits the brake: do nothing.",
+          "show": "UNDER OVERLOAD,|BRAIN CHOOSES ZERO."
+        },
+        {
+          "shot": "p07_fix1",
+          "say": "First fix: never start with ten goals. Funnel them down to two.",
+          "show": "CUT 10 GOALS DOWN|TO JUST TWO."
+        },
+        {
+          "shot": "p08_door",
+          "say": "Ask if it is a reversible two-way door, then decide in sixty seconds.",
+          "show": "REVERSIBLE DOOR?|DECIDE IN 60 SEC."
+        },
+        {
+          "shot": "p09_satisfice",
+          "say": "Choose good enough over perfect, because action beats research every time.",
+          "show": "GOOD ENOUGH BEATS|PERFECT PARALYSIS."
+        },
+        {
+          "shot": "p10_cta",
+          "say": "I unpacked all three brain-unfreezing steps in the full video below.",
+          "show": "3 UNFREEZE STEPS|FULL VIDEO BELOW"
+        }
+      ]
+    }
+  ]
+}

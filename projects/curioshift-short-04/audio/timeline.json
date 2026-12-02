@@ -1,0 +1,115 @@
+{
+ "total": 56.533,
+ "items": [
+  {
+   "id": "p1_01",
+   "chapter": "p1",
+   "chapterTitle": "[SHORT_04]",
+   "first": true,
+   "shot": "p01_hook",
+   "show": "24 JAM FLAVORS:|ONLY 3% BOUGHT.",
+   "start": 0.8,
+   "dur": 4.114,
+   "file": "vo/p1_01.wav"
+  },
+  {
+   "id": "p1_02",
+   "chapter": "p1",
+   "chapterTitle": "[SHORT_04]",
+   "first": false,
+   "shot": "p02_six",
+   "show": "ONLY 6 FLAVORS:|10X MORE SALES.",
+   "start": 5.264,
+   "dur": 6.29,
+   "file": "vo/p1_02.wav"
+  },
+  {
+   "id": "p1_03",
+   "chapter": "p1",
+   "chapterTitle": "[SHORT_04]",
+   "first": false,
+   "shot": "p03_ram",
+   "show": "BRAIN WORKING RAM:|4 OPTIONS MAX.",
+   "start": 11.904,
+   "dur": 5.395,
+   "file": "vo/p1_03.wav"
+  },
+  {
+   "id": "p1_04",
+   "chapter": "p1",
+   "chapterTitle": "[SHORT_04]",
+   "first": false,
+   "shot": "p04_fmri",
+   "show": "PAST 24 OPTIONS,|BRAIN SCANS CRASH.",
+   "start": 17.649,
+   "dur": 5.492,
+   "file": "vo/p1_04.wav"
+  },
+  {
+   "id": "p1_05",
+   "chapter": "p1",
+   "chapterTitle": "[SHORT_04]",
+   "first": false,
+   "shot": "p05_loss",
+   "show": "PICKING ONE FEELS|LIKE LOSING NINE.",
+   "start": 23.491,
+   "dur": 5.228,
+   "file": "vo/p1_05.wav"
+  },
+  {
+   "id": "p1_06",
+   "chapter": "p1",
+   "chapterTitle": "[SHORT_04]",
+   "first": false,
+   "shot": "p06_fatigue",
+   "show": "UNDER OVERLOAD,|BRAIN CHOOSES ZERO.",
+   "start": 29.068,
+   "dur": 5.686,
+   "file": "vo/p1_06.wav"
+  },
+  {
+   "id": "p1_07",
+   "chapter": "p1",
+   "chapterTitle": "[SHORT_04]",
+   "first": false,
+   "shot": "p07_fix1",
+   "show": "CUT 10 GOALS DOWN|TO JUST TWO.",
+   "start": 35.105,
+   "dur": 5.071,
+   "file": "vo/p1_07.wav"
+  },
+  {
+   "id": "p1_08",
+   "chapter": "p1",
+   "chapterTitle": "[SHORT_04]",
+   "first": false,
+   "shot": "p08_door",
+   "show": "REVERSIBLE DOOR?|DECIDE IN 60 SEC.",
+   "start": 40.526,
+   "dur": 6.069,
+   "file": "vo/p1_08.wav"
+  },
+  {
+   "id": "p1_09",
+   "chapter": "p1",
+   "chapterTitle": "[SHORT_04]",
+   "first": false,
+   "shot": "p09_satisfice",
+   "show": "GOOD ENOUGH BEATS|PERFECT PARALYSIS.",
+   "start": 46.945,
+   "dur": 4.739,
+   "file": "vo/p1_09.wav"
+  },
+  {
+   "id": "p1_10",
+   "chapter": "p1",
+   "chapterTitle": "[SHORT_04]",
+   "first": false,
+   "shot": "p10_cta",
+   "show": "3 UNFREEZE STEPS|FULL VIDEO BELOW",
+   "start": 52.034,
+   "dur": 4.149,
+   "file": "vo/p1_10.wav"
+  }
+ ]
+}

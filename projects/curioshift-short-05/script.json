@@ -1,0 +1,69 @@
+{
+  "voice": {
+    "engine": "kokoro",
+    "voice": "am_michael",
+    "speed": 1.14,
+    "tempo": 1.08
+  },
+  "chapters": [
+    {
+      "id": "s5",
+      "title": "[SHORT_05]",
+      "sentences": [
+        {
+          "shot": "s5_01_hook",
+          "say": "Why do you keep dodging the exact goal you genuinely love doing?",
+          "show": "WHY DO YOU DODGE|GOALS YOU LOVE?"
+        },
+        {
+          "shot": "s5_02_chunk",
+          "say": "Forty-three percent of your daily actions run on silent Basal Ganglia autopilot.",
+          "show": "43% OF YOUR DAY|IS PURE AUTOPILOT."
+        },
+        {
+          "shot": "s5_03_mit",
+          "say": "MIT brain scans show your thinking cortex actually shuts down mid-routine.",
+          "show": "MIT SCANS: THINKING|BRAIN SHUTS OFF."
+        },
+        {
+          "shot": "s5_04_cue",
+          "say": "Even worse, dopamine spikes at the CUE, before you even touch the reward.",
+          "show": "DOPAMINE SPIKES|AT THE CUE FIRST."
+        },
+        {
+          "shot": "s5_05_friction",
+          "say": "Fight a wired cue with willpower and your tired brain loses every single night.",
+          "show": "WILLPOWER LOSES|TO WIRED CUES."
+        },
+        {
+          "shot": "s5_06_threat",
+          "say": "And goals you love carry ego risk, so one flash of doubt triggers an easy relief scroll.",
+          "show": "EGO DOUBT TRIGGERS|EASY RELIEF SCROLLS."
+        },
+        {
+          "shot": "s5_07_twenty",
+          "say": "First, add twenty seconds of physical friction to break the bad cue automatically.",
+          "show": "ADD 20 SECONDS|OF FRICTION FIRST."
+        },
+        {
+          "shot": "s5_08_bundle",
+          "say": "Next, pair your loved goal with an instant reward—boosting follow-through fifty-one percent.",
+          "show": "PAIR AN INSTANT WIN:|+51% FOLLOW-THROUGH."
+        },
+        {
+          "shot": "s5_09_never",
+          "say": "And never miss twice in a row—your brain needs sixty-six days, not twenty-one.",
+          "show": "66 DAYS TO WIRE:|NEVER MISS TWICE."
+        },
+        {
+          "shot": "s5_10_cta",
+          "say": "Watch the full Habit Loop breakdown on CurioShift to rewire your evening routine tonight.",
+          "show": "FULL HABIT LOOP GUIDE|ON CURIOSHIFT ↓"
+        }
+      ]
+    }
+  ],
+  "slug": "curioshift-short-05",
+  "title": "Motivation vs Habit Loop: Why Discipline Fails #shorts",
+  "lang": "en"
+}

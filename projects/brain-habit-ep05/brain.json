@@ -1,0 +1,6 @@
+{
+  "ep": "ep05",
+  "ticks": ["hook_loved_goal", "graybiel_maze_chunk", "friction_20s_rule", "shame_relief_cycle", "fogg_shine_tag"],
+  "alarms": [["schultz_rpe_crash", 1.2], ["identity_threat_pain", 1.1], ["bridge_ep06", 1.4]]
+}
+

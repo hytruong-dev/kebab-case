@@ -7,9 +7,14 @@ import { AbsoluteFill, Easing, Html5Audio, Sequence, interpolate, staticFile, us
 import { AssetCtx, C, EpCtx, FONT, FPS, Particles, Stage } from "./kit";
 import type { ShotProps, StageMood } from "./kit";
 import { SHOTS as EP01 } from "./ep01/shots";
+import { SHOTS as EP02 } from "./ep02/shots";
+import { SHOTS as EP03 } from "./ep03/shots";
+import { SHOTS as EP04 } from "./ep04/shots";
+import { SHOTS as EP05 } from "./ep05/shots";
+import { SHOTS as EP06 } from "./ep06/shots";
 
 /** Episode registry: add `epNN: SHOTS` when a new episode gets its own shots file (src/brain/epNN/shots.tsx). */
-const EPISODES: Record<string, Record<string, React.FC<ShotProps>>> = { ep01: EP01 };
+const EPISODES: Record<string, Record<string, React.FC<ShotProps>>> = { ep01: EP01, ep02: EP02, ep03: EP03, ep04: EP04, ep05: EP05, ep06: EP06 };
 
 export type BItem = { id: string; chapter: string; chapterTitle: string; first: boolean; shot: string; show: string; start: number; dur: number };
 export type BrainEpisodeProps = { items: BItem[]; total: number; tail: number; withAudio: boolean; assets?: string[]; ep?: string };
@@ -31,18 +36,70 @@ const SHOT_TRANSITIONS: Record<string, TransitionKind> = {
 const SELF_STAGED = new Set([
   "hook_deadline", "hook_avoid", "hook_familiar", "hook_twist", "hook_emotion",
   "hook_stats", "hook_sources", "hook_glitch", "hook_promise", "roommates_intro", "pfc_ceo",
+  "hook_scroll", "slot_pull", "seesaw_crash", "ward_cubes", "morning_contrast", "bridge_ep03",
+  "hook_tabs", "bot_pingpong", "stanford_filter", "residue_threads", "step_bookmark", "bridge_ep04",
+  "hook_notebook", "jam_24_crowd", "fmri_crash_24", "maximizer_trap", "step_funnel_two", "bridge_ep05",
+  "hook_loved_goal", "graybiel_lab_2005", "schultz_1997", "rehook_love_paradox", "rehook_rewriter", "bridge_ep06",
+  "hook_detox_fail", "merzenich_adult_gate", "rehook_grind_myth", "day3_boredom_walk", "day5_nsdr_pause", "bridge_season2_ep07",
 ]);
-const CHAPTER_STAGE: Record<string, { mood: StageMood; bgImg: string }> = {
-  c1: { mood: "alert", bgImg: "H1_desk_hook.jpg" },
-  c2: { mood: "mind",  bgImg: "H2_brain_roommates.jpg" },
-  c3: { mood: "desk",  bgImg: "H3_present_future.jpg" },
-  c4: { mood: "alert", bgImg: "H4_doom_loop.jpg" },
-  c5: { mood: "lab",   bgImg: "H5_three_hacks.jpg" },
-  c6: { mood: "warm",  bgImg: "H6_outro.jpg" },
-  c7: { mood: "warm",  bgImg: "H7_bridge_handshake.jpg" },
+const EPISODE_STAGE: Record<string, Record<string, { mood: StageMood; bgImg: string }>> = {
+  ep01: {
+    c1: { mood: "alert", bgImg: "H1_desk_hook.jpg" },
+    c2: { mood: "mind",  bgImg: "H2_brain_roommates.jpg" },
+    c3: { mood: "desk",  bgImg: "H3_present_future.jpg" },
+    c4: { mood: "alert", bgImg: "H4_doom_loop.jpg" },
+    c5: { mood: "lab",   bgImg: "H5_three_hacks.jpg" },
+    c6: { mood: "warm",  bgImg: "H6_outro.jpg" },
+    c7: { mood: "warm",  bgImg: "H7_bridge_handshake.jpg" },
+  },
+  ep02: {
+    c1: { mood: "alert", bgImg: "H1_scroll_trap.jpg" },
+    c2: { mood: "mind",  bgImg: "H2_slot_brain.jpg" },
+    c3: { mood: "alert", bgImg: "H3_seesaw_crash.jpg" },
+    c4: { mood: "desk",  bgImg: "H4_brain_drain.jpg" },
+    c5: { mood: "lab",   bgImg: "H5_reset_protocol.jpg" },
+    c6: { mood: "warm",  bgImg: "H6_attention_bridge.jpg" },
+    c7: { mood: "warm",  bgImg: "H5_reset_protocol.jpg" },
+  },
+  ep03: {
+    c1: { mood: "alert", bgImg: "H1_tab_storm.jpg" },
+    c2: { mood: "mind",  bgImg: "H2_switch_track.jpg" },
+    c3: { mood: "alert", bgImg: "H3_stanford_filter.jpg" },
+    c4: { mood: "desk",  bgImg: "H4_residue_threads.jpg" },
+    c5: { mood: "lab",   bgImg: "H5_clear_protocol.jpg" },
+    c6: { mood: "warm",  bgImg: "H6_paralysis_bridge.jpg" },
+    c7: { mood: "warm",  bgImg: "H5_clear_protocol.jpg" },
+  },
+  ep04: {
+    c1: { mood: "alert", bgImg: "H1_goal_crossroads.jpg" },
+    c2: { mood: "mind",  bgImg: "H2_jam_overload.jpg" },
+    c3: { mood: "alert", bgImg: "H3_frozen_cortex.jpg" },
+    c4: { mood: "desk",  bgImg: "H4_maximizer_loop.jpg" },
+    c5: { mood: "lab",   bgImg: "H5_clean_funnel.jpg" },
+    c6: { mood: "warm",  bgImg: "H6_habit_loop_bridge.jpg" },
+    c7: { mood: "warm",  bgImg: "H5_clean_funnel.jpg" },
+  },
+  ep05: {
+    c1: { mood: "alert", bgImg: "H1_loved_goal_dodge.jpg" },
+    c2: { mood: "mind",  bgImg: "H2_mit_basal_maze.jpg" },
+    c3: { mood: "alert", bgImg: "H3_cue_hijack_wave.jpg" },
+    c4: { mood: "desk",  bgImg: "H4_identity_shield.jpg" },
+    c5: { mood: "lab",   bgImg: "H5_loop_rewriter.jpg" },
+    c6: { mood: "warm",  bgImg: "H6_plasticity_bridge.jpg" },
+    c7: { mood: "warm",  bgImg: "H5_loop_rewriter.jpg" },
+  },
+  ep06: {
+    c1: { mood: "alert", bgImg: "H1_day3_detox_crash.jpg" },
+    c2: { mood: "mind",  bgImg: "H2_two_key_plasticity.jpg" },
+    c3: { mood: "mind",  bgImg: "H3_offline_replay.jpg" },
+    c4: { mood: "lab",   bgImg: "H4_boredom_walk.jpg" },
+    c5: { mood: "lab",   bgImg: "H5_nsdr_night_offload.jpg" },
+    c6: { mood: "warm",  bgImg: "H6_spotlight_season2.jpg" },
+    c7: { mood: "warm",  bgImg: "H5_nsdr_night_offload.jpg" },
+  },
 };
 
-const ShotPlayer: React.FC<{ shots: Record<string, React.FC<ShotProps>>; shot: string; chapter: string; idx: number; d: number; durF: number }> = ({ shots, shot, chapter, idx, d, durF }) => {
+const ShotPlayer: React.FC<{ ep: string; shots: Record<string, React.FC<ShotProps>>; shot: string; chapter: string; idx: number; d: number; durF: number }> = ({ ep, shots, shot, chapter, idx, d, durF }) => {
   const f = useCurrentFrame();
   const Fn = shots[shot];
   if (!Fn) throw new Error(`Unknown shot ${shot}`);
@@ -55,7 +112,8 @@ const ShotPlayer: React.FC<{ shots: Record<string, React.FC<ShotProps>>; shot: s
     kind === "zoom-in" ? `scale(${0.93 + 0.07 * enter})` :
     `scale(${1.03 - 0.03 * enter})`;
   const t = f / FPS;
-  const st = CHAPTER_STAGE[chapter] ?? { mood: "mind" as StageMood, bgImg: "H2_brain_roommates.jpg" };
+  const stageMap = EPISODE_STAGE[ep] ?? EPISODE_STAGE.ep01;
+  const st = stageMap[chapter] ?? Object.values(stageMap)[0];
   const body = <Fn t={t} d={d} />;
   return (
     <AbsoluteFill style={{ opacity: Math.min(enter, exit), transform }}>
@@ -130,7 +188,7 @@ export const BrainEpisode: React.FC<BrainEpisodeProps> = ({ items, total, tail, 
         return (
           <React.Fragment key={it.id}>
             <Sequence from={from} durationInFrames={durF} name={it.shot}>
-              <ShotPlayer shots={shots} shot={it.shot} chapter={it.chapter} idx={i} d={durF / FPS} durF={durF} />
+              <ShotPlayer ep={ep} shots={shots} shot={it.shot} chapter={it.chapter} idx={i} d={durF / FPS} durF={durF} />
             </Sequence>
             <Sequence from={Math.round(it.start * FPS)} durationInFrames={capDur} name={`cap ${it.id}`}>
               <Caption text={it.show} durF={capDur} />

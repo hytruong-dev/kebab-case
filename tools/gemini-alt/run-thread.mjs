@@ -1,4 +1,4 @@
-﻿// Separate-account Gemini runner. Google refuses sign-in inside a Playwright-launched browser ("This browser or app
+// Separate-account Gemini runner. Google refuses sign-in inside a Playwright-launched browser ("This browser or app
 // may not be secure"), so we use a NORMAL Chrome with its own profile and a debug port; the owner signs in by hand
 // once, then this script attaches over CDP. It never touches the Playwright MCP browser (mcp-chrome-*) used by
 // other jobs. Same logic as scripts/gemini-thread-gen.js: ONE conversation for the whole job (TASTE-22), resumable.
@@ -86,7 +86,7 @@ for (const [id, body] of job.steps) {
           const last = rs.at(-1);
           if ([...last.querySelectorAll("img")].some((x) => x.naturalWidth > 300 && x.complete)) return { img: true };
           const txt = last.innerText || "";
-          if (/giới hạn|limit|thử lại sau|không thể tạo|không tạo được|vi phạm|chính sách|can.t (create|generate)|try again later/i.test(txt) && txt.length > 20)
+          if (/giới hạn|limit|thử lại sau|không thể tạo|không tạo được|vi phạm|chính sách|can.t (create|generate)|try again later|something went wrong|hard time fulfilling|encounter(?:ing|ed) an error/i.test(txt) && txt.length > 20)
             return { err: txt.slice(0, 200) };
           return null;
         }, before).catch(() => null);

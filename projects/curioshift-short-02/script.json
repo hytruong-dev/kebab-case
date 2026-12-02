@@ -1,0 +1,70 @@
+{
+  "slug": "curioshift-short-02",
+  "title": "Why 'Just 5 Minutes' Destroys Your Focus. #shorts",
+  "lang": "en",
+  "voice": {
+    "engine": "kokoro",
+    "voice": "am_michael",
+    "speed": 1.12,
+    "tempo": 1.0
+  },
+  "chapters": [
+    {
+      "id": "d1",
+      "title": "[SHORT_02]",
+      "sentences": [
+        {
+          "shot": "d01_hook",
+          "say": "Just five minutes on your phone.",
+          "show": "\"JUST FIVE MINUTES\"|ON YOUR PHONE."
+        },
+        {
+          "shot": "d02_vanish",
+          "say": "Ninety minutes vanish, and normal work suddenly feels painful.",
+          "show": "90 MINUTES VANISH.|WORK FEELS PAINFUL."
+        },
+        {
+          "shot": "d03_dopamine",
+          "say": "Here's the catch: dopamine isn't pleasure. It's pure craving.",
+          "show": "DOPAMINE ISN'T PLEASURE.|IT'S PURE CRAVING."
+        },
+        {
+          "shot": "d04_slot",
+          "say": "Every swipe triggers the exact same surprise loop as a casino slot machine.",
+          "show": "EVERY SWIPE =|A SLOT MACHINE."
+        },
+        {
+          "shot": "d05_wanting",
+          "say": "Scientists proved wanting shoots to one hundred percent while enjoyment drops near zero.",
+          "show": "WANTING 100%.|ENJOYING ZERO."
+        },
+        {
+          "shot": "d06_seesaw",
+          "say": "Inside your brain, pleasure and pain share one seesaw.",
+          "show": "PLEASURE & PAIN|SHARE ONE SEESAW."
+        },
+        {
+          "shot": "d07_crash",
+          "say": "Flood it with cheap spikes, and tiny balance gremlins slam you below zero.",
+          "show": "CHEAP SPIKES SLAM|YOU BELOW ZERO."
+        },
+        {
+          "shot": "d08_silent",
+          "say": "Even a silent phone on your desk drains working memory just sitting there.",
+          "show": "EVEN ON SILENT,|IT DRAINS YOUR BRAIN."
+        },
+        {
+          "shot": "d09_reset",
+          "say": "Fix the first step by tossing your phone in another room for forty-five minutes.",
+          "show": "ANOTHER ROOM.|45 MINUTES."
+        },
+        {
+          "shot": "d10_cta",
+          "say": "I unpacked all three baseline reset steps in the full video right below.",
+          "show": "3 RESET STEPS|FULL VIDEO BELOW"
+        }
+      ]
+    }
+  ]
+}
+

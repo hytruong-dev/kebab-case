@@ -1,0 +1,42 @@
+{
+ "intro": "The attached image shows the MASCOT and the exact flat 2D vector art style (Kurzgesagt-like editorial infographic on #0F172A navy with warm amber #F59E0B, coral #F43F5E, soft teal #2DD4BF). We will generate 25 separate illustration assets for ONE animated explainer video about The 7-Day Neuroplasticity Reset. Each message requests exactly ONE image. Keep consistent style, clean geometric shapes, NO TEXT anywhere.",
+ "chat": "https://gemini.google.com/app/6c01e71924886a6d",
+ "invariants": "STYLE for every image: flat 2D vector illustration, modern minimalist editorial infographic style (like Kurzgesagt), clean geometric shapes, crisp edges, subtle cel-shading, palette: deep navy #0F172A, slate #1E293B, warm amber #F59E0B, coral #F43F5E, off-white #F8FAFC, soft teal #2DD4BF, sky blue #38BDF8.",
+ "refs": [
+  "projects/brain-procrastination-ep01/assets/ref_mascot.png"
+ ],
+ "steps": [
+  [
+   "O134_sunlight_orb",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A radiant warm amber morning sun orb beaming crisp golden rays downward onto a tiny dark-slate horizon. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O135_grayscale_phone",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A sleek minimalist smartphone displaying muted monochrome slate-grey app tiles with a small teal power badge. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O136_walking_shoe",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A dynamic sleek teal-and-amber minimalist walking sneaker mid-stride with subtle golden motion wind lines. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O137_bedside_pad",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A tidy dark-slate bedside notepad with three clean glowing teal checklist bars and a sleek amber pen resting across it. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O138_seven_blocks",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. Seven neat ascending stair-step blocks transitioning smoothly from dark coral on the left to bright glowing teal and gold on the right. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O139_stage_spotlight",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. Three bright dramatic coral-and-amber stage spotlight beams shining downward onto a tiny empty slate podium. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O140_receptors_up",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. Four sleek glowing teal D2 receptor cup docks lighting up brightly as tiny golden dopamine spheres click smoothly inside. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O141_season1_compass",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A sleek circular golden six-node neural compass ring with six luminous teal gem nodes connected around the rim. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ]
+ ]
+}

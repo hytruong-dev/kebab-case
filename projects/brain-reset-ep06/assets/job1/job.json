@@ -1,0 +1,42 @@
+{
+ "intro": "The attached image shows the MASCOT and the exact flat 2D vector art style (Kurzgesagt-like editorial infographic on #0F172A navy with warm amber #F59E0B, coral #F43F5E, soft teal #2DD4BF). We will generate 25 separate illustration assets for ONE animated explainer video about The 7-Day Neuroplasticity Reset. Each message requests exactly ONE image. Keep consistent style, clean geometric shapes, NO TEXT anywhere.",
+ "chat": "https://gemini.google.com/app/600d7c3a9b0df181",
+ "invariants": "STYLE for every image: flat 2D vector illustration, modern minimalist editorial infographic style (like Kurzgesagt), clean geometric shapes, crisp edges, subtle cel-shading, palette: deep navy #0F172A, slate #1E293B, warm amber #F59E0B, coral #F43F5E, off-white #F8FAFC, soft teal #2DD4BF, sky blue #38BDF8.",
+ "refs": [
+  "projects/brain-procrastination-ep01/assets/ref_mascot.png"
+ ],
+ "steps": [
+  [
+   "H1_day3_detox_crash",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Atmospheric dark navy scene #0F172A: the same minimalist charcoal-turtleneck mascot sits exhausted with dark eye circles beside deleted red app icons and an overturned hourglass while a dark storm cloud hovers overhead. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H2_two_key_plasticity",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Clean dramatic editorial illustration on deep navy #0F172A: glowing cross-section of an adult brain inside a dark vault while two huge luminous keys—one warm amber, one bright teal—unlock a glowing synaptic gate. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H3_offline_replay",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Dramatic serene dark navy night scene #0F172A: a luminous golden brain resting calmly under a soft teal crescent moon while twenty-times fast-forward golden spark waves wrap bright sky-blue myelin rings around neural cables. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H4_boredom_walk",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Atmospheric dark navy morning park path #0F172A: the minimalist thinker walks calmly outdoors under warm golden morning sunbeams with zero phone and zero headphones while bright teal idea sparks float upward. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H5_nsdr_night_offload",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Serene focused dark navy bedroom desk #0F172A: a sleek bedside lamp illuminates a clean open notepad with three checked tasks while a glowing brain rests peacefully behind it. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H6_spotlight_season2",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Atmospheric wide perspective on deep navy #0F172A: the minimalist charcoal-turtleneck mascot stands tiny in the center of a vast dark room under ten towering glowing coral stage spotlights while blurred silhouettes walk past paying zero attention. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "T1_thumb_rewire",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). YouTube thumbnail focal illustration on solid dark navy #0F172A: dramatic split human brain—left half cracked dull grey, right half blazing with glowing golden and teal rewired neural highways and myelin rings, clean empty negative space on top left. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "T2_thumb_boredom",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). YouTube thumbnail focal illustration on solid dark navy #0F172A: dramatic close-up of the charcoal-turtleneck mascot sitting calmly with eyes closed as glowing golden dopamine spheres repair damaged coral receptors inside his head, clean empty negative space on top left. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ]
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "intro": "The attached image shows the MASCOT and the exact flat 2D vector art style (Kurzgesagt-like editorial infographic on #0F172A navy with warm amber #F59E0B, coral #F43F5E, soft teal #2DD4BF). We will generate 25 separate illustration assets for ONE animated explainer video about The 7-Day Neuroplasticity Reset. Each message requests exactly ONE image. Keep consistent style, clean geometric shapes, NO TEXT anywhere.",
+ "chat": "https://gemini.google.com/app/ec5d8bd63b562753",
+ "invariants": "STYLE for every image: flat 2D vector illustration, modern minimalist editorial infographic style (like Kurzgesagt), clean geometric shapes, crisp edges, subtle cel-shading, palette: deep navy #0F172A, slate #1E293B, warm amber #F59E0B, coral #F43F5E, off-white #F8FAFC, soft teal #2DD4BF, sky blue #38BDF8.",
+ "refs": [
+  "projects/brain-procrastination-ep01/assets/ref_mascot.png"
+ ],
+ "steps": [
+  [
+   "T3_thumb_replay",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). YouTube thumbnail focal illustration on solid dark navy #0F172A: dramatic glowing golden neuron cable snapping into bright teal armor rings under a luminous crescent moon while a dark red phone fades in the background, clean empty negative space on top left. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "O126_wet_clay_brain",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A glowing soft golden-amber human brain sculpted smoothly like pliable modeling clay with gentle teal swirling motion arcs. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O127_synapse_lock",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. Two glowing golden neuron terminals separated by a sleek locked steel padlock gate glowing coral. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O128_chem_key_pair",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. Two sleek glowing metallic keys side by side: one bright amber key and one luminous teal key. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O129_spotlight_eye",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A crisp minimalist glowing teal eye icon projecting a tight bright cone of light onto a single golden neuron synapse. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O130_seesaw_pain",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A sleek metallic seesaw tilted sharply down on the glowing coral spike side while the golden sphere side floats high. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O131_ultradian_wave",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A clean glowing amber ninety-minute sine wave crest floating smoothly inside a sleek dark-slate circular frame. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O132_nsdr_moon",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A calm luminous teal crescent moon cradling a softly glowing golden brain resting on a serene dark-slate cloud pillow. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O133_myelin_wrap",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A glowing golden axon cable being neatly wrapped in luminous sky-blue and teal protective insulating rings. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ]
+ ]
+}

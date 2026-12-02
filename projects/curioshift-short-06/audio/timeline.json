@@ -1,0 +1,115 @@
+{
+ "total": 51.3,
+ "items": [
+  {
+   "id": "s6_01",
+   "chapter": "s6",
+   "chapterTitle": "[SHORT_06]",
+   "first": true,
+   "shot": "s6_01_hook",
+   "show": "10 MIN OF BOREDOM|REWIRES DOPAMINE.",
+   "start": 0.8,
+   "dur": 4.565,
+   "file": "vo/s6_01.wav"
+  },
+  {
+   "id": "s6_02",
+   "chapter": "s6",
+   "chapterTitle": "[SHORT_06]",
+   "first": false,
+   "shot": "s6_02_detox",
+   "show": "WHY DAY-3 DETOXES|ALWAYS CRASH.",
+   "start": 5.715,
+   "dur": 4.873,
+   "file": "vo/s6_02.wav"
+  },
+  {
+   "id": "s6_03",
+   "chapter": "s6",
+   "chapterTitle": "[SHORT_06]",
+   "first": false,
+   "shot": "s6_03_keys",
+   "show": "FOCUS ONLY TAGS|YOUR SYNAPSES.",
+   "start": 10.938,
+   "dur": 4.733,
+   "file": "vo/s6_03.wav"
+  },
+  {
+   "id": "s6_04",
+   "chapter": "s6",
+   "chapterTitle": "[SHORT_06]",
+   "first": false,
+   "shot": "s6_04_grind",
+   "show": "WIRING HAPPENS|DURING OFFLINE REST.",
+   "start": 16.021,
+   "dur": 4.581,
+   "file": "vo/s6_04.wav"
+  },
+  {
+   "id": "s6_05",
+   "chapter": "s6",
+   "chapterTitle": "[SHORT_06]",
+   "first": false,
+   "shot": "s6_05_replay",
+   "show": "20-MIN QUIET REST:|20X FASTER REPLAY.",
+   "start": 20.952,
+   "dur": 4.883,
+   "file": "vo/s6_05.wav"
+  },
+  {
+   "id": "s6_06",
+   "chapter": "s6",
+   "chapterTitle": "[SHORT_06]",
+   "first": false,
+   "shot": "s6_06_morning",
+   "show": "NO SCROLL 30 MIN|AFTER WAKING UP.",
+   "start": 26.185,
+   "dur": 5.008,
+   "file": "vo/s6_06.wav"
+  },
+  {
+   "id": "s6_07",
+   "chapter": "s6",
+   "chapterTitle": "[SHORT_06]",
+   "first": false,
+   "shot": "s6_07_boredom",
+   "show": "10 MIN ZERO AUDIO|LOWERS CRAVINGS.",
+   "start": 31.544,
+   "dur": 4.241,
+   "file": "vo/s6_07.wav"
+  },
+  {
+   "id": "s6_08",
+   "chapter": "s6",
+   "chapterTitle": "[SHORT_06]",
+   "first": false,
+   "shot": "s6_08_walk",
+   "show": "20-MIN WALK:|+60% NEW IDEAS.",
+   "start": 36.134,
+   "dur": 4.574,
+   "file": "vo/s6_08.wav"
+  },
+  {
+   "id": "s6_09",
+   "chapter": "s6",
+   "chapterTitle": "[SHORT_06]",
+   "first": false,
+   "shot": "s6_09_sleep",
+   "show": "5-MIN BED LIST:|CEMENTS NEW WIRING.",
+   "start": 41.059,
+   "dur": 4.184,
+   "file": "vo/s6_09.wav"
+  },
+  {
+   "id": "s6_10",
+   "chapter": "s6",
+   "chapterTitle": "[SHORT_06]",
+   "first": false,
+   "shot": "s6_10_cta",
+   "show": "7-DAY BRAIN RESET|FULL FINALE ↓",
+   "start": 45.592,
+   "dur": 5.358,
+   "file": "vo/s6_10.wav"
+  }
+ ]
+}
