@@ -1,0 +1,115 @@
+{
+ "total": 47.521,
+ "items": [
+  {
+   "id": "s7_01",
+   "chapter": "s7",
+   "chapterTitle": "[SHORT_07]",
+   "first": true,
+   "shot": "s7_01_hook",
+   "show": "NOBODY IS WATCHING|LIKE YOU THINK.",
+   "start": 0.8,
+   "dur": 3.612,
+   "file": "vo/s7_01.wav"
+  },
+  {
+   "id": "s7_02",
+   "chapter": "s7",
+   "chapterTitle": "[SHORT_07]",
+   "first": false,
+   "shot": "s7_02_cornell",
+   "show": "CORNELL SHIRT|EXPERIMENT.",
+   "start": 4.762,
+   "dur": 3.863,
+   "file": "vo/s7_02.wav"
+  },
+  {
+   "id": "s7_03",
+   "chapter": "s7",
+   "chapterTitle": "[SHORT_07]",
+   "first": false,
+   "shot": "s7_03_stat",
+   "show": "GUESSED 50% ·|ONLY 23% NOTICED.",
+   "start": 8.975,
+   "dur": 4.038,
+   "file": "vo/s7_03.wav"
+  },
+  {
+   "id": "s7_04",
+   "chapter": "s7",
+   "chapterTitle": "[SHORT_07]",
+   "first": false,
+   "shot": "s7_04_busy",
+   "show": "EVERYONE WATCHES|THEIR OWN STAGE.",
+   "start": 13.362,
+   "dur": 4.142,
+   "file": "vo/s7_04.wav"
+  },
+  {
+   "id": "s7_05",
+   "chapter": "s7",
+   "chapterTitle": "[SHORT_07]",
+   "first": false,
+   "shot": "s7_05_pain",
+   "show": "REJECTION HITS|PAIN CIRCUITS.",
+   "start": 17.855,
+   "dur": 5.611,
+   "file": "vo/s7_05.wav"
+  },
+  {
+   "id": "s7_06",
+   "chapter": "s7",
+   "chapterTitle": "[SHORT_07]",
+   "first": false,
+   "shot": "s7_06_tax",
+   "show": "SELF-WATCHING|DRAINS YOUR RAM.",
+   "start": 23.816,
+   "dur": 4.658,
+   "file": "vo/s7_06.wav"
+  },
+  {
+   "id": "s7_07",
+   "chapter": "s7",
+   "chapterTitle": "[SHORT_07]",
+   "first": false,
+   "shot": "s7_07_fix1",
+   "show": "FLIP THE LENS|OUTWARD IN 5s.",
+   "start": 28.823,
+   "dur": 4.954,
+   "file": "vo/s7_07.wav"
+  },
+  {
+   "id": "s7_08",
+   "chapter": "s7",
+   "chapterTitle": "[SHORT_07]",
+   "first": false,
+   "shot": "s7_08_fix2",
+   "show": "SMALL FLAWS|BUILD WARMTH.",
+   "start": 34.127,
+   "dur": 4.479,
+   "file": "vo/s7_08.wav"
+  },
+  {
+   "id": "s7_09",
+   "chapter": "s7",
+   "chapterTitle": "[SHORT_07]",
+   "first": false,
+   "shot": "s7_09_rule",
+   "show": "5-DAY RULE:|DROP PERFECTION.",
+   "start": 38.956,
+   "dur": 4.358,
+   "file": "vo/s7_09.wav"
+  },
+  {
+   "id": "s7_10",
+   "chapter": "s7",
+   "chapterTitle": "[SHORT_07]",
+   "first": false,
+   "shot": "s7_10_cta",
+   "show": "FULL SPOTLIGHT GUIDE|ON CURIOSHIFT ↓",
+   "start": 43.664,
+   "dur": 3.506,
+   "file": "vo/s7_10.wav"
+  }
+ ]
+}

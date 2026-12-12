@@ -1,0 +1,20 @@
+{
+  "ep": "ep11",
+  "audioDir": "short11",
+  "tail": 0.45,
+  "short": true,
+  "ticks": [
+    "s11_02_harvard",
+    "s11_07_fix1"
+  ],
+  "alarms": [
+    [
+      "s11_01_hook",
+      0.5
+    ],
+    [
+      "s11_04_leak1",
+      0.6
+    ]
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "voice": {
+    "engine": "kokoro",
+    "voice": "am_michael",
+    "speed": 1.14,
+    "tempo": 1.08
+  },
+  "chapters": [
+    {
+      "id": "s9",
+      "title": "[SHORT_09]",
+      "sentences": [
+        {
+          "shot": "s9_01_hook",
+          "say": "Here is why your brain fights to win an argument even when you are dead wrong.",
+          "show": "WHY YOUR BRAIN|DEFENDS ERRORS."
+        },
+        {
+          "shot": "s9_02_cornell",
+          "say": "Cornell researchers found the lowest twelfth percentile rated themselves sixty-second percentile.",
+          "show": "SCORED 12% ·|GUESSED 62%."
+        },
+        {
+          "shot": "s9_03_fmri",
+          "say": "Worse, Emory fMRI scans exposed what happens inside smart brains during a contradiction.",
+          "show": "EMORY fMRI|CONTRADICTION SCAN."
+        },
+        {
+          "shot": "s9_04_logic_off",
+          "say": "Your cold logical cortex goes silent while threat circuits scream.",
+          "show": "LOGIC CORTEX|SHUTS RIGHT OFF."
+        },
+        {
+          "shot": "s9_05_dopamine",
+          "say": "The second your brain invents an excuse, your striatum fires a tiny dopamine hit.",
+          "show": "EXCUSES RELEASE|DOPAMINE."
+        },
+        {
+          "shot": "s9_06_soldier",
+          "say": "Your intellect stops acting like a scientist and becomes a defense lawyer.",
+          "show": "SOLDIER MINDSET|HIDES THE TRUTH."
+        },
+        {
+          "shot": "s9_07_fix1",
+          "say": "Fix one: call your opinion version one point zero software, never your identity.",
+          "show": "BELIEFS =|V1.0 SOFTWARE."
+        },
+        {
+          "shot": "s9_08_fix2",
+          "say": "Fix two: steelman your opponent's best point before you dare reply.",
+          "show": "STEELMAN|BEFORE REBUTTAL."
+        },
+        {
+          "shot": "s9_09_fix3",
+          "say": "And ask upfront what single piece of evidence would change your mind.",
+          "show": "WHAT WOULD PROVE|ME WRONG?"
+        },
+        {
+          "shot": "s9_10_cta",
+          "say": "Watch the full Scout Mindset breakdown on CurioShift below.",
+          "show": "WHY BEING WRONG FEELS RIGHT|ON CURIOSHIFT ↓"
+        }
+      ]
+    }
+  ]
+}

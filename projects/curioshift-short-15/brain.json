@@ -1,0 +1,20 @@
+{
+  "ep": "ep15",
+  "audioDir": "short15",
+  "tail": 0.45,
+  "short": true,
+  "ticks": [
+    "s15_04_meta",
+    "s15_07_recall"
+  ],
+  "alarms": [
+    [
+      "s15_01_hook",
+      0.5
+    ],
+    [
+      "s15_02_fscan",
+      0.6
+    ]
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "ep": "ep07",
+  "ticks": [
+    "gilovich_2000",
+    "audience_busy_brain",
+    "self_monitoring_tax",
+    "step1_flip_outward",
+    "step4_five_year_rule"
+  ],
+  "alarms": [
+    [
+      "eisenberger_ucla",
+      1.2
+    ],
+    [
+      "rehook_why_hurts",
+      1.1
+    ],
+    [
+      "bridge_ep08",
+      1.4
+    ]
+  ]
+}

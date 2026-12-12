@@ -1,0 +1,330 @@
+{
+  "voice": {
+    "engine": "kokoro",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "tempo": 1.12
+  },
+  "chapters": [
+    {
+      "id": "c1",
+      "title": "Monday Fatigue After A Whole Weekend Off",
+      "sentences": [
+        {
+          "shot": "hook_couch_monday",
+          "say": "You slept eight full hours, canceled every chore, and spent four quiet hours resting on the couch—yet Monday morning hits and your brain feels heavier than Friday.",
+          "show": "Slept 8h · Rested all Sunday · Still wiped"
+        },
+        {
+          "shot": "hook_drained_mystery",
+          "say": "Even stranger, after an intense sprint of hyperfocus, lying perfectly still doing nothing somehow leaves your body sore and your focus stuck at twelve percent.",
+          "show": "Doing nothing leaves battery at 12%"
+        },
+        {
+          "shot": "hook_fake_rest",
+          "say": "You are not mysteriously broken or lazy; your nervous system is trapped in a stealth biological state psychologists call Functional Freeze—or Fake Rest.",
+          "show": "Functional Freeze ≠ Real Recovery"
+        },
+        {
+          "shot": "hook_promise",
+          "say": "In the next ten minutes, we unpack Polyvagal Freeze scans, why screen rest spikes hidden load, and four nervous-system resets that restore genuine clarity fast.",
+          "show": "Polyvagal + Glymphatic · 4 Resets"
+        },
+        {
+          "shot": "hook_not_sleep_hours",
+          "say": "Adding two extra hours on the sofa or sleeping in until noon will never recharge a brain whose threat brake has not disengaged yet.",
+          "show": "Extra hours on couch fail without reset"
+        },
+        {
+          "shot": "hook_cost_burnout",
+          "say": "Stay stuck in Fake Rest long enough, and every normal week turns into chronic brain fog, zero creative spark, and unexplained afternoon crashes.",
+          "show": "Fake rest fuels chronic brain fog"
+        },
+        {
+          "shot": "hook_vacation_burnout",
+          "say": "Even after three-day holidays away from meetings, checking one work message Saturday morning keeps low-grade tension humming silently until Monday night.",
+          "show": "1 Saturday glance wrecks whole weekend"
+        },
+        {
+          "shot": "hook_roadmap_freeze",
+          "say": "Let's examine why nervous systems lock into Functional Freeze—and how to shift gears cleanly back into effortless vitality.",
+          "show": "Shift out of Functional Freeze"
+        },
+        {
+          "shot": "hook_open_loop",
+          "say": "Let's look inside your autonomic nervous system to see the difference between looking relaxed from the outside and actually recharging inside.",
+          "show": "Looking calm vs Recharging inside"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "title": "Allostatic Load & The Functional Freeze Trap",
+      "sentences": [
+        {
+          "shot": "mcewen_allostatic",
+          "say": "Rockefeller neuroscientist Bruce McEwen coined Allostatic Load to describe silent wear-and-tear built up when stress chemicals keep circulating without full shutdown.",
+          "show": "Bruce McEwen: Hidden Allostatic Load"
+        },
+        {
+          "shot": "hyperfocus_crash",
+          "say": "During high-stakes work or deep hyperfocus, your brain pumps norepinephrine and dopamine hard—borrowing tomorrow's energy to sprint smoothly today.",
+          "show": "Hyperfocus borrows tomorrow's neuro-fuel"
+        },
+        {
+          "shot": "porges_polyvagal",
+          "say": "Stephen Porges' Polyvagal research explains what happens afterward: when your gas pedal runs red-hot too long, your system hits an emergency handbrake called Dorsal Vagal Shutdown.",
+          "show": "Porges: Emergency Shutdown Handbrake"
+        },
+        {
+          "shot": "accelerator_and_brake",
+          "say": "Think of hitting both gas and brake inside a parked car—outside the car looks completely motionless, while inside the engine vibrates hot and burns fuel nonstop.",
+          "show": "Gas + Brake pressed together inside"
+        },
+        {
+          "shot": "fake_rest_scroll",
+          "say": "That explains why bingeing reels or hopping across four open entertainment tabs on Sunday feels comforting yet leaves your eyes stinging and shoulders tight.",
+          "show": "Passive scrolling mimics rest · Burns RAM"
+        },
+        {
+          "shot": "micro_sympathetic",
+          "say": "Every fast clip, dramatic headline, and unfinished notification ping keeps sympathetic arousal simmering at thirty percent—blocking true parasympathetic repair completely.",
+          "show": "30% sympathetic simmer blocks repair"
+        },
+        {
+          "shot": "freeze_vs_calm",
+          "say": "Notice the contrast: Dorsal Freeze feels numb, heavy, and fogged over screens, whereas Ventral Vagal Calm feels warm, unhurried, and physically grounded.",
+          "show": "Numb freeze vs Grounded calm"
+        },
+        {
+          "shot": "guilt_rest_poison",
+          "say": "Worse, guilt whispering 'You should be doing something productive' while you lie there keeps cortisol dripping gently across the entire afternoon.",
+          "show": "'Should be working' drips cortisol"
+        },
+        {
+          "shot": "screen_light_alert",
+          "say": "Add bright blue screens glowing inches from tired retinas past sunset, and your suprachiasmatic clock assumes daylight still demands vigilance.",
+          "show": "Night glare signals daytime vigilance"
+        },
+        {
+          "shot": "no_transition_ritual",
+          "say": "Without a physical signal announcing the workday hunt is over, the prefrontal guard simply shifts into passive couch monitoring instead of powering down.",
+          "show": "No boundary = Guard stays on duty"
+        },
+        {
+          "shot": "cortisol_recovery_lag",
+          "say": "Endocrine tracking shows high mental sprints keep resting pulse and cortisol mildly elevated long after your laptop closes unless movement completes the cycle.",
+          "show": "Stress chemicals linger after desk work"
+        },
+        {
+          "shot": "choice_fatigue_couch",
+          "say": "Choosing passively between thirty shows while numb actually drains lingering decision bandwidth further while disguising itself as harmless relaxation.",
+          "show": "Scrolling drains residual RAM"
+        },
+        {
+          "shot": "battery_stuck_twelve",
+          "say": "So you wake Monday on twelve percent charge wondering why rest failed, when your nervous system never entered recovery gear even once.",
+          "show": "Battery never entered recovery gear"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "title": "Why 8 Hours Sleep Still Leaves Brain Fog",
+      "sentences": [
+        {
+          "shot": "rehook_sleep_fail",
+          "say": "Wait—if passive couch scrolling fails, why can a full eight-hour night of actual sleep STILL leave your morning head feeling stuffed with wet cotton?",
+          "show": "RE-HOOK: Why does 8h sleep still fail?"
+        },
+        {
+          "shot": "nedergaard_2013",
+          "say": "In twenty thirteen, University of Rochester neuroscientist Maiken Nedergaard discovered the brain's hidden overnight cleaning cycle called the Glymphatic System.",
+          "show": "Nedergaard (2013): Brain Glymphatic Wash"
+        },
+        {
+          "shot": "glymphatic_shrink",
+          "say": "During deep slow-wave sleep, brain glial cells physically shrink by roughly sixty percent so cerebrospinal fluid can flush out toxic metabolic proteins.",
+          "show": "Brain cells shrink 60% for deep wash"
+        },
+        {
+          "shot": "cortisol_blocks_flush",
+          "say": "Yet if late-night screens, unresolved Zeigarnik open loops, or elevated evening cortisol trap you in light fragmented stages, deep slow-wave flushing never finishes.",
+          "show": "High evening cortisol shrinks deep wash"
+        },
+        {
+          "shot": "sonnentag_four_pillars",
+          "say": "Occupational psychologist Sabine Sonnentag studied hundreds of knowledge workers and identified four distinct experiences required for true next-day recovery.",
+          "show": "Sabine Sonnentag: 4 Recovery Pillars"
+        },
+        {
+          "shot": "detachment_key",
+          "say": "Pillar One—and the strongest predictor of Monday energy—is Psychological Detachment: genuinely disconnecting mentally from work outcomes and inbox worry.",
+          "show": "PILLAR 1 · True Mental Detachment"
+        },
+        {
+          "shot": "mastery_paradox",
+          "say": "More surprisingly, Sonnentag found passive TV ranked weaker than Mastery Experiences—low-stakes tactile hobbies like cooking, sketching, or shooting hoops.",
+          "show": "Tactile hobbies beat passive TV"
+        },
+        {
+          "shot": "why_active_heals",
+          "say": "Why does light hands-on play recharge an exhausted mind faster than sitting still? Because physical agency shifts control out of frozen rumination immediately.",
+          "show": "Hands-on agency shuts down freeze"
+        },
+        {
+          "shot": "hyperfocus_burn",
+          "say": "Notice also what happens after marathon coding or studying without micro-breaks: depleted acetylcholine triggers brain fog that lingers for twenty-four hours.",
+          "show": "Zero micro-breaks fuel 24h fog"
+        },
+        {
+          "shot": "ultradian_burn",
+          "say": "Pushing past natural ninety-minute ultradian peaks spikes stress hormones that keep buzzing long after you shut the laptop lid.",
+          "show": "Ignoring 90-min cycles spikes adrenaline"
+        },
+        {
+          "shot": "passive_guilt_loop",
+          "say": "So exhausted high achievers bounce from stressful sprinting to numb screen freezing—never touching the middle gear where nervous systems heal.",
+          "show": "Sprint ↔ Freeze cycle misses repair"
+        },
+        {
+          "shot": "sleep_architecture",
+          "say": "Slow-wave deep stages arrive predominantly in your first four nocturnal hours—meaning frantic midnight screens steal the exact phase housing glymphatic brain clearance.",
+          "show": "Midnight screens steal deep first half"
+        },
+        {
+          "shot": "open_loop_drain",
+          "say": "When fifty unscheduled obligations float in working memory past dinner, every sigh in bed still feels mildly incomplete and restless.",
+          "show": "Unparked tasks keep night arousal up"
+        },
+        {
+          "shot": "passive_vs_active",
+          "say": "Rest research consistently separates passive numbness from active restoration—walking outdoors, playing music, or socializing unhurried with trusted friends.",
+          "show": "Numbness vs Active restoration"
+        },
+        {
+          "shot": "need_physical_offramp",
+          "say": "To flip out of Functional Freeze, you cannot merely think calmer thoughts—you have to shift physiological gears through body mechanics first.",
+          "show": "Must shift body mechanics first"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "title": "4 Nervous-System Resets That Restore 100%",
+      "sentences": [
+        {
+          "shot": "rehook_what_works",
+          "say": "So if passive napping makes you groggier and scrolling drains your RAM, which exact ten-minute protocol resets nervous-system readiness fast?",
+          "show": "LATE RE-HOOK: The 10-min neural reset"
+        },
+        {
+          "shot": "reset1_shake_walk",
+          "say": "Reset One: Burn off residual adrenaline before sitting down—take a brisk six-minute walk outside or do gentle stretching the moment work stops.",
+          "show": "RESET 1 · 6-min walk discharges sprint load"
+        },
+        {
+          "shot": "complete_stress_cycle",
+          "say": "Emily Nagoski's stress-cycle principle shows brief rhythmic movement informs the brainstem physically that the chase ended safely.",
+          "show": "Movement closes biological stress cycle"
+        },
+        {
+          "shot": "reset2_nsdr_15",
+          "say": "Reset Two: Swap afternoon phone scrolling for fifteen minutes of Non-Sleep Deep Rest—lie down eyes closed with guided breathing and zero incoming visual feeds.",
+          "show": "RESET 2 · 15-min zero-screen NSDR"
+        },
+        {
+          "shot": "copenhagen_dopamine",
+          "say": "Danish neuroimaging research showed structured Yoga Nidra deep rest increased endogenous dopamine reserves inside the striatum by roughly sixty-five percent.",
+          "show": "Danish scan: +65% striatal dopamine"
+        },
+        {
+          "shot": "reset3_tactile_craft",
+          "say": "Reset Three: Schedule one screen-free Mastery Micro-Hobby—chop vegetables, sketch on paper, water plants, or shoot baskets for twenty unhurried minutes.",
+          "show": "RESET 3 · 20-min screen-free hands-on play"
+        },
+        {
+          "shot": "tactile_anchors_present",
+          "say": "Feeling real texture, temperature, and weight activates ventral vagal safety far better than passively staring at high-arousal feeds.",
+          "show": "Real textures signal safe presence"
+        },
+        {
+          "shot": "reset4_off_ramp",
+          "say": "Reset Four: Protect your Glymphatic Sleep Window—dim harsh overhead lights sixty minutes before bed and drop tomorrow's open loops onto Episode Eight's paper pad.",
+          "show": "RESET 4 · Dim lights 60m before bed"
+        },
+        {
+          "shot": "cold_water_breath",
+          "say": "Add three slow physiological sighs—double nose inhale plus extra-long exhale—to drop heart rate and invite deep restorative slow-wave sleep naturally.",
+          "show": "3 slow sighs engage vagal brake"
+        },
+        {
+          "shot": "guilt_free_permission",
+          "say": "Finally, stamp your evening rest intentionally on the calendar; deliberate guilt-free play heals twice as well as stolen hours spent worrying.",
+          "show": "Planned rest heals 2× faster"
+        },
+        {
+          "shot": "sunlight_morning_anchor",
+          "say": "Stepping into natural daylight for eight minutes right after waking anchors evening melatonin release roughly fourteen hours later automatically.",
+          "show": "8-min morning sun sets night clock"
+        },
+        {
+          "shot": "device_parking_dock",
+          "say": "Charging devices beside the front door instead of beside your pillow draws a literal hallway line separating effort hours from true restoration.",
+          "show": "Front-door phone dock seals recovery"
+        },
+        {
+          "shot": "nature_twenty_min",
+          "say": "University of Michigan tests found twenty minutes among trees dropped salivary cortisol significantly faster than quiet indoor sitting alone.",
+          "show": "20 min outdoors drops cortisol faster"
+        },
+        {
+          "shot": "sunday_evening_pad",
+          "say": "Before sunset Sunday, spend four quiet minutes listing Monday morning's first concrete move on paper so Sunday night feels completely off-duty.",
+          "show": "Park Monday move · Free Sunday night"
+        },
+        {
+          "shot": "track_monday_energy",
+          "say": "Run those four gears this Saturday afternoon instead of passive phone freezing, and track how crisp your Monday brain feels at nine AM.",
+          "show": "Test 4 gears this weekend"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "title": "Restored Energy Meets The Smart-Kid Paradox",
+      "sentences": [
+        {
+          "shot": "full_battery_morning",
+          "say": "When your nervous system finally exits Functional Freeze, normal sleep works again and mental battery climbs back to one hundred percent cleanly.",
+          "show": "True reset restores 100% battery"
+        },
+        {
+          "shot": "energy_return_clear",
+          "say": "With Functional Freeze broken, ordinary nights finally flush brain fog smoothly and workdays stop feeling uphill by ten AM.",
+          "show": "10 AM focus returns without extra caffeine"
+        },
+        {
+          "shot": "energy_back_still_stuck",
+          "say": "Yet once you wake rested, calm, and sitting at a clean desk, another deeply personal mystery stops thousands of capable people cold.",
+          "show": "Wait: Rested yet still terrified?"
+        },
+        {
+          "shot": "gifted_kid_puzzle",
+          "say": "Why do people who effortlessly topped exams and won praise as 'the smart kid' suddenly freeze, avoid challenges, and lose excitement in adulthood?",
+          "show": "Why former top students freeze now"
+        },
+        {
+          "shot": "anhedonia_teaser",
+          "say": "Even worse, why do hobbies and projects you genuinely love suddenly feel weirdly flat and tasteless the moment effort gets hard?",
+          "show": "Why effortless joy turns flat"
+        },
+        {
+          "shot": "bridge_ep14",
+          "say": "In Episode Fourteen, we uncover the Former 'Smart Kid' Freeze & Anhedonia Glitch—why praise for intelligence quietly wired your brain to fear difficulty.",
+          "show": "NEXT: Smart-Kid Freeze Glitch (EP14)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+ "total": 46.944,
+ "items": [
+  {
+   "id": "s10_01",
+   "chapter": "s10",
+   "chapterTitle": "[SHORT_10]",
+   "first": true,
+   "shot": "s10_01_hook",
+   "show": "4 TRAPS YOUR BRAIN|WAS NEVER BUILT FOR.",
+   "start": 0.8,
+   "dur": 3.025,
+   "file": "vo/s10_01.wav"
+  },
+  {
+   "id": "s10_02",
+   "chapter": "s10",
+   "chapterTitle": "[SHORT_10]",
+   "first": false,
+   "shot": "s10_02_confirm",
+   "show": "TRAP 1 ·|CONFIRMATION FILTER.",
+   "start": 4.175,
+   "dur": 5.417,
+   "file": "vo/s10_02.wav"
+  },
+  {
+   "id": "s10_03",
+   "chapter": "s10",
+   "chapterTitle": "[SHORT_10]",
+   "first": false,
+   "shot": "s10_03_sunk",
+   "show": "TRAP 2 ·|SUNK COST BURN.",
+   "start": 9.941,
+   "dur": 5.018,
+   "file": "vo/s10_03.wav"
+  },
+  {
+   "id": "s10_04",
+   "chapter": "s10",
+   "chapterTitle": "[SHORT_10]",
+   "first": false,
+   "shot": "s10_04_anchor",
+   "show": "TRAP 3 ·|RANDOM ANCHORS.",
+   "start": 15.31,
+   "dur": 4.856,
+   "file": "vo/s10_04.wav"
+  },
+  {
+   "id": "s10_05",
+   "chapter": "s10",
+   "chapterTitle": "[SHORT_10]",
+   "first": false,
+   "shot": "s10_05_vivid",
+   "show": "TRAP 4 ·|VIVID FEAR LIES.",
+   "start": 20.516,
+   "dur": 4.988,
+   "file": "vo/s10_05.wav"
+  },
+  {
+   "id": "s10_06",
+   "chapter": "s10",
+   "chapterTitle": "[SHORT_10]",
+   "first": false,
+   "shot": "s10_06_blame",
+   "show": "TRAP 5 ·|BLAME VS CONTEXT.",
+   "start": 25.854,
+   "dur": 4.564,
+   "file": "vo/s10_06.wav"
+  },
+  {
+   "id": "s10_07",
+   "chapter": "s10",
+   "chapterTitle": "[SHORT_10]",
+   "first": false,
+   "shot": "s10_07_check1",
+   "show": "60-SECOND|HYGIENE CHECK.",
+   "start": 30.768,
+   "dur": 3.002,
+   "file": "vo/s10_07.wav"
+  },
+  {
+   "id": "s10_08",
+   "chapter": "s10",
+   "chapterTitle": "[SHORT_10]",
+   "first": false,
+   "shot": "s10_08_check2",
+   "show": "START FROM SCRATCH?|CHECK BASE RATE.",
+   "start": 34.12,
+   "dur": 3.825,
+   "file": "vo/s10_08.wav"
+  },
+  {
+   "id": "s10_09",
+   "chapter": "s10",
+   "chapterTitle": "[SHORT_10]",
+   "first": false,
+   "shot": "s10_09_check3",
+   "show": "HUNT 1 FACT|TO BREAK IT.",
+   "start": 38.295,
+   "dur": 3.3,
+   "file": "vo/s10_09.wav"
+  },
+  {
+   "id": "s10_10",
+   "chapter": "s10",
+   "chapterTitle": "[SHORT_10]",
+   "first": false,
+   "shot": "s10_10_cta",
+   "show": "5 MENTAL TRAPS|ON CURIOSHIFT ↓",
+   "start": 41.945,
+   "dur": 4.649,
+   "file": "vo/s10_10.wav"
+  }
+ ]
+}

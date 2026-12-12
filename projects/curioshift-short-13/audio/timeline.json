@@ -1,0 +1,115 @@
+{
+ "total": 46.785,
+ "items": [
+  {
+   "id": "s13_01",
+   "chapter": "s13",
+   "chapterTitle": "[SHORT_13]",
+   "first": true,
+   "shot": "s13_01_hook",
+   "show": "RESTED ALL WEEKEND·|BATTERY AT 12%?",
+   "start": 0.12,
+   "dur": 3.928,
+   "file": "vo/s13_01.wav"
+  },
+  {
+   "id": "s13_02",
+   "chapter": "s13",
+   "chapterTitle": "[SHORT_13]",
+   "first": false,
+   "shot": "s13_02_freeze",
+   "show": "FUNCTIONAL FREEZE:|GAS + BRAKE LOCKED.",
+   "start": 4.228,
+   "dur": 5.201,
+   "file": "vo/s13_02.wav"
+  },
+  {
+   "id": "s13_03",
+   "chapter": "s13",
+   "chapterTitle": "[SHORT_13]",
+   "first": false,
+   "shot": "s13_03_simmer",
+   "show": "SCROLLING SIMMERS|HIDDEN CORTISOL.",
+   "start": 9.609,
+   "dur": 4.4,
+   "file": "vo/s13_03.wav"
+  },
+  {
+   "id": "s13_04",
+   "chapter": "s13",
+   "chapterTitle": "[SHORT_13]",
+   "first": false,
+   "shot": "s13_04_glymph",
+   "show": "GLYMPHATIC WASH|STAYS INCOMPLETE.",
+   "start": 14.189,
+   "dur": 4.701,
+   "file": "vo/s13_04.wav"
+  },
+  {
+   "id": "s13_05",
+   "chapter": "s13",
+   "chapterTitle": "[SHORT_13]",
+   "first": false,
+   "shot": "s13_05_tv",
+   "show": "PASSIVE TV LOSES TO|TACTILE HOBBIES.",
+   "start": 19.07,
+   "dur": 5.476,
+   "file": "vo/s13_05.wav"
+  },
+  {
+   "id": "s13_06",
+   "chapter": "s13",
+   "chapterTitle": "[SHORT_13]",
+   "first": false,
+   "shot": "s13_06_step1",
+   "show": "STEP 1 ·|6-MIN ADRENALINE WALK.",
+   "start": 24.726,
+   "dur": 4.547,
+   "file": "vo/s13_06.wav"
+  },
+  {
+   "id": "s13_07",
+   "chapter": "s13",
+   "chapterTitle": "[SHORT_13]",
+   "first": false,
+   "shot": "s13_07_step2",
+   "show": "STEP 2 ·|15-MIN NSDR RESET.",
+   "start": 29.453,
+   "dur": 4.097,
+   "file": "vo/s13_07.wav"
+  },
+  {
+   "id": "s13_08",
+   "chapter": "s13",
+   "chapterTitle": "[SHORT_13]",
+   "first": false,
+   "shot": "s13_08_dopamine",
+   "show": "NSDR LIFTS DOPAMINE|+65% IN SCANS.",
+   "start": 33.73,
+   "dur": 4.806,
+   "file": "vo/s13_08.wav"
+  },
+  {
+   "id": "s13_09",
+   "chapter": "s13",
+   "chapterTitle": "[SHORT_13]",
+   "first": false,
+   "shot": "s13_09_save",
+   "show": "SAVE THIS FOR|SUNDAY NIGHT.",
+   "start": 38.716,
+   "dur": 4.499,
+   "file": "vo/s13_09.wav"
+  },
+  {
+   "id": "s13_10",
+   "chapter": "s13",
+   "chapterTitle": "[SHORT_13]",
+   "first": false,
+   "shot": "s13_10_cta",
+   "show": "FAKE REST RESET|FULL VIDEO ↓",
+   "start": 43.395,
+   "dur": 3.21,
+   "file": "vo/s13_10.wav"
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+  "voice": {
+    "engine": "kokoro",
+    "voice": "am_michael",
+    "speed": 1.14,
+    "tempo": 1.08
+  },
+  "chapters": [
+    {
+      "id": "s10",
+      "title": "[SHORT_10]",
+      "sentences": [
+        {
+          "shot": "s10_01_hook",
+          "say": "Four hidden traps your brain was never built to handle.",
+          "show": "4 TRAPS YOUR BRAIN|WAS NEVER BUILT FOR."
+        },
+        {
+          "shot": "s10_02_confirm",
+          "say": "One: confirmation bias deletes counter-proof—eighty percent fail the simple two-four-six test.",
+          "show": "TRAP 1 ·|CONFIRMATION FILTER."
+        },
+        {
+          "shot": "s10_03_sunk",
+          "say": "Two: sunk cost fallacy—fifty-four percent pick a worse ski trip just because it cost more.",
+          "show": "TRAP 2 ·|SUNK COST BURN."
+        },
+        {
+          "shot": "s10_04_anchor",
+          "say": "Three: anchoring—watching a random wheel hit sixty-five doubles your next numeric guess.",
+          "show": "TRAP 3 ·|RANDOM ANCHORS."
+        },
+        {
+          "shot": "s10_05_vivid",
+          "say": "Four: vivid fear—one dramatic clip scares you more than daily real-world base rates.",
+          "show": "TRAP 4 ·|VIVID FEAR LIES."
+        },
+        {
+          "shot": "s10_06_blame",
+          "say": "Bonus trap: you blame others' character while excusing your own mistakes on bad luck.",
+          "show": "TRAP 5 ·|BLAME VS CONTEXT."
+        },
+        {
+          "shot": "s10_07_check1",
+          "say": "Run a sixty-second hygiene check before any big bet.",
+          "show": "60-SECOND|HYGIENE CHECK."
+        },
+        {
+          "shot": "s10_08_check2",
+          "say": "Ask: would I start this from scratch today, and what is the boring base rate?",
+          "show": "START FROM SCRATCH?|CHECK BASE RATE."
+        },
+        {
+          "shot": "s10_09_check3",
+          "say": "And hunt for one fact designed to break your favorite assumption.",
+          "show": "HUNT 1 FACT|TO BREAK IT."
+        },
+        {
+          "shot": "s10_10_cta",
+          "say": "Watch all Five Mental Traps in our Season Two Finale on CurioShift below.",
+          "show": "5 MENTAL TRAPS|ON CURIOSHIFT ↓"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "voice": {
+    "engine": "kokoro",
+    "voice": "am_michael",
+    "speed": 1.14,
+    "tempo": 1.08
+  },
+  "chapters": [
+    {
+      "id": "s14",
+      "title": "[SHORT_14]",
+      "sentences": [
+        {
+          "shot": "s14_01_hook",
+          "say": "Used to ace tests without trying and now freeze on simple tasks as an adult?",
+          "show": "FORMER 'SMART KID'·|FROZEN AT 25?"
+        },
+        {
+          "shot": "s14_02_dweck",
+          "say": "In nineteen ninety-eight, Columbia praised students for being smart or working hard.",
+          "show": "COLUMBIA 1998:|ONE PRAISE PHRASE."
+        },
+        {
+          "shot": "s14_03_crash",
+          "say": "Kids called smart rejected tough challenges and scored worse once problems got hard.",
+          "show": "SMART-PRAISED KIDS|AVOIDED STRUGGLE."
+        },
+        {
+          "shot": "s14_04_lied",
+          "say": "Nearly forty percent even lied about scores just to protect that genius label.",
+          "show": "40% HID SCORES|TO GUARD LABEL."
+        },
+        {
+          "shot": "s14_05_anhedonia",
+          "say": "Worse, impossible perfection kills dopamine prediction—turning fun hobbies numb and gray.",
+          "show": "PERFECTION KILLS|DOPAMINE SPARK."
+        },
+        {
+          "shot": "s14_06_fix1",
+          "say": "Unlock yourself cleanly: give every new project an ugly twenty-minute Draft Zero.",
+          "show": "FIX 1 ·|UGLY DRAFT ZERO."
+        },
+        {
+          "shot": "s14_07_fix2",
+          "say": "Track total effort reps on a desk grid—never A-plus outcomes on Day One.",
+          "show": "FIX 2 ·|TRACK REPS ONLY."
+        },
+        {
+          "shot": "s14_08_play",
+          "say": "Pick one unwatched amateur hobby where zero grades or audiences exist.",
+          "show": "FIX 3 ·|ZERO-AUDIENCE PLAY."
+        },
+        {
+          "shot": "s14_09_save",
+          "say": "Drop the genius armor and let yourself start messy. Comment your abandoned hobby.",
+          "show": "COMMENT 1 HOBBY|YOU ABANDONED."
+        },
+        {
+          "shot": "s14_10_cta",
+          "say": "Watch the full Smart-Kid Freeze breakdown on CurioShift.",
+          "show": "SMART-KID FREEZE|FULL VIDEO ↓"
+        }
+      ]
+    }
+  ]
+}

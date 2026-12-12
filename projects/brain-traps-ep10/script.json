@@ -1,0 +1,305 @@
+{
+  "voice": {
+    "engine": "kokoro",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "tempo": 1.12
+  },
+  "chapters": [
+    {
+      "id": "c1",
+      "title": "Why Smart Brains Fall For Predictable Lies",
+      "sentences": [
+        {
+          "shot": "hook_smart_trap",
+          "say": "You read carefully, compare spreadsheets, and genuinely believe every major choice you made this year was rational—until you look back and wonder how you stayed in the wrong bet so long.",
+          "show": "Careful spreadsheets · Wrong bets"
+        },
+        {
+          "shot": "hook_five_strings",
+          "say": "The problem is rarely a lack of intelligence; in fact, clever minds are often pulled by five invisible cognitive shortcuts that operate silently below conscious awareness.",
+          "show": "5 silent cognitive shortcuts"
+        },
+        {
+          "shot": "hook_kahneman_speed",
+          "say": "Nobel laureate Daniel Kahneman showed that our fast intuitive brain runs heuristics—mental rules of thumb built for quick survival, not modern statistics.",
+          "show": "Kahneman: Fast heuristics ≠ math"
+        },
+        {
+          "shot": "hook_promise",
+          "say": "In this Season Two Finale, we expose the Five Mental Traps Quietly Sabotaging Smart Brains Daily—each backed by classic lab proof—plus a sixty-second Decision Hygiene Checklist.",
+          "show": "5 Mental Traps + 60s Hygiene Check"
+        },
+        {
+          "shot": "hook_stakes",
+          "say": "Spot these five traps in real time and you protect years of money, deep-work hours, and key relationships from silent self-sabotage.",
+          "show": "Protect years of time & money"
+        },
+        {
+          "shot": "hook_roadmap",
+          "say": "Let's walk through all five traps one by one, starting with the filter that makes you blind to disconfirming evidence.",
+          "show": "5 Traps: Filter · Cost · Anchor · Fear · Blame"
+        },
+        {
+          "shot": "hook_invisible_strings",
+          "say": "Even Harvard MBAs, judges, and seasoned engineers fall into these exact five traps on camera because they feel completely like common sense in the moment.",
+          "show": "Experts fall for these 5 traps too"
+        },
+        {
+          "shot": "hook_system1_system2",
+          "say": "System One is fast, effortless, and emotional; System Two is slow, logical, and lazy—so System One quietly signs off on flawed bets unless you interrupt it.",
+          "show": "Fast System 1 hijacks lazy System 2"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "title": "Trap 1 & Trap 2: Confirmation Filter & Sunk Cost",
+      "sentences": [
+        {
+          "shot": "trap1_confirmation",
+          "say": "Trap One: Confirmation Bias—your brain's built-in search engine only bookmarks evidence that agrees with your first hunch while quietly deleting counter-proof.",
+          "show": "TRAP 1 · Confirmation Bias filter"
+        },
+        {
+          "shot": "wason_246",
+          "say": "In nineteen sixty, Peter Wason gave volunteers the sequence two, four, six and asked them to discover his secret rule by testing new number triplets.",
+          "show": "Peter Wason (1960): 2-4-6 Test"
+        },
+        {
+          "shot": "wason_proof",
+          "say": "Nearly eighty percent tested confirming triplets like eight, ten, twelve—never realizing the rule was simply 'any ascending numbers' because they refused to test a number that might fail.",
+          "show": "80% never tested falsifying numbers"
+        },
+        {
+          "shot": "trap1_fix",
+          "say": "The antidote: force yourself to type one search query or ask one teammate specifically designed to break your favorite assumption.",
+          "show": "Fix: Hunt for 1 disconfirming fact"
+        },
+        {
+          "shot": "trap2_sunk_cost",
+          "say": "Trap Two: The Sunk Cost Fallacy—continuing to pour fresh time, money, or energy into a dead project solely because you already spent so much on it.",
+          "show": "TRAP 2 · Sunk Cost Fallacy"
+        },
+        {
+          "shot": "arkes_blumer_1985",
+          "say": "In nineteen eighty-five, Hal Arkes and Catherine Blumer had people accidentally double-book two ski trips: a pricey one-hundred-dollar Michigan trip and a better fifty-dollar Wisconsin trip.",
+          "show": "Arkes & Blumer (1985) Ski Study"
+        },
+        {
+          "shot": "ski_result",
+          "say": "Even though both payments were non-refundable and Wisconsin promised far more fun, more than half chose the worse Michigan trip just to avoid 'wasting' the hundred dollars.",
+          "show": "54% picked the WORSE trip"
+        },
+        {
+          "shot": "concorde_burn",
+          "say": "That same reflex keeps people trapped in draining degrees, dead startups, and bad books—throwing tomorrow's good hours after yesterday's unrecoverable coins.",
+          "show": "Don't burn tomorrow for yesterday"
+        },
+        {
+          "shot": "clean_slate_test",
+          "say": "The clean-slate question breaks sunk cost immediately: 'If I had zero hours invested today, would I choose to start this from scratch?'",
+          "show": "Zero-base test: Start from scratch?"
+        },
+        {
+          "shot": "wason_real_life",
+          "say": "In daily life, confirmation bias means reading three glowing reviews after you already decided to buy—and skimming past the one-star warning.",
+          "show": "3 glowing reviews hide 1-star flaw"
+        },
+        {
+          "shot": "sunk_cost_time",
+          "say": "Sunk cost is not only money; staying in a broken routine for three extra years just because you already suffered two years is identical math.",
+          "show": "Time sunk is also unrecoverable"
+        },
+        {
+          "shot": "fresh_eyes_partner",
+          "say": "Ask a friend who has zero emotional history with the project: 'If you inherited this mess today, what would you cut by Friday?'",
+          "show": "Ask an outsider: What would you cut?"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "title": "Trap 3 & Trap 4: Anchoring & Vivid Fear",
+      "sentences": [
+        {
+          "shot": "rehook_numbers_lie",
+          "say": "Wait—what if you carefully avoid confirmation bias and sunk costs, yet a completely meaningless number still hijacks your negotiation before you speak?",
+          "show": "RE-HOOK: Random numbers hijack logic"
+        },
+        {
+          "shot": "trap3_anchoring",
+          "say": "Trap Three: The Anchoring Effect—your brain latches onto the very first number it hears as a gravitational baseline, even when that number is pure randomness.",
+          "show": "TRAP 3 · Anchoring Effect"
+        },
+        {
+          "shot": "kahneman_wheel_1974",
+          "say": "In nineteen seventy-four, Amos Tversky and Daniel Kahneman spun a rigged wheel of fortune landing on ten or sixty-five before asking people to guess the percentage of African nations in the UN.",
+          "show": "Tversky & Kahneman (1974) Wheel"
+        },
+        {
+          "shot": "wheel_result",
+          "say": "People who watched the meaningless wheel land on sixty-five guessed forty-five percent, while those who saw ten guessed twenty-five percent—nearly double from a random spin.",
+          "show": "Saw 65 → 45% · Saw 10 → 25%"
+        },
+        {
+          "shot": "salary_anchor",
+          "say": "In real life, sticker prices, first salary offers, and viral revenue screenshots quietly anchor your brain before rational comparison even begins.",
+          "show": "First sticker prices anchor every deal"
+        },
+        {
+          "shot": "trap4_availability",
+          "say": "Trap Four: The Availability Heuristic—judging the real probability of an event by how vividly your emotional memory can picture a dramatic scene.",
+          "show": "TRAP 4 · Availability Heuristic"
+        },
+        {
+          "shot": "vivid_plane_vs_heart",
+          "say": "After seeing one dramatic plane crash clip, travelers terrified of flying happily drive five hours on a highway—statistically orders of magnitude deadlier.",
+          "show": "Vivid clips override real odds"
+        },
+        {
+          "shot": "media_fear_bias",
+          "say": "News feeds exploit this heuristic nonstop: rare catastrophes get ten thousand replays, making rare risks feel imminent while quiet daily habits go ignored.",
+          "show": "Dramatic outliers warp risk radar"
+        },
+        {
+          "shot": "base_rate_fix",
+          "say": "To disarm availability, pause and ask for the boring base rate—how often does this actually happen out of one thousand normal cases?",
+          "show": "Fix: Ask for the boring base rate"
+        },
+        {
+          "shot": "real_estate_anchor",
+          "say": "In real-estate studies, even licensed agents who swore they ignored asking prices were pulled sharply toward arbitrary listing anchors.",
+          "show": "Even pro agents anchor on list price"
+        },
+        {
+          "shot": "anchor_defense",
+          "say": "To break an anchor, refuse to react to the first number on the table; write down your independent range on paper before opening the email.",
+          "show": "Write your range before seeing offers"
+        },
+        {
+          "shot": "availability_stats",
+          "say": "Availability bias explains why dramatic viral stories distort career choices—making one-in-a-million shortcuts look common while hiding silent failures.",
+          "show": "Viral outliers hide quiet failures"
+        },
+        {
+          "shot": "denominator_question",
+          "say": "Always ask for the denominator: not 'How many people won?' but 'Out of how many total attempts?'",
+          "show": "Ask: Out of how many attempts?"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "title": "Trap 5 & The 60-Second Decision Hygiene Checklist",
+      "sentences": [
+        {
+          "shot": "rehook_social_trap",
+          "say": "Before you build your checklist, there is one final social trap that quietly poisons teamwork, relationships, and how you judge yourself.",
+          "show": "LATE RE-HOOK: The hidden social trap"
+        },
+        {
+          "shot": "trap5_attribution",
+          "say": "Trap Five: The Fundamental Attribution Error—when someone else snaps or misses a deadline, we blame their flawed character; when we do it, we blame traffic or fatigue.",
+          "show": "TRAP 5 · Fundamental Attribution Error"
+        },
+        {
+          "shot": "jones_harris_1967",
+          "say": "In nineteen sixty-seven, Edward Jones and Victor Harris showed students essays praising Fidel Castro; even when told the writer flipped a coin for the assignment, readers still assumed the writer loved Castro.",
+          "show": "Jones & Harris (1967) Coin Essay"
+        },
+        {
+          "shot": "character_vs_context",
+          "say": "Your visual cortex stares at the moving person while ignoring invisible situational pressure, leading to harsh snap judgments and needless conflict.",
+          "show": "We see people · We miss context"
+        },
+        {
+          "shot": "generous_assumption",
+          "say": "Flipping this trap takes one breath: ask 'What invisible constraint or terrible morning could make a decent person act like that today?'",
+          "show": "Ask: What invisible constraint exists?"
+        },
+        {
+          "shot": "hygiene_60s_intro",
+          "say": "Now combine all five antidotes into a sixty-second Decision Hygiene Checklist before any big purchase, career jump, or heated reply.",
+          "show": "60-Second Decision Hygiene Check"
+        },
+        {
+          "shot": "check_1_3",
+          "say": "First: Write one way your hunch could be wrong. Second: Run the zero-sunk-cost clean-slate test. Third: Strip the first anchor number and check the real base rate.",
+          "show": "1. Falsify · 2. Clean Slate · 3. Base Rate"
+        },
+        {
+          "shot": "check_4_5",
+          "say": "Fourth: Ask what invisible context shaped the other person's behavior. In sixty seconds, you bypass ninety percent of predictable human blunders.",
+          "show": "4. Check hidden context · 60s total"
+        },
+        {
+          "shot": "attribution_self_bias",
+          "say": "Notice the asymmetry: when we are late, 'traffic was insane'; when a teammate is late, 'they are careless and disorganized.'",
+          "show": "Our delay = Traffic · Theirs = Flaw"
+        },
+        {
+          "shot": "attribution_fix_team",
+          "say": "Assuming situational friction first keeps feedback constructive and prevents unnecessary resentment from poisoning your week.",
+          "show": "Context-first feedback builds trust"
+        },
+        {
+          "shot": "hygiene_pause_habit",
+          "say": "Like surgeons washing hands before an operation, a sixty-second Decision Hygiene Checklist prevents predictable mental infections.",
+          "show": "60s Hygiene = Mental hand-washing"
+        },
+        {
+          "shot": "one_page_card",
+          "say": "Keep those four questions on one sticky note beside your monitor so you never rely on memory right when emotions run hot.",
+          "show": "Keep 4 checks visible by monitor"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "title": "Season 2 Complete → Season 3 Teaser (EP11)",
+      "sentences": [
+        {
+          "shot": "s2_complete_map",
+          "say": "That completes Season Two of CurioShift: Spotlight Effect, Zeigarnik Midnight Noise, Dunning-Kruger Ego Defense, and the Five Cognitive Traps.",
+          "show": "Season 2 Complete · 4 Mental Traps"
+        },
+        {
+          "shot": "ten_episode_library",
+          "say": "Across Ten Episodes, you now hold a complete visual manual covering focus chemistry, habit loops, sleep consolidation, social anxiety, and clear decision-making.",
+          "show": "Episodes 01–10: Complete Brain Manual"
+        },
+        {
+          "shot": "halo_teaser",
+          "say": "Next in Season Three, we turn outward to social dynamics and persuasion—starting with why a single attractive trait or confident suit hijacks how trustworthy a stranger seems in three seconds.",
+          "show": "Season 3: Persuasion & Social Dynamics"
+        },
+        {
+          "shot": "bridge_ep11",
+          "say": "Subscribe and stay tuned for Episode Eleven: The Halo Effect and How First Impressions Secretly Hijack Judgment.",
+          "show": "NEXT SEASON: The Halo Effect (EP11)"
+        },
+        {
+          "shot": "s2_arc_recap",
+          "say": "From the Spotlight Effect and Midnight Zeigarnik Loops to Dunning-Kruger and the Five Mental Traps, you now see the hidden machinery behind social and cognitive friction.",
+          "show": "4 Season 2 glitches decoded"
+        },
+        {
+          "shot": "checklist_compound_win",
+          "say": "Running that sixty-second check before major career, money, or relationship bets compounds every quarter by cutting sunk costs and knee-jerk anchors early.",
+          "show": "60s hygiene compounds every quarter"
+        },
+        {
+          "shot": "closing_summary_ep10",
+          "say": "Falsify your hunch, run the clean-slate test, check the boring base rate, and look for invisible context before judging anyone.",
+          "show": "Falsify · Zero-Base · Base Rate · Context"
+        },
+        {
+          "shot": "season3_door_open",
+          "say": "With your internal focus and decision hygiene locked in, Season Three steps into social persuasion, status illusions, and how people judge you in three seconds.",
+          "show": "Season 3: Social Dynamics & Persuasion"
+        }
+      ]
+    }
+  ]
+}

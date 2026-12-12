@@ -1,0 +1,330 @@
+{
+  "voice": {
+    "engine": "kokoro",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "tempo": 1.12
+  },
+  "chapters": [
+    {
+      "id": "c1",
+      "title": "Why You Re-Read The Same Page 4 Times",
+      "sentences": [
+        {
+          "shot": "hook_reread_four",
+          "say": "You read the exact same paragraph four times—your eyes scanned every word cleanly, yet twenty seconds later your mind retains almost zero meaning.",
+          "show": "Scanned 4× · Retained 0% meaning"
+        },
+        {
+          "shot": "hook_used_to_devour",
+          "say": "Five or ten years ago you could sink happily into a dense book for an hour; today reaching bottom page two feels like wading through wet cement.",
+          "show": "Books feel like wet cement now"
+        },
+        {
+          "shot": "hook_scroll_circuit",
+          "say": "You have not lost intelligence overnight; endless vertical feeds physically trained your neural circuitry into shallow F-scanning—what neurologists warn is Digital Dementia.",
+          "show": "Scroll feeds trained F-scan circuits"
+        },
+        {
+          "shot": "hook_promise",
+          "say": "Give me the next eight minutes: we unpack a study across one hundred seventy-one thousand readers, Google Effect memory erasure, and the Two-Minute Rewire fixing focus and recall.",
+          "show": "171,000-Reader Study · 2-Min Rewire"
+        },
+        {
+          "shot": "hook_not_willpower",
+          "say": "Forcing yourself to squint harder at PDFs or guilting yourself over unfinished shelves never repairs pruned deep-reading synapses.",
+          "show": "Trying harder fails pruned circuits"
+        },
+        {
+          "shot": "hook_cost_memory",
+          "say": "When working memory drops clean insights every fifteen seconds, you consume hours of brilliant ideas yet retain almost nothing useful six days later.",
+          "show": "Hours consumed · Zero long-term recall"
+        },
+        {
+          "shot": "hook_shelf_unread",
+          "say": "Stacks of brilliant non-fiction books and bookmarked essays grow taller every month—not because ideas bored you, but because mental stamina vanished after paragraph three.",
+          "show": "Unread stacks grow · Stamina drops at ¶3"
+        },
+        {
+          "shot": "hook_roadmap_rewire",
+          "say": "Let's uncover what short-form algorithms quietly stripped from reading circuits—and how eight unhurried minutes daily restores crisp memory retention.",
+          "show": "Rebuild deep reading in 8 min/day"
+        },
+        {
+          "shot": "hook_open_loop",
+          "say": "Let's inspect what short-form feeds actually overwrite inside your temporal lobe—and why paper plus a tiny two-minute timer rebuilds focus effortlessly.",
+          "show": "Inside a scroll-frayed reading brain"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "title": "171,000 Readers & The F-Pattern Brain Trap",
+      "sentences": [
+        {
+          "shot": "delgado_2018_meta",
+          "say": "In twenty eighteen, University of Valencia researcher Pablo Delgado analyzed studies spanning more than one hundred seventy-one thousand readers comparing paper pages versus digital screens.",
+          "show": "Pablo Delgado (2018): 171,000+ Readers"
+        },
+        {
+          "shot": "paper_wins_deep",
+          "say": "On informational reading—complex essays, science, and arguments—paper consistently outperformed glowing screens, especially under real focus demands.",
+          "show": "Paper beat screen on comprehension"
+        },
+        {
+          "shot": "screen_inferiority",
+          "say": "Researchers called it Screen Inferiority: screens prime your brain to expect fast superficial browsing, so readers overestimate how well they understood what they skimmed.",
+          "show": "Screen Inferiority breeds false recall"
+        },
+        {
+          "shot": "wolf_f_pattern",
+          "say": "UCLA literacy neuroscientist Maryanne Wolf showed why: reading is not hardwired at birth—the adult brain physically reshapes circuitry to match whatever medium you feed it daily.",
+          "show": "Maryanne Wolf: Brain adapts to medium"
+        },
+        {
+          "shot": "saccade_jumps",
+          "say": "Years of vertical feeds train your eye muscles and cortex into rapid F-shaped scanning—hunting top keywords fast and abandoning slow multi-sentence synthesis.",
+          "show": "Feeds train rapid F-pattern skimming"
+        },
+        {
+          "shot": "sparrow_google_2011",
+          "say": "Meanwhile, Columbia psychologist Betsy Sparrow exposed the Google Effect: the moment brains expect data to stay searchable online, neural encoding drops sharply.",
+          "show": "Betsy Sparrow (2011): Google Effect"
+        },
+        {
+          "shot": "transactive_outsourcing",
+          "say": "Participants remembered *which folder* held facts far better than the facts themselves—outsourcing retention directly to devices.",
+          "show": "Brain remembers folders, drops facts"
+        },
+        {
+          "shot": "no_spindle_tag",
+          "say": "Combine F-scanning with endless novelty swipes and zero quiet pauses after reading, and memory tags dissolve before overnight sleep spindles can save them.",
+          "show": "Zero pauses erase overnight memory"
+        },
+        {
+          "shot": "paralysis_initiation",
+          "say": "Even worse, when a scroll-trained dopamine system approaches a dense twenty-page chapter, Delay Discounting sees slow delayed payoff and spikes starting friction immediately.",
+          "show": "Slow book triggers starting paralysis"
+        },
+        {
+          "shot": "reread_illusion",
+          "say": "And when struggling readers try to compensate by blindly re-reading paragraphs three times, fluency tricks them into recognizing words without building lasting memory.",
+          "show": "Passive rereading builds fake fluency"
+        },
+        {
+          "shot": "jakob_f_scan_eye",
+          "say": "Eye-tracking labs confirm screen readers scan across top headline lines, dip briefly mid-page, and skip down left margins blindly instead of weighing whole chains.",
+          "show": "Eye trackers prove F-pattern skipping"
+        },
+        {
+          "shot": "patience_atrophy",
+          "say": "Deep arguments demand holding three earlier premises alive simultaneously inside working memory until the payoff lands—exactly what thirty-second swipes erode.",
+          "show": "Complex ideas need 3 threads held live"
+        },
+        {
+          "shot": "cognitive_offload_myth",
+          "say": "Saving fifty articles into 'Read Later' folders feels soothing while building zero genuine long-term intelligence inside biological neurons.",
+          "show": "Bookmarked links ≠ Biological memory"
+        },
+        {
+          "shot": "circuits_still_plastic",
+          "say": "The rescue message from adult neuroplasticity is exhilarating: pruned deep-reading circuits are sleeping, never permanently erased—they rebuild within fourteen focused days.",
+          "show": "Circuits rebuild cleanly in 14 days"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "title": "Why Effortless Recall Beats Endless Rereading",
+      "sentences": [
+        {
+          "shot": "rehook_repair_possible",
+          "say": "Wait—if your mind freezes at paragraph one and dumps ninety percent of pages by morning, how do top learners remember dense material so fast?",
+          "show": "RE-HOOK: How to learn 3× faster?"
+        },
+        {
+          "shot": "two_min_friction",
+          "say": "Step one targets initiation panic using the Two-Minute Friction Bridge: commit solely to opening the physical page with a two-minute timer and zero goal to finish.",
+          "show": "BRIDGE 1 · 2-Minute Timer Friction Drop"
+        },
+        {
+          "shot": "momentum_kicks_in",
+          "say": "Why two minutes? Because Amygdala start resistance peaks solely before first sentence contact; crossing one hundred twenty seconds shifts momentum smoothly into curiosity.",
+          "show": "Starting load collapses after 120s"
+        },
+        {
+          "shot": "roediger_testing_2006",
+          "say": "Second, to fix amnesia after reading, Washington University psychologist Henry Roediger proved one counterintuitive truth called the Testing Effect.",
+          "show": "Henry Roediger: Testing Effect"
+        },
+        {
+          "shot": "recall_vs_reread",
+          "say": "Students who read a passage once and closed the book to recall key points remembered roughly fifty percent more one week later than peers who re-read the passage four straight times.",
+          "show": "1× Active Recall > 4× Passive Reread"
+        },
+        {
+          "shot": "struggle_is_glue",
+          "say": "Notice the paradox: feeling slightly stuck trying to pull an idea out of memory from scratch is the exact biological glue that thickens synaptic retrieval paths.",
+          "show": "Retrieval strain glues long-term memory"
+        },
+        {
+          "shot": "feynman_simplifier",
+          "say": "Physicist Richard Feynman paired this with brutal simplicity: if you cannot scribble the mechanism onto three plain index lines without jargon, you only memorized labels.",
+          "show": "Feynman: Explain simply in 3 lines"
+        },
+        {
+          "shot": "spatial_paper_map",
+          "say": "Paper adds a hidden spatial anchor too: your hippocampus maps arguments geometrically onto 'top-left corner of page thirty-two,' boosting recall versus infinite scroll.",
+          "show": "Paper anchors memory to physical space"
+        },
+        {
+          "shot": "digital_amnesia_cycle",
+          "say": "Highlighting shiny yellow quotes on tablets feels productive while zero synapses actually strain to reconstruct the author's logic.",
+          "show": "Pretty highlights ≠ Real retention"
+        },
+        {
+          "shot": "attention_span_gym",
+          "say": "Think of deep reading not as boring homework, but as calm weightlifting for your Prefrontal Cortex—reclaiming your focus span from algorithms piece by piece.",
+          "show": "Reading rebuilds prefrontal focus span"
+        },
+        {
+          "shot": "desirable_difficulty",
+          "say": "UCLA cognitive scientist Robert Bjork calls active recall Desirable Difficulty: making your brain work mildly harder during learning doubles durability months later.",
+          "show": "Robert Bjork: Desirable Difficulty"
+        },
+        {
+          "shot": "spaced_repetition_day",
+          "say": "Reviewing three margin takeaways after one day, three days, and seven days locks complex frameworks solidly inside cortical long-term archives.",
+          "show": "Day 1 · 3 · 7 spacing cements recall"
+        },
+        {
+          "shot": "paper_calm_eyes",
+          "say": "Unlike backlit glass emitting continuous micro-flicker and tab notifications, matte paper stabilizes eye saccades within the first two quiet minutes.",
+          "show": "Matte paper calms rapid eye jitter"
+        },
+        {
+          "shot": "sleep_locks_recall",
+          "say": "When you end even an eight-minute reading sprint with one clean thirty-second recall summary, tonight's sleep spindles replay those tagged circuits automatically.",
+          "show": "30s summary tags sleep-replay gains"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "title": "The 2-Minute Rewire & 14-Day Protocol",
+      "sentences": [
+        {
+          "shot": "rehook_eight_min",
+          "say": "Let's lock all of this into an effortless eight-minute daily routine you can start tonight—even if you haven't finished a book in two years.",
+          "show": "LATE RE-HOOK: The 8-Min Daily Rewire"
+        },
+        {
+          "shot": "step1_phone_exile",
+          "say": "Rule One: Exile the scrolling trigger first—for just the first thirty morning minutes or final twenty evening minutes, place your phone in a hallway charger across two walls.",
+          "show": "RULE 1 · Phone across 2 walls"
+        },
+        {
+          "shot": "baseline_silence_heal",
+          "say": "Clearing low-effort dopamine clutter directly restores sensitivity inside the exact focus circuits needed for reading.",
+          "show": "Lowers distraction threshold fast"
+        },
+        {
+          "shot": "step2_two_min_open",
+          "say": "Rule Two: Start the Two-Minute Timer with zero shame—sit beside one physical book or printed article and read slowly with a plain pen tracing under each line.",
+          "show": "RULE 2 · 02:00 Timer + Pen Pacer"
+        },
+        {
+          "shot": "pen_pacer_cuts_f",
+          "say": "Moving a pen smoothly underneath printed lines physically prevents your eyes from executing rapid digital F-pattern leaps down the right margin.",
+          "show": "Pen pacing kills F-scan eye jumps"
+        },
+        {
+          "shot": "step3_close_page_recall",
+          "say": "Rule Three: Run the Page-End Close—at the bottom of every chapter or page, look away for ten seconds and ask, 'What was the single core claim in plain English?'",
+          "show": "RULE 3 · 10-sec closed-book recall"
+        },
+        {
+          "shot": "margin_three_words",
+          "say": "Jot three plain words in the paper margin capturing the author's argument—forcing active semantic encoding rather than lazy visual gliding.",
+          "show": "Jot 3 plain words in margin"
+        },
+        {
+          "shot": "step4_morning_teachback",
+          "say": "Rule Four: Run a sixty-second Feynman Check next morning—explain one surprising insight out loud over coffee without peeking at notes first.",
+          "show": "RULE 4 · 60s morning teach-back"
+        },
+        {
+          "shot": "fourteen_day_climb",
+          "say": "Keep sessions tiny in week one: just eight minutes daily. By day ten, focus stabilizes smoothly without needing the kitchen timer anymore.",
+          "show": "8 min/day → Smooth focus by Day 14"
+        },
+        {
+          "shot": "smart_fast_compound",
+          "say": "Within one month, your working memory feels noticeably quieter, sharper, and capable of deep original synthesis that skimmers simply cannot touch.",
+          "show": "Original synthesis beats endless skimming"
+        },
+        {
+          "shot": "environment_bookmark",
+          "say": "Leave tomorrow morning's physical book lying open beside your coffee maker or kettle so friction to begin drops toward zero seconds.",
+          "show": "Place open book beside morning kettle"
+        },
+        {
+          "shot": "no_highlight_until_end",
+          "say": "Delay underlining until reaching the page bottom—reading first for holistic logic, then marking solely one golden idea with a plain pencil.",
+          "show": "Read full page first · Mark 1 idea only"
+        },
+        {
+          "shot": "weekly_synthesis_page",
+          "say": "Every Sunday, transfer your favorite three margin notes onto one clean synthesis page—building a compounding personal mental library for life.",
+          "show": "Sunday synthesis locks 3 best ideas"
+        },
+        {
+          "shot": "twenty_four_hour_proof",
+          "say": "Try eight unhurried pages tonight with a pen pacer and recall test—tomorrow morning you will still recall almost every link effortlessly.",
+          "show": "Test 8 pages + recall tonight"
+        },
+        {
+          "shot": "season3_complete_win",
+          "say": "Because reclaiming deep reading and recall turns scattered scrolling hours back into permanent intellectual compounding.",
+          "show": "Reclaim permanent memory & depth"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "title": "[BRIDGE_TRANSITION]",
+      "sentences": [
+        {
+          "shot": "s3_halo_to_rewire",
+          "say": "Look across Season Three end to end: you decoded two-second status signals in Episode Eleven and herd manipulation in Episode Twelve.",
+          "show": "EP11 Halo Effect · EP12 Herd Immunity"
+        },
+        {
+          "shot": "s3_rest_and_gifted",
+          "say": "You escaped Functional Freeze Fake Rest in Episode Thirteen and dissolved the Former Smart-Kid paralysis glitch in Episode Fourteen.",
+          "show": "EP13 Real Rest · EP14 Smart-Kid Unfreeze"
+        },
+        {
+          "shot": "s3_rewire_capstone",
+          "say": "And today in Episode Fifteen, you restored deep focus, reading stamina, and high-retention memory through the Two-Minute Rewire.",
+          "show": "EP15 2-Min Memory & Deep Focus Rewire"
+        },
+        {
+          "shot": "calm_mind_finale",
+          "say": "Season Three ends with your mind quieter, sharper, and immune to cheap social traps, fake rest, and shallow scrolling fog.",
+          "show": "Immune to shallow traps & fog"
+        },
+        {
+          "shot": "s3_mega_blueprint",
+          "say": "All five social, emotional, and cognitive superpowers snap together into one unified operating manual for thriving calmly in a loud distracted world.",
+          "show": "Completes Season 3 Human Manual"
+        },
+        {
+          "shot": "bridge_s3_outro",
+          "say": "Subscribe to catch the full Season Three Mega-Documentary coming next—and drop in the comments which one of these five tools you are running tonight.",
+          "show": "SEASON 3 COMPLETE · SUBSCRIBE ↓"
+        }
+      ]
+    }
+  ]
+}

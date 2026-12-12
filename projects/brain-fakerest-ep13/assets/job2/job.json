@@ -1,0 +1,42 @@
+{
+ "intro": "The attached image shows the MASCOT and exact flat 2D vector art style. We will generate 24 separate illustration assets for EP13 about Fake Rest, Functional Freeze & Nervous System Reset. One image per message, NO TEXT anywhere.",
+ "chat": "https://gemini.google.com/app/60975242784a0a7a",
+ "invariants": "STYLE for every image: flat 2D vector illustration, modern minimalist editorial infographic style (like Kurzgesagt), clean geometric shapes, crisp edges, subtle cel-shading, palette: deep navy #0F172A, slate #1E293B, warm amber #F59E0B, coral #F43F5E, off-white #F8FAFC, soft teal #2DD4BF, sky blue #38BDF8.",
+ "refs": [
+  "projects/brain-procrastination-ep01/assets/ref_mascot.png"
+ ],
+ "steps": [
+  [
+   "O238_battery_twelve",
+   "Same flat 2D vector style, line weight, and colour palette as the reference image. Generate ONE isolated vertical dark-slate battery charge bar glowing dimly with one coral bar at the very bottom, centered cleanly with wide margin. Square 1:1. BACKGROUND: solid flat pure chroma-key green (#00FF00) right up to all four edges. No text, no letters, no numbers."
+  ],
+  [
+   "O239_gas_brake",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. Two dark-slate foot pedals side by side—a glowing amber accelerator and a heavy red brake locked together. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O240_freeze_cube",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A translucent frost-covered neural shield glowing bright coral inside without melting. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O241_guilt_cloud",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A small dark storm cloud hovering above a cozy pillow radiating tiny amber alarm drops. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O242_blue_glare",
+   "Generate ONE standalone flat 2D vector illustration of a sleek glowing sky-blue smartphone screen emitting soft diagonal cold blue light rays in the center. NO face, NO eyes, NO hands. Centered at 70% scale with generous #00FF00 green margin. Square 1:1. Solid pure chroma-key green (#00FF00) background. No text, no numbers."
+  ],
+  [
+   "O243_glymph_wave",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A clean glowing sky-blue ocean wave sweeping tiny dark dust specs out of a neural sponge. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O244_sonnentag_grid",
+   "Generate ONE standalone flat 2D vector illustration of a clean rounded-square 2x2 four-quadrant dark-slate icon badge glowing with four pastel squares (amber, teal, sky blue, white) at 70% scale centered with generous #00FF00 green margin. Square 1:1. Solid pure chroma-key green (#00FF00) background. No text, no numbers."
+  ],
+  [
+   "O245_tactile_bowl",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. Warm minimal craft pottery clay and wooden shaping tools glowing soft soothing amber. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ]
+ ]
+}

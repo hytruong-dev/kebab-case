@@ -1,0 +1,42 @@
+{
+ "intro": "The attached image shows the MASCOT and exact flat 2D vector art style. We will generate 24 separate illustration assets for EP15 about Scroll-Broken Memory, Paper vs Screen & The 2-Minute Rewire Protocol. One image per message, NO TEXT anywhere.",
+ "chat": "https://gemini.google.com/app/b7e3129c5da9fab2",
+ "invariants": "STYLE for every image: flat 2D vector illustration, modern minimalist editorial infographic style (like Kurzgesagt), clean geometric shapes, crisp edges, subtle cel-shading, palette: deep navy #0F172A, slate #1E293B, warm amber #F59E0B, coral #F43F5E, off-white #F8FAFC, soft teal #2DD4BF, sky blue #38BDF8.",
+ "refs": [
+  "projects/brain-procrastination-ep01/assets/ref_mascot.png"
+ ],
+ "steps": [
+  [
+   "O270_blur_paragraph",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A white book page card whose clean dark lines turn hazy gray and dissolve mid-way. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O271_wet_cement_book",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A closed hardcover dark-slate book resting heavily inside swirling dull grey cement blocks. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O272_f_scan_zigzag",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A bright coral F-shaped rapid arrow bouncing hastily down a dark tablet glass screen. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O273_paper_book_glow",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. An open crisp off-white paper book glowing warmly with golden structured bookmark light. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O274_google_cloud_leak",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A glowing golden brain node pouring fragile sky-blue memory drops upward into a dark cloud. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O275_two_min_dial",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A dramatic sleek golden digital timer dial brightly displaying glowing teal readiness arcs. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O276_delayed_hill",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A dark-slate focus trail ascending past a steep red start rock toward a glowing sunlit peak. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O277_closed_book_recall",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A closed hardcover notebook radiating bright luminous teal lightbulb sparks outward. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ]
+ ]
+}

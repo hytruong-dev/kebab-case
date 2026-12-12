@@ -1,0 +1,24 @@
+{
+  "ep": "ep10",
+  "ticks": [
+    "wason_246",
+    "arkes_blumer_1985",
+    "kahneman_wheel_1974",
+    "jones_harris_1967",
+    "check_1_3"
+  ],
+  "alarms": [
+    [
+      "rehook_numbers_lie",
+      1.2
+    ],
+    [
+      "rehook_social_trap",
+      1.1
+    ],
+    [
+      "bridge_ep11",
+      1.4
+    ]
+  ]
+}

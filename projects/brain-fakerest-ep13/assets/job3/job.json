@@ -1,0 +1,42 @@
+{
+ "intro": "The attached image shows the MASCOT and exact flat 2D vector art style. We will generate 24 separate illustration assets for EP13 about Fake Rest, Functional Freeze & Nervous System Reset. One image per message, NO TEXT anywhere.",
+ "chat": "https://gemini.google.com/app/0fbca93e5d78bf2b",
+ "invariants": "STYLE for every image: flat 2D vector illustration, modern minimalist editorial infographic style (like Kurzgesagt), clean geometric shapes, crisp edges, subtle cel-shading, palette: deep navy #0F172A, slate #1E293B, warm amber #F59E0B, coral #F43F5E, off-white #F8FAFC, soft teal #2DD4BF, sky blue #38BDF8.",
+ "refs": [
+  "projects/brain-procrastination-ep01/assets/ref_mascot.png"
+ ],
+ "steps": [
+  [
+   "O246_sprint_spark",
+   "Generate ONE standalone flat 2D vector illustration of a single clean glowing bright-coral racing stopwatch with two crisp golden lightning sparks on its sides, centered at 68% scale with wide blank #00FF00 green margins all around. NO flowers, NO random shapes. Square 1:1. Solid pure chroma-key green (#00FF00) background. No text, no numbers."
+  ],
+  [
+   "O247_vagal_scale",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A smooth balanced teal ocean horizon scale settling calmly horizontal. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O248_brisk_walk",
+   "Generate ONE standalone flat 2D vector illustration of a sleek glowing teal minimalist running sneaker tilted slightly mid-stride above two short floating horizontal wind lines, centered at 68% scale with wide blank #00FF00 green margins on all four sides (never cropped or cut by a box). Square 1:1. Solid pure chroma-key green (#00FF00) background. No text, no numbers."
+  ],
+  [
+   "O249_nsdr_mask",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A soft curved dark-slate sleep mask glowing with calm sixty-five percent teal stars. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O250_dim_lamp",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A minimalist warm golden bedside lamp casting a soft downward twilight halo. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O251_three_sighs",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. Three smooth layered sky-blue breath ribbons curving gracefully downward. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O252_battery_hundred",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A vertical dark-slate battery filled edge-to-edge with crisp luminous teal light. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O253_cracked_trophy",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A gleaming golden academic trophy cup split cleanly down the center by a jagged shadow crack. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ]
+ ]
+}

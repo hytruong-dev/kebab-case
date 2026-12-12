@@ -1,0 +1,42 @@
+{
+ "intro": "The attached image shows the MASCOT and exact flat 2D vector art style. We will generate 25 separate illustration assets for EP09 about Dunning-Kruger, Motivated Reasoning & Scout Mindset. One image per message, NO TEXT anywhere.",
+ "chat": "https://gemini.google.com/app/71d8f1cd1acab272",
+ "invariants": "STYLE for every image: flat 2D vector illustration, modern minimalist editorial infographic style (like Kurzgesagt), clean geometric shapes, crisp edges, subtle cel-shading, palette: deep navy #0F172A, slate #1E293B, warm amber #F59E0B, coral #F43F5E, off-white #F8FAFC, soft teal #2DD4BF, sky blue #38BDF8.",
+ "refs": [
+  "projects/brain-procrastination-ep01/assets/ref_mascot.png"
+ ],
+ "steps": [
+  [
+   "H1_courtroom_brain",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Atmospheric dark navy scene #0F172A: inside a glowing neural courtroom, the charcoal-turtleneck mascot wears a lawyer suit slamming an amber gavel while blocking out a bright teal truth chart. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H2_dunning_curve",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Clean editorial mountain landscape on deep navy #0F172A: a tiny mascot cheers on a steep narrow amber peak on the left while a vast misty mountain range of real mastery rises far taller to the right. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H3_fmri_rationalize",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Dramatic neuroscience diagram on deep navy #0F172A: glowing side-profile fMRI brain scan where the front logic lobe is dark grey while the deep emotional striatum pulses bright amber-coral dopamine sparks. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H4_soldier_vs_scout",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Atmospheric split illustration on deep navy #0F172A: left side shows a defensive red shield blocking arrows; right side shows the mascot holding a glowing teal telescope mapping open starry terrain. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H5_software_patch",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Clean optimistic dark navy workspace #0F172A: a glowing brain icon receives a neat sky-blue version 2.0 update bar with crisp percentage dials calibrating smoothly. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H6_five_strings_ep10",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Atmospheric Season 2 cliffhanger on deep navy #0F172A: the mascot smiles confidently at a desk while five glowing coral puppet strings gently pull his hands toward wrong glowing buttons. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "T1_thumb_wrong_sure",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). YouTube thumbnail focal illustration on solid dark navy #0F172A: the charcoal-turtleneck mascot wears a confident smirk and blindfold on a tiny jagged peak right beside a huge dark drop-off cliff, clean empty negative space on top left. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "T2_thumb_fmri_lie",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). YouTube thumbnail focal illustration on solid dark navy #0F172A: dramatic split glowing brain—front logic side frozen dark slate, back emotional side erupting bright coral-and-amber lightning around a smug shield, clean empty negative space on top left. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ]
+ ]
+}

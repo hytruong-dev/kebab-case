@@ -1,0 +1,42 @@
+{
+ "intro": "The attached image shows the MASCOT and exact flat 2D vector art style. We will generate 24 separate illustration assets for EP15 about Scroll-Broken Memory, Paper vs Screen & The 2-Minute Rewire Protocol. One image per message, NO TEXT anywhere.",
+ "chat": "https://gemini.google.com/app/5ab3823d102e2257",
+ "invariants": "STYLE for every image: flat 2D vector illustration, modern minimalist editorial infographic style (like Kurzgesagt), clean geometric shapes, crisp edges, subtle cel-shading, palette: deep navy #0F172A, slate #1E293B, warm amber #F59E0B, coral #F43F5E, off-white #F8FAFC, soft teal #2DD4BF, sky blue #38BDF8.",
+ "refs": [
+  "projects/brain-procrastination-ep01/assets/ref_mascot.png"
+ ],
+ "steps": [
+  [
+   "O278_synapse_glue",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. Two sharp brain neuron ends fusing seamlessly together with bright glowing golden lightning. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O279_three_index_cards",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. Three clean off-white index cards stacked neatly with bright sky-blue checkmark dots. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O280_spatial_corner_map",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A crisp geometric book map with a glowing golden beacon locked in its upper corner. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O281_hallway_wall_phone",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A muted dark smartphone tucked neatly behind two solid teal protective walls. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O282_pen_pacer_track",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A sleek golden pen nib gliding smoothly along a crisp bright teal horizontal guide track. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O283_margin_pencil",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A cute clean margin note tab with a bright amber pencil and three tiny star lines. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O284_fourteen_day_ladder",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. Fourteen ascending luminous teal blocks rising steadily from dim slate into golden clarity. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O285_season3_compass",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A majestic glowing golden five-point brain compass emblem framed in crisp teal light. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ]
+ ]
+}

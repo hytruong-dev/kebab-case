@@ -1,0 +1,66 @@
+{
+  "voice": {
+    "engine": "kokoro",
+    "voice": "am_michael",
+    "speed": 1.14,
+    "tempo": 1.08
+  },
+  "chapters": [
+    {
+      "id": "s11",
+      "title": "[SHORT_11]",
+      "sentences": [
+        {
+          "shot": "s11_01_hook",
+          "say": "Strangers grade your power in two seconds before you finish saying hello.",
+          "show": "GRADED IN|2.0 SECONDS."
+        },
+        {
+          "shot": "s11_02_harvard",
+          "say": "Harvard researchers showed silent two-second clips that matched full-semester teacher ratings.",
+          "show": "HARVARD 1993:|MUTE 2-SEC CLIP."
+        },
+        {
+          "shot": "s11_03_halo",
+          "say": "That snap Halo makes people boost or discount every idea you share afterward.",
+          "show": "ONE HALO FLIPS|ALL CREDIBILITY."
+        },
+        {
+          "shot": "s11_04_leak1",
+          "say": "Leak one: starting with sorry to bother you begs permission just to exist.",
+          "show": "LEAK 1 ·|'SORRY TO BOTHER'"
+        },
+        {
+          "shot": "s11_05_leak2",
+          "say": "Leak two: adding maybe or just and ending statements like nervous questions.",
+          "show": "LEAK 2 ·|HEDGING + UPTALK."
+        },
+        {
+          "shot": "s11_06_leak3",
+          "say": "Leak three: sprinting past two seconds of silence instead of breathing calmly.",
+          "show": "LEAK 3 ·|RUSHED TEMPO."
+        },
+        {
+          "shot": "s11_07_fix1",
+          "say": "Fix it fast: swap sorry for thank you and drop all filler qualifiers.",
+          "show": "FIX 1 ·|THANK > SORRY."
+        },
+        {
+          "shot": "s11_08_fix2",
+          "say": "Pause two calm seconds before answering, then state your verdict cleanly first.",
+          "show": "FIX 2 ·|2-SECOND PAUSE."
+        },
+        {
+          "shot": "s11_09_warm",
+          "say": "Warmth plus calm pace triggers high status instantly. Save this before your next meeting.",
+          "show": "SAVE FOR NEXT|MEETING."
+        },
+        {
+          "shot": "s11_10_cta",
+          "say": "Watch all five silent power leaks decoded on CurioShift.",
+          "show": "5 POWER LEAKS|FULL VIDEO ↓"
+        }
+      ]
+    }
+  ]
+}

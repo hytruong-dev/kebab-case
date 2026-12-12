@@ -1,0 +1,42 @@
+{
+ "intro": "The attached image shows the MASCOT and exact flat 2D vector art style. We will generate 24 separate illustration assets for EP15 about Scroll-Broken Memory, Paper vs Screen & The 2-Minute Rewire Protocol. One image per message, NO TEXT anywhere.",
+ "chat": "https://gemini.google.com/app/f6b1a0976a19d59c",
+ "invariants": "STYLE for every image: flat 2D vector illustration, modern minimalist editorial infographic style (like Kurzgesagt), clean geometric shapes, crisp edges, subtle cel-shading, palette: deep navy #0F172A, slate #1E293B, warm amber #F59E0B, coral #F43F5E, off-white #F8FAFC, soft teal #2DD4BF, sky blue #38BDF8.",
+ "refs": [
+  "projects/brain-procrastination-ep01/assets/ref_mascot.png"
+ ],
+ "steps": [
+  [
+   "H1_scroll_broken_page",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Atmospheric dark navy desk #0F172A: the charcoal-turtleneck mascot rubs tired eyes staring at an open paper book while translucent glowing coral ghost phone reels float across the blurred paragraphs erasing sentences into gray mist. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H2_paper_vs_screen",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Clean editorial split diagram on deep navy #0F172A: on the left a flickering cold-blue phone screen shoots broken zigzag coral lines past a brain; on the right an illuminated warm amber open paper book shines deep structured teal neural roots. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H3_testing_effect_bridge",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Dramatic neuroscience diagram on deep navy #0F172A: a gleaming glowing golden brain lights up deep memory recall sparks over a closed off-white notebook while four stacked faded books sit ignored beside a flashing red reread badge. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H4_two_min_pen_pacer",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Clean serene reading desk on deep navy #0F172A: a glowing amber digital countdown timer set cleanly beside a physical hardcover book with a crisp golden fountain pen tracing smoothly across solid glowing sky-blue sentences. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H5_feynman_clarity_sun",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Warm triumphant studio on deep navy #0F172A: the mascot smiles calmly holding a crisp coffee cup beside three glowing off-white index cards while sharp golden memory trees bloom inside a luminous teal brain overhead. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H6_season3_atlas_gold",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Atmospheric wide Season 3 Finale vista on deep navy #0F172A: five glowing golden emblems from Halo, Herd Shield, Rest Battery, Unfrozen Spark, and Rewired Memory Book orbit calmly in bright harmony around the smiling mascot. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "T1_thumb_2min_rewire",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). YouTube thumbnail focal illustration on solid dark navy #0F172A: giant dramatic glowing golden digital timer showing 02:00 wired by crackling teal neural lightning straight into a glowing open paper book while a dim cracked smartphone fades in dark shadow behind, clean empty negative space on top left. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "T2_thumb_screen_rot",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). YouTube thumbnail focal illustration on solid dark navy #0F172A: dramatic Before-and-After split brain—top right side shrouded in dull grey pixel dust beside an infinite phone glare, bottom right glowing luminous gold and teal firing bright synapses over an open page, clean empty negative space on top left. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ]
+ ]
+}

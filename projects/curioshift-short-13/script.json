@@ -1,0 +1,66 @@
+{
+  "voice": {
+    "engine": "kokoro",
+    "voice": "am_michael",
+    "speed": 1.14,
+    "tempo": 1.08
+  },
+  "chapters": [
+    {
+      "id": "s13",
+      "title": "[SHORT_13]",
+      "sentences": [
+        {
+          "shot": "s13_01_hook",
+          "say": "Why does resting all weekend leave your brain stuck at twelve percent on Monday?",
+          "show": "RESTED ALL WEEKEND·|BATTERY AT 12%?"
+        },
+        {
+          "shot": "s13_02_freeze",
+          "say": "Scrolling on the sofa puts your nervous system in Functional Freeze—both gas and brake pressed.",
+          "show": "FUNCTIONAL FREEZE:|GAS + BRAKE LOCKED."
+        },
+        {
+          "shot": "s13_03_simmer",
+          "say": "Outside you look calm, yet fast clips keep cortisol simmering at thirty percent.",
+          "show": "SCROLLING SIMMERS|HIDDEN CORTISOL."
+        },
+        {
+          "shot": "s13_04_glymph",
+          "say": "Without true power-down, overnight Glymphatic deep sleep never finishes flushing fog.",
+          "show": "GLYMPHATIC WASH|STAYS INCOMPLETE."
+        },
+        {
+          "shot": "s13_05_tv",
+          "say": "Psychologist Sabine Sonnentag proved passive TV restores far less than hands-on hobbies.",
+          "show": "PASSIVE TV LOSES TO|TACTILE HOBBIES."
+        },
+        {
+          "shot": "s13_06_step1",
+          "say": "Step one: take a six-minute brisk walk before resting to burn leftover adrenaline.",
+          "show": "STEP 1 ·|6-MIN ADRENALINE WALK."
+        },
+        {
+          "shot": "s13_07_step2",
+          "say": "Step two: trade fifteen screen minutes for zero-input Non-Sleep Deep Rest.",
+          "show": "STEP 2 ·|15-MIN NSDR RESET."
+        },
+        {
+          "shot": "s13_08_dopamine",
+          "say": "Brain scans showed deep Yoga Nidra rest lifts striatal dopamine sixty-five percent.",
+          "show": "NSDR LIFTS DOPAMINE|+65% IN SCANS."
+        },
+        {
+          "shot": "s13_09_save",
+          "say": "Try real tactile play tonight instead of freezing on feeds. Save this for Sunday.",
+          "show": "SAVE THIS FOR|SUNDAY NIGHT."
+        },
+        {
+          "shot": "s13_10_cta",
+          "say": "Watch the full Nervous System Reset guide on CurioShift.",
+          "show": "FAKE REST RESET|FULL VIDEO ↓"
+        }
+      ]
+    }
+  ]
+}

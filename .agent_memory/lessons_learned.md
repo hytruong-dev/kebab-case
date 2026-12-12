@@ -249,3 +249,18 @@
 - **Symptom:** Shared M/C/O icons 404 or missing when rendering EP05/EP06 and Shorts
 - **Ruled-out Dead-end:** Only copying shared assets from ep04 into new epNN folder
 - **Verified Golden Path:** Copy M*, C*, and O* icons from ALL prior episodes ep01..ep0(n-1) without clobbering new epNN assets
+
+### [LESSON-51] (2026-12-03)
+- **Symptom:** Missing Gemini asset O157/O156 when ep08 or Short 08 references icons generated in ep07
+- **Ruled-out Dead-end:** Only copying icons from ep01..ep06 and ignoring sibling ep07..ep10 folders
+- **Verified Golden Path:** Sync all O*.png, M*.png, C*.png across ep07..ep10 before brain-stills and render-short
+
+### [LESSON-52] (2026-12-04)
+- **Symptom:** Gemini web turns 2..N replied 'chi co the tao van ban' or icon subjects touched canvas borders (O226/O259) or added hands (O238)
+- **Ruled-out Dead-end:** Sending descriptive turn-2+ prompts without an explicit image verb, keeping poisoned chat URLs, or prompting corner/mask elements near frame edges
+- **Verified Golden Path:** Prepend explicit 'Generate ONE flat 2D vector illustration image' verb on every turn, enforce 60-70% centered scale with wide blank #00FF00 margins, fail-fast on text refusal and reset chat:null
+
+### [LESSON-53] (2026-12-11)
+- **Symptom:** YouTube Studio Home Tab & Related Video Automation
+- **Ruled-out Dead-end:** Calling ytcp-dropdown-trigger or reading tp-yt-paper-item inside YouTube Studio fails with invisible/timeout; and keeping Home Tab toggle 'Hiện thẻ Trang chủ.' OFF disables #add-section-button and hides the curated Home shelf
+- **Verified Golden Path:** In Playwright, click ytcp-dropdown-trigger via { force: true } and select ytcp-entity-card from the modal; in editing/hometab turn ON [role='switch'][aria-label='Hiện thẻ Trang chủ.'] first, then add Channel Trailer, Featured Video, Popular Videos, and Playlists + Publish; wait for ytcp-button#save[aria-disabled='true'] after saving to avoid beforeunload dialogs.

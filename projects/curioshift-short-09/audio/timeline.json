@@ -1,0 +1,115 @@
+{
+ "total": 46.817,
+ "items": [
+  {
+   "id": "s9_01",
+   "chapter": "s9",
+   "chapterTitle": "[SHORT_09]",
+   "first": true,
+   "shot": "s9_01_hook",
+   "show": "WHY YOUR BRAIN|DEFENDS ERRORS.",
+   "start": 0.8,
+   "dur": 3.937,
+   "file": "vo/s9_01.wav"
+  },
+  {
+   "id": "s9_02",
+   "chapter": "s9",
+   "chapterTitle": "[SHORT_09]",
+   "first": false,
+   "shot": "s9_02_cornell",
+   "show": "SCORED 12% ·|GUESSED 62%.",
+   "start": 5.087,
+   "dur": 5.164,
+   "file": "vo/s9_02.wav"
+  },
+  {
+   "id": "s9_03",
+   "chapter": "s9",
+   "chapterTitle": "[SHORT_09]",
+   "first": false,
+   "shot": "s9_03_fmri",
+   "show": "EMORY fMRI|CONTRADICTION SCAN.",
+   "start": 10.601,
+   "dur": 5.94,
+   "file": "vo/s9_03.wav"
+  },
+  {
+   "id": "s9_04",
+   "chapter": "s9",
+   "chapterTitle": "[SHORT_09]",
+   "first": false,
+   "shot": "s9_04_logic_off",
+   "show": "LOGIC CORTEX|SHUTS RIGHT OFF.",
+   "start": 16.891,
+   "dur": 3.655,
+   "file": "vo/s9_04.wav"
+  },
+  {
+   "id": "s9_05",
+   "chapter": "s9",
+   "chapterTitle": "[SHORT_09]",
+   "first": false,
+   "shot": "s9_05_dopamine",
+   "show": "EXCUSES RELEASE|DOPAMINE.",
+   "start": 20.897,
+   "dur": 4.822,
+   "file": "vo/s9_05.wav"
+  },
+  {
+   "id": "s9_06",
+   "chapter": "s9",
+   "chapterTitle": "[SHORT_09]",
+   "first": false,
+   "shot": "s9_06_soldier",
+   "show": "SOLDIER MINDSET|HIDES THE TRUTH.",
+   "start": 26.069,
+   "dur": 3.818,
+   "file": "vo/s9_06.wav"
+  },
+  {
+   "id": "s9_07",
+   "chapter": "s9",
+   "chapterTitle": "[SHORT_09]",
+   "first": false,
+   "shot": "s9_07_fix1",
+   "show": "BELIEFS =|V1.0 SOFTWARE.",
+   "start": 30.237,
+   "dur": 4.839,
+   "file": "vo/s9_07.wav"
+  },
+  {
+   "id": "s9_08",
+   "chapter": "s9",
+   "chapterTitle": "[SHORT_09]",
+   "first": false,
+   "shot": "s9_08_fix2",
+   "show": "STEELMAN|BEFORE REBUTTAL.",
+   "start": 35.426,
+   "dur": 3.587,
+   "file": "vo/s9_08.wav"
+  },
+  {
+   "id": "s9_09",
+   "chapter": "s9",
+   "chapterTitle": "[SHORT_09]",
+   "first": false,
+   "shot": "s9_09_fix3",
+   "show": "WHAT WOULD PROVE|ME WRONG?",
+   "start": 39.363,
+   "dur": 3.291,
+   "file": "vo/s9_09.wav"
+  },
+  {
+   "id": "s9_10",
+   "chapter": "s9",
+   "chapterTitle": "[SHORT_09]",
+   "first": false,
+   "shot": "s9_10_cta",
+   "show": "WHY BEING WRONG FEELS RIGHT|ON CURIOSHIFT ↓",
+   "start": 43.004,
+   "dur": 3.463,
+   "file": "vo/s9_10.wav"
+  }
+ ]
+}

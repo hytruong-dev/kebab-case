@@ -69,3 +69,14 @@
 - [TASTE-39] (2026-11-27) Áp dụng bộ 17 skills TubeLabHQ (docs/YOUTUBE-TRENDING-PLAYBOOK.md) ở Bước 0 trước khi viết kịch bản/ảnh cho MỌI tập mới: ưu tiên Outlier Ratio trên kênh nhỏ/vừa, tiêu đề <= 60 ký tự có Anchor và xoay >= 4 khuôn tiêu đề (< 50% lặp để tránh rủi ro tắt kiếm tiền audit-channel-risk), thumbnail = Unique Angle + Familiar Problem (<= 3 từ, tuyệt đối không lặp chữ tiêu đề).
 - [TASTE-40] (2026-11-27) Kịch bản giữ chân kiểu script-breakdown cho mọi tập CurioShift: 30 giây đầu đi thẳng Hook -> Promise -> Stakes -> Open Loop khớp lời hứa tiêu đề; tập 10-11 phút có 10-20 nhịp giữ chân với tối thiểu 2 late re-hooks ở nửa sau và nghiên cứu khoa học thật riêng biệt (không kịch bản mẫu thay tên); dùng SCAMPER twist thay vì sao chép.
 - [TASTE-41] (2026-11-27) Áp dụng TubeLab MCP (17 skills) và docs/YOUTUBE-TRENDING-PLAYBOOK.md mục 5 cho CẢ YouTube Shorts: dùng type='short', contentKind='short-form' + filterBy='short', get_channel_shorts để soi outlier/hook 3s; dựng 9:16 60fps (BrainShort.tsx) 30-45s với thanh trạng thái leo thang ở đỉnh, phụ đề ALL-CAPS 2 màu trên vùng an toàn 20% đáy, watermark @CurioShiftMind và phễu Related Video về tập dài.
+
+## Quy trình & Giao tiếp
+- [TASTE-44] (2026-12-03) Lịch đăng chuẩn Mỹ/Quốc tế: Video dài đăng cách ngày (48h/tập) lúc 21:00 GMT+7 (09:00 EST); Shorts đăng sáng hôm sau lúc 07:00 GMT+7 (19:00 EST) và gắn Related Video về tập dài; không tự mở xem từ IP Việt Nam trong 48h đầu.
+
+## Nhịp độ & Thời lượng
+- [TASTE-45] (2026-12-03) Shorts Retention >= 65%: Giọng đọc bắt đầu ngay 0.12s (LEAD=0.12, GAP_SENTENCE=0.18, bedFadeIn=0.25), khung 0 có chuyển động + hook gây sốc ngay giây đầu, cuối clip có CTA tương tác (Comment/Save).
+
+## Đồ họa & Cảnh quay
+- [TASTE-46] (2026-12-03) Video dài CTR >= 4% & AVD >= 4p: 15s đầu phải mở bằng xung đột đời thực + Open Loop trước khi nêu tên nghiên cứu khoa học; luôn chuẩn bị 2 Thumbnail tương phản để chạy A/B Test & Compare.
+- [TASTE-47] (2026-12-11) Packaging & High-CTR A/B Contrast: Do NOT ship uniform dark-navy thumbnails on every video (28-day channel audit Dec 11 showed 0.8-1.4% CTR across EP01-07). Generate 3 contrasting A/B variants via scripts/brain/gen_contrast_ab_thumbs.py (Dark original + Light Cream Paper #FDF6E3 + Split BEFORE/AFTER contrast) paired with 3 distinct <=55-char curiosity titles using YouTube Studio's native 'Thử nghiệm A/B -> Tiêu đề và hình thu nhỏ'.
+- [TASTE-48] (2026-12-11) Shorts High-Retention & Long Funnel Protocol: Frame 0 must launch at opacity=1 with a zoom punch (BrainShort) + 0.00s whoosh/pop audio stinger (audio.mjs) + brighter stage (brightness 0.58, blur 10px) so feed scrollers stop in <0.5s (earlier fade-in caused 85% swipe-away). Keep Shorts 25-35s and ALWAYS attach native 'Video có liên quan' (Related Video) in YouTube Studio as soon as the parent Long episode goes Public (scheduled videos do not appear in picker until Public).

@@ -1,0 +1,20 @@
+{
+  "ep": "ep13",
+  "audioDir": "short13",
+  "tail": 0.45,
+  "short": true,
+  "ticks": [
+    "s13_04_glymph",
+    "s13_07_step2"
+  ],
+  "alarms": [
+    [
+      "s13_01_hook",
+      0.5
+    ],
+    [
+      "s13_02_freeze",
+      0.6
+    ]
+  ]
+}

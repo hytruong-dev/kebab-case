@@ -1,0 +1,115 @@
+{
+ "total": 45.761,
+ "items": [
+  {
+   "id": "s8_01",
+   "chapter": "s8",
+   "chapterTitle": "[SHORT_08]",
+   "first": true,
+   "shot": "s8_01_hook",
+   "show": "WHY YOUR BRAIN|LOOPS AT 2 AM.",
+   "start": 0.8,
+   "dur": 3.23,
+   "file": "vo/s8_01.wav"
+  },
+  {
+   "id": "s8_02",
+   "chapter": "s8",
+   "chapterTitle": "[SHORT_08]",
+   "first": false,
+   "shot": "s8_02_waiter",
+   "show": "UNPAID ORDERS|STAYED LOCKED IN.",
+   "start": 4.38,
+   "dur": 5.35,
+   "file": "vo/s8_02.wav"
+  },
+  {
+   "id": "s8_03",
+   "chapter": "s8",
+   "chapterTitle": "[SHORT_08]",
+   "first": false,
+   "shot": "s8_03_2x",
+   "show": "OPEN LOOPS PING|2× LOUDER.",
+   "start": 10.08,
+   "dur": 4.763,
+   "file": "vo/s8_03.wav"
+  },
+  {
+   "id": "s8_04",
+   "chapter": "s8",
+   "chapterTitle": "[SHORT_08]",
+   "first": false,
+   "shot": "s8_04_night",
+   "show": "47 OPEN TABS|HIJACK 2 AM.",
+   "start": 15.193,
+   "dur": 4.357,
+   "file": "vo/s8_04.wav"
+  },
+  {
+   "id": "s8_05",
+   "chapter": "s8",
+   "chapterTitle": "[SHORT_08]",
+   "first": false,
+   "shot": "s8_05_fsu",
+   "show": "YOU DON'T NEED|TO FINISH TONIGHT.",
+   "start": 19.9,
+   "dur": 4.014,
+   "file": "vo/s8_05.wav"
+  },
+  {
+   "id": "s8_06",
+   "chapter": "s8",
+   "chapterTitle": "[SHORT_08]",
+   "first": false,
+   "shot": "s8_06_plan",
+   "show": "CONCRETE PLAN =|ALARM TURNS OFF.",
+   "start": 24.264,
+   "dur": 4.3,
+   "file": "vo/s8_06.wav"
+  },
+  {
+   "id": "s8_07",
+   "chapter": "s8",
+   "chapterTitle": "[SHORT_08]",
+   "first": false,
+   "shot": "s8_07_dump",
+   "show": "3-MINUTE PAPER|BRAIN DUMP.",
+   "start": 28.914,
+   "dur": 3.586,
+   "file": "vo/s8_07.wav"
+  },
+  {
+   "id": "s8_08",
+   "chapter": "s8",
+   "chapterTitle": "[SHORT_08]",
+   "first": false,
+   "shot": "s8_08_worry",
+   "show": "SAVE WORRIES FOR|4 PM TOMORROW.",
+   "start": 32.85,
+   "dur": 3.987,
+   "file": "vo/s8_08.wav"
+  },
+  {
+   "id": "s8_09",
+   "chapter": "s8",
+   "chapterTitle": "[SHORT_08]",
+   "first": false,
+   "shot": "s8_09_sigh",
+   "show": "2 SLOW SIGHS|CLEAR RAM.",
+   "start": 37.187,
+   "dur": 3.905,
+   "file": "vo/s8_09.wav"
+  },
+  {
+   "id": "s8_10",
+   "chapter": "s8",
+   "chapterTitle": "[SHORT_08]",
+   "first": false,
+   "shot": "s8_10_cta",
+   "show": "FULL 2 AM RESET|ON CURIOSHIFT ↓",
+   "start": 41.442,
+   "dur": 3.969,
+   "file": "vo/s8_10.wav"
+  }
+ ]
+}

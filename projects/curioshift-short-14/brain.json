@@ -1,0 +1,20 @@
+{
+  "ep": "ep14",
+  "audioDir": "short14",
+  "tail": 0.45,
+  "short": true,
+  "ticks": [
+    "s14_02_dweck",
+    "s14_07_fix2"
+  ],
+  "alarms": [
+    [
+      "s14_01_hook",
+      0.5
+    ],
+    [
+      "s14_04_lied",
+      0.6
+    ]
+  ]
+}

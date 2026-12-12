@@ -117,3 +117,75 @@
 ### Video: curioshift-short-06 - "10 Minutes of Boredom Rewires Your Dopamine #shorts" (2026-12-01 05:14)
 - **Thời lượng:** 51.8s
 - **Bài học rút ra:** 10-beat 9:16 Short funneling to EP06; QA PASS -14.0 LUFS / -2.0 dBTP
+
+### Video: brain-spotlight-ep07 - "EP07: Why You Feel Watched (The Spotlight Effect)" (2026-12-03 06:11)
+- **Thời lượng:** 513.6s
+- **Bài học rút ra:** Sync O/M/C shared icons across ep07-10; master-audio EPERM retry safe
+
+### Video: curioshift-short-07 - "Short 07: Nobody Is Watching Like You Think" (2026-12-03 06:11)
+- **Thời lượng:** 48.0s
+- **Bài học rút ra:** Match qa-video --expect to rendered BrainShort duration
+
+### Video: brain-zeigarnik-ep08 - "EP08: Why Your Brain Loops at 2 AM (Zeigarnik Effect)" (2026-12-03 06:11)
+- **Thời lượng:** 513.1s
+- **Bài học rút ra:** Shorten wide Title strings (<24 chars) to avoid 1920px edge clipping
+
+### Video: curioshift-short-08 - "Short 08: Why Your Brain Loops at 2 AM" (2026-12-03 06:11)
+- **Thời lượng:** 46.3s
+- **Bài học rút ra:** Copy O*/M*/C* across ep07-10 so Shorts cross-refs never 404
+
+### Video: brain-dunning-ep09 - "EP09: Why Being Wrong Feels Right (Dunning-Kruger)" (2026-12-03 06:11)
+- **Thời lượng:** 535.6s
+- **Bài học rút ra:** Patched thumbnail corner + clean 1080p render QA PASS
+
+### Video: curioshift-short-09 - "Short 09: Why Your Brain Defends Errors" (2026-12-03 06:11)
+- **Thời lượng:** 47.3s
+- **Bài học rút ra:** 9:16 safe zones + 2-color CAPS captions + @CurioShiftMind watermark
+
+### Video: brain-traps-ep10 - "EP10: 5 Mental Traps Smart Brains Fall For" (2026-12-03 06:11)
+- **Thời lượng:** 517.5s
+- **Bài học rút ra:** Trim +0.10s AAC muxing tail with ffmpeg -t <expect> -c copy before QA
+
+### Video: curioshift-short-10 - "Short 10: 4 Traps Your Brain Was Never Built For" (2026-12-03 06:11)
+- **Thời lượng:** 47.5s
+- **Bài học rút ra:** Season 2 Finale funnel CTA Short QA PASS
+
+### Video: brain-halo-ep11 - "5 Tiny Ways Your Brain Leaks Power In 2 Seconds" (2026-12-04 15:21)
+- **Thời lượng:** 553.2s
+- **Bài học rút ra:** EP11 Season 3 Premiere (Thin-Slicing & Halo): 59 continuous-flow shots, 24 custom Gemini assets + A/B thumbs, QA PASS 553.20s @ -14.0 LUFS.
+
+### Video: brain-herd-ep12 - "Why Smart Brains Confess To Lies Under Social Pressure" (2026-12-04 15:21)
+- **Thời lượng:** 551.8s
+- **Bài học rút ra:** EP12 Conformity & Manipulation Defense (Asch/Berns/Freedman): 57 shots, regenerated O226/O227 clean margins, QA PASS 551.80s @ -14.0 LUFS.
+
+### Video: brain-fakerest-ep13 - "If You Feel Exhausted After Resting, Watch This" (2026-12-04 15:21)
+- **Thời lượng:** 559.1s
+- **Bài học rút ra:** EP13 Functional Freeze & NSDR Reset: 58 shots, fixed O238/O246/O248 isolation with positive margin prompts, QA PASS 559.10s @ -14.0 LUFS.
+
+### Video: curioshift-short-11 - "Short 11 — Your Brain Leaks Power In 2.0 Seconds" (2026-12-04 15:21)
+- **Thời lượng:** 43.8s
+- **Bài học rút ra:** Short 11 9:16 funnel for EP11: audioDir=short11, 10 fast beats + Related Video CTA, QA PASS 43.80s @ -14.1 LUFS.
+
+### Video: curioshift-short-12 - "Short 12 — Why 75% Confess To An Obvious Lie" (2026-12-04 15:21)
+- **Thời lượng:** 46.5s
+- **Bài học rút ra:** Short 12 9:16 funnel for EP12: audioDir=short12, 10 fast beats + Related Video CTA, QA PASS 46.50s @ -14.1 LUFS.
+
+### Video: curioshift-short-13 - "Short 13 — Rested All Weekend Yet Battery At 12%?" (2026-12-04 15:21)
+- **Thời lượng:** 47.3s
+- **Bài học rút ra:** Short 13 9:16 funnel for EP13: audioDir=short13, 10 fast beats + Related Video CTA, QA PASS 47.30s @ -14.0 LUFS.
+
+### Video: curioshift-short-14 - "Short 14 — Former Smart Kids Who Freeze At 25" (2026-12-04 15:21)
+- **Thời lượng:** 46.2s
+- **Bài học rút ra:** Short 14 9:16 funnel for EP14: audioDir=short14, AAC tail trimmed 46.30->46.21s, QA PASS 46.21s @ -14.1 LUFS.
+
+### Video: curioshift-short-15 - "Short 15 — Fix Scroll-Broken Memory In 8 Minutes" (2026-12-04 15:21)
+- **Thời lượng:** 46.7s
+- **Bài học rút ra:** Short 15 9:16 funnel for EP15: audioDir=short15, 10 fast beats + Related Video CTA, QA PASS 46.70s @ -14.0 LUFS.
+
+### Video: brain-gifted-ep14 - "Why Former Smart Kids Freeze When Work Matters" (2026-12-04 15:38)
+- **Thời lượng:** 585.8s
+- **Bài học rút ra:** EP14 Gifted-Kid Burnout & Anhedonia: 58 shots, fixed O259 edge clipping via centered mask prompt, QA PASS 585.80s @ -14.0 LUFS.
+
+### Video: brain-rewire-ep15 - "Give Me 8 Minutes: Fix Your Scroll-Broken Memory" (2026-12-04 16:42)
+- **Thời lượng:** 572.7s
+- **Bài học rút ra:** EP15 Season 3 Finale (Delgado 171k/Wolf/Sparrow/Roediger/Feynman): 58 continuous-flow shots, full-bleed heroes + A/B thumbs + Short 15 funnel, QA PASS 572.70s @ -14.0 LUFS / -1.9 dBTP.

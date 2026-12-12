@@ -1,0 +1,24 @@
+{
+  "ep": "ep09",
+  "ticks": [
+    "bottom_quartile_stat",
+    "mount_stupid_curve",
+    "dlpfc_silent",
+    "step2_steelman",
+    "tetlock_superforecasters"
+  ],
+  "alarms": [
+    [
+      "amygdala_striatum",
+      1.2
+    ],
+    [
+      "rehook_smart_people",
+      1.1
+    ],
+    [
+      "bridge_ep10",
+      1.4
+    ]
+  ]
+}

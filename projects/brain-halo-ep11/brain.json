@@ -1,0 +1,28 @@
+{
+  "ep": "ep11",
+  "ticks": [
+    "two_second_match",
+    "nisbett_wilson_1977",
+    "leak2_hedging",
+    "fix3_two_sec_pause",
+    "record_ten_seconds"
+  ],
+  "alarms": [
+    [
+      "hook_two_sec_room",
+      1.2
+    ],
+    [
+      "rehook_five_leaks",
+      1.1
+    ],
+    [
+      "rehook_calm_flip",
+      1.15
+    ],
+    [
+      "bridge_ep12",
+      1.4
+    ]
+  ]
+}

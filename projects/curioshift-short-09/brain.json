@@ -1,0 +1,17 @@
+{
+  "ep": "ep09",
+  "ticks": [
+    "s9_02_cornell",
+    "s9_07_fix1"
+  ],
+  "alarms": [
+    [
+      "s9_01_hook",
+      1.2
+    ],
+    [
+      "s9_05_dopamine",
+      1.1
+    ]
+  ]
+}

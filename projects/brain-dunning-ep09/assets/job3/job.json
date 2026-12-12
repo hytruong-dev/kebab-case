@@ -1,0 +1,42 @@
+{
+ "intro": "The attached image shows the MASCOT and exact flat 2D vector art style. We will generate 25 separate illustration assets for EP09 about Dunning-Kruger, Motivated Reasoning & Scout Mindset. One image per message, NO TEXT anywhere.",
+ "chat": "https://gemini.google.com/app/54ded0656af6f76c",
+ "invariants": "STYLE for every image: flat 2D vector illustration, modern minimalist editorial infographic style (like Kurzgesagt), clean geometric shapes, crisp edges, subtle cel-shading, palette: deep navy #0F172A, slate #1E293B, warm amber #F59E0B, coral #F43F5E, off-white #F8FAFC, soft teal #2DD4BF, sky blue #38BDF8.",
+ "refs": [
+  "projects/brain-procrastination-ep01/assets/ref_mascot.png"
+ ],
+ "steps": [
+  [
+   "O182_software_v1",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A sleek dark-slate app window card with a glowing teal refresh-patch arrow. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O183_steelman_gear",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. Two interlocking glowing metallic gears—one amber, one teal—turning smoothly together. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O184_falsify_target",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A crisp geometric archery target with a bright sky-blue truth arrow hitting the edge. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O185_percent_dial",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A minimalist circular probability gauge dial glowing luminous teal at seventy percent. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O186_forecaster_chart",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A clean ascending line graph with tiny teal calibration dots hugging a golden trend line. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O187_happy_patch",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A glowing golden brain icon wearing a tiny bright teal checkmark badge. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O188_anchor_wheel",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A sleek dark-slate spinning prize wheel with glowing amber and coral segments. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O189_puppet_strings",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. Five glowing coral control threads descending from above onto a minimalist wooden cross-bar. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ]
+ ]
+}

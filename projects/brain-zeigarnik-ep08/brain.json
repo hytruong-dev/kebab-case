@@ -1,0 +1,24 @@
+{
+  "ep": "ep08",
+  "ticks": [
+    "waiter_memory",
+    "ram_leak_modern",
+    "vague_vs_specific",
+    "step1_brain_dump",
+    "step4_physiological_sigh"
+  ],
+  "alarms": [
+    [
+      "amygdala_urgent",
+      1.2
+    ],
+    [
+      "rehook_cant_finish",
+      1.1
+    ],
+    [
+      "bridge_ep09",
+      1.4
+    ]
+  ]
+}

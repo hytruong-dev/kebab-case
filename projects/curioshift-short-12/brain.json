@@ -1,0 +1,20 @@
+{
+  "ep": "ep12",
+  "audioDir": "short12",
+  "tail": 0.45,
+  "short": true,
+  "ticks": [
+    "s12_02_asch",
+    "s12_07_shield1"
+  ],
+  "alarms": [
+    [
+      "s12_01_hook",
+      0.5
+    ],
+    [
+      "s12_04_pain",
+      0.6
+    ]
+  ]
+}

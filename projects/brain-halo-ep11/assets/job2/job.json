@@ -1,0 +1,42 @@
+{
+  "intro": "The attached image shows the MASCOT and exact flat 2D vector art style. We will generate 24 separate illustration assets for EP11 about Thin-Slicing, The Halo Effect & 5 Subtle Power Leaks. One image per message, NO TEXT anywhere.",
+  "chat": null,
+  "invariants": "STYLE for every image: flat 2D vector illustration, modern minimalist editorial infographic style (like Kurzgesagt), clean geometric shapes, crisp edges, subtle cel-shading, palette: deep navy #0F172A, slate #1E293B, warm amber #F59E0B, coral #F43F5E, off-white #F8FAFC, soft teal #2DD4BF, sky blue #38BDF8.",
+  "refs": [
+    "projects/brain-procrastination-ep01/assets/ref_mascot.png"
+  ],
+  "steps": [
+    [
+      "O206_two_sec_timer",
+      "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A sleek glowing golden stopwatch dial stopped cleanly right at the two-second tick. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+    ],
+    [
+      "O207_halo_lens",
+      "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A luminous golden circular halo floating above a crisp magnifying lens. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+    ],
+    [
+      "O208_mute_screen",
+      "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A dark-slate video monitor frame with a bright coral muted-speaker badge. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+    ],
+    [
+      "O209_warm_cold_reel",
+      "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. Two minimalist film frames side by side: one glowing warm amber, one cracked icy coral. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+    ],
+    [
+      "O210_accent_wave",
+      "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A sleek horizontal audio waveform glowing teal on top and shaky coral underneath. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+    ],
+    [
+      "O211_sorry_stamp",
+      "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A heavy coral rubber stamp hovering over a small crumpled speech bubble. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+    ],
+    [
+      "O212_hedge_scissors",
+      "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. Sharp glowing teal scissors neatly snipping off tiny tangled coral speech bubbles. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+    ],
+    [
+      "O213_uptalk_curve",
+      "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A dark-slate voice-pitch arrow curving nervously upward in coral beside a flat calm teal line. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+    ]
+  ]
+}

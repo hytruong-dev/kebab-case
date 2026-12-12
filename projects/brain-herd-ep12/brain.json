@@ -1,0 +1,28 @@
+{
+  "ep": "ep12",
+  "ticks": [
+    "three_lines_test",
+    "one_ally_cuts_80",
+    "berns_2005_fmri",
+    "shield1_isolated_truth",
+    "write_before_vote"
+  ],
+  "alarms": [
+    [
+      "hook_six_fingers",
+      1.2
+    ],
+    [
+      "rehook_creepy_scan",
+      1.1
+    ],
+    [
+      "rehook_how_defend",
+      1.15
+    ],
+    [
+      "bridge_ep13",
+      1.4
+    ]
+  ]
+}

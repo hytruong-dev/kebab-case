@@ -1,0 +1,42 @@
+{
+ "intro": "The attached image shows the MASCOT and exact flat 2D vector art style. We will generate 25 separate illustration assets for EP08 about The Zeigarnik Effect & 2 AM Overthinking. One image per message, NO TEXT anywhere.",
+ "chat": "https://gemini.google.com/app/35ed1a254fd55b06",
+ "invariants": "STYLE for every image: flat 2D vector illustration, modern minimalist editorial infographic style (like Kurzgesagt), clean geometric shapes, crisp edges, subtle cel-shading, palette: deep navy #0F172A, slate #1E293B, warm amber #F59E0B, coral #F43F5E, off-white #F8FAFC, soft teal #2DD4BF, sky blue #38BDF8.",
+ "refs": [
+  "projects/brain-procrastination-ep01/assets/ref_mascot.png"
+ ],
+ "steps": [
+  [
+   "O166_paper_dump",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A crisp open white-and-slate notepad with a sleek golden fountain pen resting diagonally. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O167_three_buckets",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. Three neat minimal tray icons colored teal, amber, and slate-grey side by side. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O168_worry_slot",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A clean dark-slate calendar block highlighting a single 15-minute amber time window. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O169_breath_lungs",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. Minimalist geometric lungs glowing with calm sky-blue and teal inhale-exhale arcs. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O170_closed_tabs",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A clean dark-slate browser window frame with all tabs neatly folded shut and a teal dot. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O171_morning_sun_desk",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A calm dark-slate desk corner catching a clean golden morning light beam. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O172_ego_shield_clash",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. Two glowing opposing argument shields—one amber, one coral—clashing with tiny sparks. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O173_cliff_peak",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A tiny sharp rocky peak beside a towering dark mountain silhouette in the mist. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ]
+ ]
+}

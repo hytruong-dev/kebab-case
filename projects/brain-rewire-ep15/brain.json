@@ -1,0 +1,28 @@
+{
+  "ep": "ep15",
+  "ticks": [
+    "delgado_2018_meta",
+    "two_min_friction",
+    "roediger_testing_2006",
+    "step2_two_min_open",
+    "fourteen_day_climb"
+  ],
+  "alarms": [
+    [
+      "hook_reread_four",
+      1.2
+    ],
+    [
+      "rehook_repair_possible",
+      1.1
+    ],
+    [
+      "rehook_eight_min",
+      1.15
+    ],
+    [
+      "bridge_s3_outro",
+      1.4
+    ]
+  ]
+}

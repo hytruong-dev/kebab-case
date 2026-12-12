@@ -1,0 +1,42 @@
+{
+ "intro": "The attached image shows the MASCOT and exact flat 2D vector art style. We will generate 24 separate illustration assets for EP12 about Social Conformity, fMRI Vision Warping & Subtle Manipulation. One image per message, NO TEXT anywhere.",
+ "chat": "https://gemini.google.com/app/acb8a9f8f12b58b3",
+ "invariants": "STYLE for every image: flat 2D vector illustration, modern minimalist editorial infographic style (like Kurzgesagt), clean geometric shapes, crisp edges, subtle cel-shading, palette: deep navy #0F172A, slate #1E293B, warm amber #F59E0B, coral #F43F5E, off-white #F8FAFC, soft teal #2DD4BF, sky blue #38BDF8.",
+ "refs": [
+  "projects/brain-procrastination-ep01/assets/ref_mascot.png"
+ ],
+ "steps": [
+  [
+   "O222_asch_cards",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. Two crisp white-and-slate comparison cards showing one obvious short line and a tall mismatched line. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O223_seventy_five_ring",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A bold glowing coral circular progress ring stopped firmly at seventy-five percent. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O224_lone_ally",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A row of four grey silhouette pawns beside one bright glowing amber-and-teal standing pawn. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O225_smoke_door",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A dark-slate closed room door with wisps of curling grey mist creeping underneath. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O226_like_swarm",
+   "Generate ONE flat 2D vector illustration of a compact small swirling tornado of roughly eight cute coral thumb-up badges centered inside the canvas at 60% scale with generous empty #00FF00 green margin around all four sides, never touching top or side edges. Square 1:1. BACKGROUND: solid flat pure chroma-key green (#00FF00) right up to all four edges. No text, no letters, no numbers."
+  ],
+  [
+   "O227_optic_warp",
+   "Generate ONE standalone flat 2D vector illustration of a single glowing teal optical glass lens bent by one crisp wavy coral laser ray at 65% scale in the center with wide empty #00FF00 green margins all around. Nothing else from any previous prompt. Square 1:1. BACKGROUND: solid flat pure chroma-key green (#00FF00) right up to all four edges. No text, no letters, no numbers."
+  ],
+  [
+   "O228_amygdala_flare",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A minimalist deep-slate brain core flashing sharp urgent coral threat lightning. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O229_tiny_postcard",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A cute clean tiny teal postcard beside a massive towering coral yard billboard. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ]
+ ]
+}

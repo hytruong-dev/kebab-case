@@ -1,0 +1,42 @@
+{
+ "intro": "The attached image shows the MASCOT and exact flat 2D vector art style. We will generate 24 separate illustration assets for EP12 about Social Conformity, fMRI Vision Warping & Subtle Manipulation. One image per message, NO TEXT anywhere.",
+ "chat": "https://gemini.google.com/app/a5944774a36e9360",
+ "invariants": "STYLE for every image: flat 2D vector illustration, modern minimalist editorial infographic style (like Kurzgesagt), clean geometric shapes, crisp edges, subtle cel-shading, palette: deep navy #0F172A, slate #1E293B, warm amber #F59E0B, coral #F43F5E, off-white #F8FAFC, soft teal #2DD4BF, sky blue #38BDF8.",
+ "refs": [
+  "projects/brain-procrastination-ep01/assets/ref_mascot.png"
+ ],
+ "steps": [
+  [
+   "O230_stepping_ladder",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. Three ascending dark-slate stair steps turning from soft yellow at bottom to red warning on top. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O231_fake_deadline",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A dark-slate digital countdown timer flashing red urgent alarm sparks. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O232_isolated_mirror",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A sleek calm glowing sky-blue solo desk standing isolated inside a protective ring. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O233_cut_ladder",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. Luminous teal glass scissors slicing cleanly through a dotted red connection line. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O234_twentyfour_clock",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A calm teal round analog clock face glowing quietly with a clean twenty-four-hour arc. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O235_silent_ballot",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. Four sealed crisp off-white paper note cards hovering calmly above a dark slate table. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O236_truth_megaphone",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A calm bright teal question badge gently scattering heavy grey storm clouds. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O237_couch_battery",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A soft slate sofa silhouette paired with a low coral battery flashing twelve percent. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ]
+ ]
+}

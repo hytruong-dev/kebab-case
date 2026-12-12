@@ -1,0 +1,42 @@
+{
+ "intro": "The attached image shows the MASCOT and exact flat 2D vector art style. We will generate 25 separate illustration assets for EP07 about The Spotlight Effect & Social Exhaustion. One image per message, NO TEXT anywhere.",
+ "chat": "https://gemini.google.com/app/adf563d7d2ce392b",
+ "invariants": "STYLE for every image: flat 2D vector illustration, modern minimalist editorial infographic style (like Kurzgesagt), clean geometric shapes, crisp edges, subtle cel-shading, palette: deep navy #0F172A, slate #1E293B, warm amber #F59E0B, coral #F43F5E, off-white #F8FAFC, soft teal #2DD4BF, sky blue #38BDF8.",
+ "refs": [
+  "projects/brain-procrastination-ep01/assets/ref_mascot.png"
+ ],
+ "steps": [
+  [
+   "O150_camera_flip",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A minimalist glowing teal camera lens with two clean curved rotation arrows flipping it outward. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O151_name_tag",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A crisp dark-slate badge with a glowing teal magnifying glass scanning an eye icon. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O152_third_person",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. Two minimalist silhouette figures standing apart with a calm sky-blue observation arc between them. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O153_coffee_spill",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A cute tipped dark-slate coffee cup with a tiny golden splash and a warm teal heart spark. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O154_calendar_five",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A minimalist dark-slate calendar card with a bright teal five-star horizon arc. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O155_battery_social",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A sleek vertical battery glowing full luminous teal with a small friendly speech-bubble badge. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O156_two_am_clock",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A minimalist dark-slate digital alarm clock glowing coral-red in the dark. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O157_open_browser_tab",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A stack of three glowing amber floating browser window tabs with tiny exclamation dots. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ]
+ ]
+}

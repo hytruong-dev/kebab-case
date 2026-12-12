@@ -1,0 +1,28 @@
+{
+  "ep": "ep13",
+  "ticks": [
+    "mcewen_allostatic",
+    "nedergaard_2013",
+    "sonnentag_four_pillars",
+    "reset2_nsdr_15",
+    "track_monday_energy"
+  ],
+  "alarms": [
+    [
+      "hook_couch_monday",
+      1.2
+    ],
+    [
+      "rehook_sleep_fail",
+      1.1
+    ],
+    [
+      "rehook_what_works",
+      1.15
+    ],
+    [
+      "bridge_ep14",
+      1.4
+    ]
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "ep": "ep14",
+  "ticks": [
+    "mueller_dweck_1998",
+    "effort_loves_hard",
+    "amabile_progress",
+    "habit2_rep_counter",
+    "two_week_unfreeze"
+  ],
+  "alarms": [
+    [
+      "hook_top_kid_freeze",
+      1.2
+    ],
+    [
+      "rehook_flat_anhedonia",
+      1.1
+    ],
+    [
+      "rehook_restart_joy",
+      1.15
+    ],
+    [
+      "bridge_ep15",
+      1.4
+    ]
+  ]
+}

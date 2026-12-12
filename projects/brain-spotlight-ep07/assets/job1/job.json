@@ -1,0 +1,42 @@
+{
+ "intro": "The attached image shows the MASCOT and exact flat 2D vector art style. We will generate 25 separate illustration assets for EP07 about The Spotlight Effect & Social Exhaustion. One image per message, NO TEXT anywhere.",
+ "chat": "https://gemini.google.com/app/43da15f245f32282",
+ "invariants": "STYLE for every image: flat 2D vector illustration, modern minimalist editorial infographic style (like Kurzgesagt), clean geometric shapes, crisp edges, subtle cel-shading, palette: deep navy #0F172A, slate #1E293B, warm amber #F59E0B, coral #F43F5E, off-white #F8FAFC, soft teal #2DD4BF, sky blue #38BDF8.",
+ "refs": [
+  "projects/brain-procrastination-ep01/assets/ref_mascot.png"
+ ],
+ "steps": [
+  [
+   "H1_spotlight_crowd",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Atmospheric wide editorial scene on deep navy #0F172A: the charcoal-turtleneck mascot stands tiny in the center under ten blazing coral stage spotlights while blurred crowd silhouettes walk past looking at their own phones. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H2_manilow_room",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Clean humorous editorial scene on deep navy #0F172A: the charcoal-turtleneck mascot wears an absurdly bright amber shirt in a classroom while surrounding minimalist silhouettes look away at notebooks, ignoring him. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H3_dacc_pain_alarm",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Dramatic neuroscience diagram on deep navy #0F172A: glowing cross-section of a human brain with the dorsal anterior cingulate cortex pulsing bright coral-red alarm waves connected to an empty chair. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H4_selfie_vs_outward",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Atmospheric dual-lens visual metaphor on deep navy #0F172A: on the left a cramped coral spotlight points inward at the mascot; on the right a calm luminous teal beam opens outward toward another person. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H5_pratfall_warmth",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Warm calm editorial scene on deep navy #0F172A: the mascot smiles relaxed beside a spilled coffee cup as friendly teal connection arcs bridge naturally across a cafe table. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H6_midnight_tabs_ep08",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Atmospheric late-night cliffhanger scene on deep navy #0F172A: the mascot lies awake in bed at 2 AM while dozens of glowing amber and coral browser tabs float ominously above his pillow. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "T1_thumb_nobody",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). YouTube thumbnail focal illustration on solid dark navy #0F172A: dramatic close-up of the charcoal-turtleneck mascot sweating nervously under harsh red spotlights on the right while blurred people walk away unbothered, clean empty negative space on top left. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "T2_thumb_23_pct",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). YouTube thumbnail focal illustration on solid dark navy #0F172A: dramatic glowing magnifying glass over a tiny mascot standing inside a massive dark theater with empty seats, clean empty negative space on top left. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ]
+ ]
+}

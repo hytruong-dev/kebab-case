@@ -1,0 +1,46 @@
+{
+ "intro": "The attached image shows the MASCOT and exact flat 2D vector art style. We will generate 25 separate illustration assets for EP10 about 5 Cognitive Biases & Decision Hygiene. One image per message, NO TEXT anywhere.",
+ "chat": "https://gemini.google.com/app/4de4edd618997be2",
+ "invariants": "STYLE for every image: flat 2D vector illustration, modern minimalist editorial infographic style (like Kurzgesagt), clean geometric shapes, crisp edges, subtle cel-shading, palette: deep navy #0F172A, slate #1E293B, warm amber #F59E0B, coral #F43F5E, off-white #F8FAFC, soft teal #2DD4BF, sky blue #38BDF8.",
+ "refs": [
+  "projects/brain-procrastination-ep01/assets/ref_mascot.png"
+ ],
+ "steps": [
+  [
+   "T3_thumb_scissors",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). YouTube thumbnail focal illustration on solid dark navy #0F172A: glowing teal scissors slicing through five tangled coral puppet strings above a calm golden brain, clean empty negative space on top left. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "O190_heuristic_bolt",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A fast glowing amber lightning arrow skipping across three dark-slate stepping stones. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O191_filter_sieve",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A sleek dark-slate funnel sieve letting glowing amber squares pass while blocking coral triangles. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O192_triplet_blocks",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. Three crisp glowing teal number tiles floating neatly beside a tiny coral test-cross. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O193_sunk_coins",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A stack of cracked dull grey coins sinking into a dark vortex beside a fresh golden coin. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O194_ski_ticket",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A torn coral-and-amber ski lift pass beside a tiny dark storm cloud. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O195_clean_slate",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A sparkling clean dark-slate chalkboard with a glowing teal fresh-start arrow. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O196_anchor_iron",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A heavy glowing coral boat anchor chained to a floating golden price tag. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O197_rigged_wheel",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A sleek dark-slate fortune wheel with a bright glowing amber pointer pin. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ]
+ ]
+}

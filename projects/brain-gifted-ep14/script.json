@@ -1,0 +1,330 @@
+{
+  "voice": {
+    "engine": "kokoro",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "tempo": 1.12
+  },
+  "chapters": [
+    {
+      "id": "c1",
+      "title": "Why Former Top Students Freeze Later",
+      "sentences": [
+        {
+          "shot": "hook_top_kid_freeze",
+          "say": "At age thirteen, adults called you gifted because you finished tough tests effortlessly without ever studying. At twenty-five, staring at one blank document makes your chest lock up.",
+          "show": "Aced school at 13 · Frozen at 25"
+        },
+        {
+          "shot": "hook_hobbies_numb",
+          "say": "Even stranger, hobbies and ambitious creative projects you genuinely love suddenly feel strangely tasteless, hollow, and impossible to touch for months at a time.",
+          "show": "Even loved hobbies feel weirdly flat"
+        },
+        {
+          "shot": "hook_not_lazy_burnout",
+          "say": "You did not secretly become dull or lose potential overnight; your brain is caught in a stealth loop linking effort to identity danger and muted dopamine.",
+          "show": "Gifted Freeze + Anhedonia glitch"
+        },
+        {
+          "shot": "hook_promise",
+          "say": "In the next ten minutes, we unpack Columbia's intelligence-praise study, Reward Prediction Error neuroscience, and four low-friction habits that restart effortless momentum.",
+          "show": "Columbia Praise Study · 4 Unfreeze Habits"
+        },
+        {
+          "shot": "hook_smart_curse",
+          "say": "When effortless wins stop appearing automatically in adulthood, high-potential minds misread normal beginner struggle as proof their talent vanished.",
+          "show": "Struggle feels like lost intelligence"
+        },
+        {
+          "shot": "hook_cost_potential",
+          "say": "Left untouched, this trap nudges smart people to stay safely inside mediocre routines they hate—never risking ugly first drafts where true mastery grows.",
+          "show": "Hiding safely shrinks big potential"
+        },
+        {
+          "shot": "hook_imposter_night",
+          "say": "Meanwhile peers who struggled steadily in college seem calmly unbothered by messy failures—moving rapidly forward while your clever plans gather digital dust.",
+          "show": "Steady strugglers outpace frozen perfectionists"
+        },
+        {
+          "shot": "hook_roadmap_gifted",
+          "say": "Let's trace the exact developmental switch that turned effortless curiosity into heavy identity fear—and how to untangle it cleanly.",
+          "show": "Untangle effort from identity threat"
+        },
+        {
+          "shot": "hook_open_loop",
+          "say": "Let's walk inside a classic nineteen ninety-eight Columbia classroom study where one single sentence of praise silently broke children's appetite for challenge.",
+          "show": "1998 study: 1 sentence breaks grit"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "title": "Columbia 1998: The Intelligence Praise Trap",
+      "sentences": [
+        {
+          "shot": "mueller_dweck_1998",
+          "say": "In nineteen ninety-eight, Columbia psychologists Claudia Mueller and Carol Dweck gave over four hundred fifth-graders an identical set of moderate logic puzzles.",
+          "show": "Mueller & Dweck (Columbia, 1998)"
+        },
+        {
+          "shot": "one_sentence_split",
+          "say": "After completing round one, every child received praise differing by a single phrase: half heard 'You must be smart at these,' while the rest heard 'You must have worked hard.'",
+          "show": "'You are smart' vs 'You worked hard'"
+        },
+        {
+          "shot": "challenge_rejection",
+          "say": "When offered a choice for round two—either easy puzzles guaranteed to look bright, or harder puzzles where they might stumble—the majority praised for intelligence picked the easy safe path.",
+          "show": "Smart-praised kids rejected hard tasks"
+        },
+        {
+          "shot": "effort_loves_hard",
+          "say": "Meanwhile, ninety percent of children praised for effort eagerly chose the harder challenging puzzles, treating struggle as exciting training rather than embarrassment.",
+          "show": "90% effort-praised picked challenge"
+        },
+        {
+          "shot": "hard_trial_crash",
+          "say": "Round three tested everyone on brutally difficult problems; intelligence-praised kids assumed difficulty meant they were stupid and saw their confidence collapse instantaneously.",
+          "show": "First obstacle crushed confidence"
+        },
+        {
+          "shot": "final_easy_drop",
+          "say": "Shockingly, on final easy rounds afterward, the smart-praised group scored significantly worse than round one—literally unlearning skill while effort-praised peers improved steadily.",
+          "show": "Performance dropped below baseline"
+        },
+        {
+          "shot": "lying_about_scores",
+          "say": "Most chilling of all, nearly forty percent of children praised for intelligence inflated or lied about their scores on anonymous sheets to protect that fragile smart badge.",
+          "show": "~40% hid scores to guard badge"
+        },
+        {
+          "shot": "effort_equals_dumb",
+          "say": "Think about what that single rule writes into an adult nervous system: 'If you are genuinely smart, things should come fast—if you struggle, you are an imposter.'",
+          "show": "Hidden equation: Struggle = Fake"
+        },
+        {
+          "shot": "early_ease_curse",
+          "say": "Because school rewards rapid memorization with zero failure, high-ability kids reach real-world careers having never practiced tolerating awkward clumsy beginnings.",
+          "show": "Never practiced messy starting lines"
+        },
+        {
+          "shot": "amygdala_draft_zero",
+          "say": "So staring at a blank page where outcome is uncertain triggers genuine Amygdala identity threat—freezing your hands before typing word one.",
+          "show": "Blank page = Identity threat alarm"
+        },
+        {
+          "shot": "trait_vs_process",
+          "say": "Notice the hidden difference: 'smart' labels tie your worth to permanent unchanging traits, whereas 'worked hard' ties progress directly to adjustable habits.",
+          "show": "Fixed trait badge vs Adjustable process"
+        },
+        {
+          "shot": "fixed_growth_scans",
+          "say": "EEG scans run in Dweck's later labs revealed effort-minded brains lit up brightly while studying error feedback—whereas intelligence-protected brains tuned error signals right out.",
+          "show": "Brain scans: Trait minds mute error feedback"
+        },
+        {
+          "shot": "silent_quitting_early",
+          "say": "Rather than risk scoring eighty percent on a stretch challenge, high-potential minds unconsciously choose zero attempt at all—because zero feels safer than average.",
+          "show": "'Did not try' feels safer than 'average'"
+        },
+        {
+          "shot": "avoiding_loved_craft",
+          "say": "The more deeply you care about a creative dream, the higher the identity stakes feel, and the harder your brain postpones starting.",
+          "show": "Caring deeply raises paralysis stakes"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "title": "Why Even Fun Things Feel Flat (Anhedonia)",
+      "sentences": [
+        {
+          "shot": "rehook_flat_anhedonia",
+          "say": "Wait—fear explains avoiding tough work, so why do fun weekend hobbies, books, and passions you once loved feel strangely dull and hollow right now too?",
+          "show": "RE-HOOK: Why does EVERYTHING feel flat?"
+        },
+        {
+          "shot": "schultz_rpe_scan",
+          "say": "Cambridge neuroscientist Wolfram Schultz demonstrated that dopamine does not track absolute pleasure—it spikes specifically on Reward Prediction Error: reality exceeding expectation.",
+          "show": "Wolfram Schultz: Reward Prediction Error"
+        },
+        {
+          "shot": "high_bar_zero_joy",
+          "say": "When perfectionism demands your very first sketch, essay, or business attempt look instantly brilliant, reality falls short of your inflated bar—firing zero dopamine.",
+          "show": "Impossible bar turns rewards into zero"
+        },
+        {
+          "shot": "chronic_anhedonia",
+          "say": "Over months, an unrewarded effort system shifts toward subclinical Anhedonia—where even genuine progress feels gray because your inner critic rejects anything short of mastery.",
+          "show": "Perfectionism flattens joy into gray"
+        },
+        {
+          "shot": "cheap_scroll_contrast",
+          "say": "Pair that with Episode Two's cheap stimulation: vertical feeds grant effortless micro-novelty in two seconds, making real slow skill-building feel painful by contrast.",
+          "show": "Slow skill loses to 2s scroll spikes"
+        },
+        {
+          "shot": "passive_critic_voice",
+          "say": "Your inner commentator shifts from curious player to ruthless museum judge—grading every unfinished draft instead of letting raw curiosity play.",
+          "show": "Inner judge crushes curious play"
+        },
+        {
+          "shot": "amabile_progress",
+          "say": "Harvard Business School researcher Teresa Amabile analyzed twelve thousand work diary entries and proved the single strongest daily motivator is visible tiny progress—not grand applause.",
+          "show": "Teresa Amabile: Progress Principle"
+        },
+        {
+          "shot": "hidden_micro_wins",
+          "say": "Yet Former Smart Kids routinely ignore small messy progress because anything short of an effortless leap feels embarrassing.",
+          "show": "Ignoring micro-wins starves motivation"
+        },
+        {
+          "shot": "comparison_spotlight",
+          "say": "Social feeds amplify this poison: you compare your ugly rough behind-the-scenes draft against polished highlight reels honed over ten years.",
+          "show": "Rough Day 1 vs Polished Year 10"
+        },
+        {
+          "shot": "identity_armor_heavy",
+          "say": "Holding up a spotless genius armor grows exhausting, trapping capable minds in quiet chronic boredom masking unspoken fear.",
+          "show": "Spotless armor breeds quiet numbness"
+        },
+        {
+          "shot": "novelty_mismatch_work",
+          "say": "School hands you tidy three-page worksheets with immediate answer keys; adult mastery spans fuzzy six-month sprints where no applause arrives until month four.",
+          "show": "Adult mastery lacks instant A+ grades"
+        },
+        {
+          "shot": "joyless_scroll_dodge",
+          "say": "Instead of wrestling clumsily with twenty confusing minutes on a tough project, numb scrolling protects fragile confidence cleanly for one more evening.",
+          "show": "Scrolling shields fragile identity safely"
+        },
+        {
+          "shot": "boredom_masks_fear",
+          "say": "Psychologists note half of what smart adults call 'sudden boredom' around meaningful projects is disguised perfectionist fear avoiding novice clumsiness.",
+          "show": "'Sudden boredom' often hides fear"
+        },
+        {
+          "shot": "need_safe_play",
+          "say": "To spark genuine excitement again, your brain does not need more hustle speeches—it needs safe permission to produce messy novice attempts without judgment.",
+          "show": "Brain needs safe messy reps"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "title": "4 Unfreeze Habits To Restart Joy & Grit",
+      "sentences": [
+        {
+          "shot": "rehook_restart_joy",
+          "say": "So how do you teach an over-calibrated adult brain to stop fearing ugly beginner steps and feel authentic spark during tough work again?",
+          "show": "LATE RE-HOOK: Make novice reps fun"
+        },
+        {
+          "shot": "habit1_draft_zero",
+          "say": "Habit One: Claim Draft-Zero Privilege—before starting any tough task, declare out loud that this first twenty minutes is deliberately allowed to look fifty percent terrible.",
+          "show": "HABIT 1 · Deliberate ugly Draft Zero"
+        },
+        {
+          "shot": "neff_compassion",
+          "say": "UT Austin psychologist Kristin Neff found that treating early mistakes with matter-of-fact curiosity raises persistence under difficulty far higher than self-criticism or inflated ego.",
+          "show": "Kristin Neff: Curiosity > Self-attack"
+        },
+        {
+          "shot": "habit2_rep_counter",
+          "say": "Habit Two: Score Attempts, Never A-Plus Outcomes—tape a thirty-box Rep Tracker beside your desk and earn today's check solely by logging twenty minutes on hard soil.",
+          "show": "HABIT 2 · Reward reps, not genius"
+        },
+        {
+          "shot": "dweck_process_loop",
+          "say": "Exactly like Mueller and Dweck's effort-praised group, shifting scorekeeping from smart traits onto honest reps flips challenge from danger back into training.",
+          "show": "Process scoring unlocks harder tasks"
+        },
+        {
+          "shot": "habit3_micro_win_log",
+          "say": "Habit Three: Run Amabile's One-Line Win Log at four PM—write one specific tiny obstacle you untangled today so your dopamine system registers real forward error-correction.",
+          "show": "HABIT 3 · Log 1 tiny daily win"
+        },
+        {
+          "shot": "rebuild_rpe_curve",
+          "say": "Lowering expectations from overnight perfection to one clean millimeter forward causes Reward Prediction Error to fire pleasant natural motivation again.",
+          "show": "1mm daily step restarts dopamine spark"
+        },
+        {
+          "shot": "habit4_unwatched_craft",
+          "say": "Habit Four: Adopt one completely unwatched amateur craft—learn chess, sketching, baking, or language where zero grades, bosses, or followers ever see your beginner mistakes.",
+          "show": "HABIT 4 · Zero-audience beginner play"
+        },
+        {
+          "shot": "beginner_mind_heal",
+          "say": "Practicing safe clumsiness in one private hobby steadily dissolves the old shame wiring across your high-stakes career projects too.",
+          "show": "Private play heals career paralysis"
+        },
+        {
+          "shot": "celebrate_stumble",
+          "say": "Each time something feels confusing, smile and label it cleanly: 'Good—my adult myelin only wraps circuits getting challenged.'",
+          "show": "Confusion = Active myelin trigger"
+        },
+        {
+          "shot": "timer_ugly_twenty",
+          "say": "Pair Draft-Zero permission with a tiny kitchen timer: stop intentionally at twenty minutes regardless of quality so completing clumsy reps builds safe trust.",
+          "show": "Stop cleanly after 20 messy minutes"
+        },
+        {
+          "shot": "bad_sketchbook_rule",
+          "say": "Keep one cheap notebook labeled Ugly Experiments—a physical safe zone dedicated exclusively to wrong guesses, half-finished diagrams, and wild drafts.",
+          "show": "Keep an Ugly Experiments safe notebook"
+        },
+        {
+          "shot": "share_process_early",
+          "say": "Share early rough work with one supportive peer before polishing; breaking perfectionist secrecy teaches the nervous system mistakes rarely destroy respect.",
+          "show": "Sharing rough drafts breaks shame"
+        },
+        {
+          "shot": "compassion_bounce",
+          "say": "When inner criticism barks 'Why are you still slow at this?' reply calmly: 'Because I am lifting heavier weights than last year.'",
+          "show": "Struggle means heavier cognitive weights"
+        },
+        {
+          "shot": "two_week_unfreeze",
+          "say": "Notice within two weeks how lighter desks feel when you trade spotless performance armor for honest curious experimentation.",
+          "show": "Curiosity outlasts genius armor"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "title": "From Unfrozen Effort To Scroll-Broken Focus",
+      "sentences": [
+        {
+          "shot": "spark_returns",
+          "say": "When effort stops threatening identity and tiny wins start paying dopamine cleanly, forgotten hobbies and ambitious goals slowly catch fire again.",
+          "show": "Curiosity + Micro-wins restore spark"
+        },
+        {
+          "shot": "growth_joy_unlock",
+          "say": "Once mistakes feel like ordinary raw fuel instead of personal verdicts, lost creative hunger surges quietly back into focus.",
+          "show": "Curiosity surges past perfectionism"
+        },
+        {
+          "shot": "page_blank_still_blurry",
+          "say": "Yet the moment you open a challenging book, research paper, or technical chapter to actually learn that new skill, one stealth modern obstacle hits almost everyone.",
+          "show": "Wait: Why won't words stick anymore?"
+        },
+        {
+          "shot": "reread_four_times",
+          "say": "You read the exact same paragraph four times—your eyes scanned every line cleanly, yet twenty seconds later your mind remembers zero.",
+          "show": "Read 4× · Zero memory retained"
+        },
+        {
+          "shot": "digital_dementia_teaser",
+          "say": "How did endless short-form vertical feeds secretly rewire our deep-reading circuits into shallow F-scanning—and can eight minutes really begin repairing memory?",
+          "show": "How scroll feeds break deep reading"
+        },
+        {
+          "shot": "bridge_ep15",
+          "say": "In Episode Fifteen, our Season Three Finale, we reveal the science of Scroll-Broken Memory and the exact Two-Minute Rewire Protocol to remember effortlessly again.",
+          "show": "NEXT FINALE: 2-Min Memory Rewire (EP15)"
+        }
+      ]
+    }
+  ]
+}

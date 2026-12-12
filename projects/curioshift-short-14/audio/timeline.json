@@ -1,0 +1,115 @@
+{
+ "total": 45.744,
+ "items": [
+  {
+   "id": "s14_01",
+   "chapter": "s14",
+   "chapterTitle": "[SHORT_14]",
+   "first": true,
+   "shot": "s14_01_hook",
+   "show": "FORMER 'SMART KID'·|FROZEN AT 25?",
+   "start": 0.12,
+   "dur": 4.361,
+   "file": "vo/s14_01.wav"
+  },
+  {
+   "id": "s14_02",
+   "chapter": "s14",
+   "chapterTitle": "[SHORT_14]",
+   "first": false,
+   "shot": "s14_02_dweck",
+   "show": "COLUMBIA 1998:|ONE PRAISE PHRASE.",
+   "start": 4.661,
+   "dur": 4.17,
+   "file": "vo/s14_02.wav"
+  },
+  {
+   "id": "s14_03",
+   "chapter": "s14",
+   "chapterTitle": "[SHORT_14]",
+   "first": false,
+   "shot": "s14_03_crash",
+   "show": "SMART-PRAISED KIDS|AVOIDED STRUGGLE.",
+   "start": 9.011,
+   "dur": 5.072,
+   "file": "vo/s14_03.wav"
+  },
+  {
+   "id": "s14_04",
+   "chapter": "s14",
+   "chapterTitle": "[SHORT_14]",
+   "first": false,
+   "shot": "s14_04_lied",
+   "show": "40% HID SCORES|TO GUARD LABEL.",
+   "start": 14.263,
+   "dur": 4.545,
+   "file": "vo/s14_04.wav"
+  },
+  {
+   "id": "s14_05",
+   "chapter": "s14",
+   "chapterTitle": "[SHORT_14]",
+   "first": false,
+   "shot": "s14_05_anhedonia",
+   "show": "PERFECTION KILLS|DOPAMINE SPARK.",
+   "start": 18.989,
+   "dur": 5.124,
+   "file": "vo/s14_05.wav"
+  },
+  {
+   "id": "s14_06",
+   "chapter": "s14",
+   "chapterTitle": "[SHORT_14]",
+   "first": false,
+   "shot": "s14_06_fix1",
+   "show": "FIX 1 ·|UGLY DRAFT ZERO.",
+   "start": 24.293,
+   "dur": 4.665,
+   "file": "vo/s14_06.wav"
+  },
+  {
+   "id": "s14_07",
+   "chapter": "s14",
+   "chapterTitle": "[SHORT_14]",
+   "first": false,
+   "shot": "s14_07_fix2",
+   "show": "FIX 2 ·|TRACK REPS ONLY.",
+   "start": 29.138,
+   "dur": 4.238,
+   "file": "vo/s14_07.wav"
+  },
+  {
+   "id": "s14_08",
+   "chapter": "s14",
+   "chapterTitle": "[SHORT_14]",
+   "first": false,
+   "shot": "s14_08_play",
+   "show": "FIX 3 ·|ZERO-AUDIENCE PLAY.",
+   "start": 33.557,
+   "dur": 4.367,
+   "file": "vo/s14_08.wav"
+  },
+  {
+   "id": "s14_09",
+   "chapter": "s14",
+   "chapterTitle": "[SHORT_14]",
+   "first": false,
+   "shot": "s14_09_save",
+   "show": "COMMENT 1 HOBBY|YOU ABANDONED.",
+   "start": 38.103,
+   "dur": 4.289,
+   "file": "vo/s14_09.wav"
+  },
+  {
+   "id": "s14_10",
+   "chapter": "s14",
+   "chapterTitle": "[SHORT_14]",
+   "first": false,
+   "shot": "s14_10_cta",
+   "show": "SMART-KID FREEZE|FULL VIDEO ↓",
+   "start": 42.572,
+   "dur": 2.992,
+   "file": "vo/s14_10.wav"
+  }
+ ]
+}

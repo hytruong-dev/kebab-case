@@ -126,3 +126,15 @@ Mọi video **YouTube Shorts** của `CurioShift` cũng **BẮT BUỘC** áp d�
 4. **Phễu kéo về Video dài (Related Video Funnel):** 3–4 giây cuối hiện nút vàng `FULL VIDEO ON THE CHANNEL ↓` + ghim liên kết **Video liên quan (Related Video)** về đúng tập dài tương ứng trên YouTube Studio.
 5. **Trung thực dữ liệu khi chưa kết nối TubeLab MCP:** nếu Antigravity chưa kết nối MCP `tubelab`, báo rõ ngay từ đầu (các số outlier ratio/RPM/ad-status ghi `not available`), dùng Playwright MCP quan sát trực tiếp kênh mẫu và vẫn áp dụng trọn bộ chuẩn dựng hình & packaging bên trên.
 
+
+---
+
+## 6. Season 1 Analytics Audit & Season 3+ Performance Gates (2026-12-03)
+
+Live YouTube Studio audit (`2026-12-03`, 6 days post-launch, 700 views / 4.2K impressions):
+- **Bottleneck 1 — Geo Seed Skew (`VN 20.3%`, `IN 13.6%`, `US 7.1%`):** Posting daily during VN daytime pushed initial seed impressions to Asia instead of US/UK/CA/AU, dragging CTR down.
+  - **Gate:** Long-form **every 48h at `21:00` GMT+7 (`09:00 AM EST`)**; Shorts **next day at `07:00` GMT+7 (`07:00 PM EST`)** with `Related Video` linked. Never self-watch newly published videos from VN IP in the first 48h.
+- **Bottleneck 2 — Long-form CTR (`1.1%` vs `4–8%` target) & AVD (`2:10` / `1:23` from impressions):**
+  - **Gate:** First **15s** must open with a visceral real-life conflict + **Open Loop** *before* naming any academic study. Prepare **2 contrasting Thumbnail variants** (T1 vs T2) for YouTube Studio *Test & Compare (A/B)*.
+- **Bottleneck 3 — Shorts Stayed-to-Watch (`16.5%` vs `65%+` target, `0.8s` leading silence):**
+  - **Gate:** `scripts/tts-project.mjs` & `scripts/brain/audio.mjs` now auto-set **`LEAD = 0.12s`**, **`GAP_SENTENCE = 0.18s`**, and **`bedFadeIn = 0.25s`** for any `short` project. Pair with frame-0 visual hook + end interactive CTA (`Comment X / Save this`).

@@ -74,3 +74,14 @@ Dùng lại `shots`/assets của tập; composition dọc 1080×1920, nhịp 2�
 ## Bẫy đã gặp
 - Kokoro hash: JS in `1.0` thành `"1"` (LESSON-36). PowerShell ghi JSON có BOM/làm hỏng mảng lồng → dựng `job.json` bằng Python; script đã `stripBom`.
 - Gemini hết lượt giữa chừng (LESSON-37). Render lỗi thoáng qua (LESSON-38). `--expect` phải là thời lượng thật, không làm tròn.
+
+
+## 6. Chuẩn tối ưu View, Traffic & CTR (cập nhật sau audit Studio 2026-12-11)
+- **Lịch đăng chuẩn Mỹ/Quốc tế:** Video dài đăng **cách ngày (48h/tập) lúc `21:00` GMT+7 (`09:00 EST`)**; Shorts đăng **sáng hôm sau lúc `07:00` GMT+7 (`19:00 EST`)**. Không xem thử từ IP Việt Nam trong 48h đầu.
+- **Shorts Frame-0 Hook & Funnel (`BrainShort.tsx` + `audio.mjs`):** Mục tiêu **25–35 giây** (tối ưu Stayed to Watch ≥ 65%). Beat 0 vào thẳng `opacity = 1` ở frame 0 với zoom-slam (`1.06 -> 1.0`) + SFX stinger `0.00s` (`whoosh`) + `0.06s` (`pop`) + nền sáng (`brightness(0.58) blur(10px)`). **BẮT BUỘC gắn `Video có liên quan` ngay sau khi tập dài Công khai** (`21:00` -> gắn cho Short trước `07:00` sáng hôm sau; video Lên lịch chưa hiện trong picker).
+- **A/B Thumbnail + Title Contrast (`scripts/brain/gen_contrast_ab_thumbs.py`):** KHÔNG đăng 15 thumbnail cùng tông navy tối đơn điệu. Mọi tập mới phải bật **Thử nghiệm A/B → Tiêu đề và hình thu nhỏ** trong Studio với **3 cặp tương phản mạnh**: (A) Dark navy, (B) **Light Cream Paper (`#FDF6E3`)**, (C) **Split Before/After tương phản**, đi kèm **3 tiêu đề ≤ 55 ký tự** thuộc 3 khuôn khác nhau (Anchor / Shock Stat / Action Fix).
+- **Kênh & Cộng đồng:** Công tắc `Hiện thẻ Trang chủ.` phải luôn **BẬT**, có Trailer cho người chưa đăng ký + Video phổ biến + Playlist mùa; đăng 1–2 **Poll Cộng đồng (tiếng Anh)**/tuần để kéo traffic từ Browse.
+- **Chuẩn cũ tham chiếu:**
+- **Lịch đăng chuẩn Mỹ/Quốc tế:** Video dài đăng **cách ngày (48h/tập) lúc `21:00` GMT+7 (`09:00 EST`)**; Shorts đăng **sáng hôm sau lúc `07:00` GMT+7 (`19:00 EST`)** và gắn **Related Video** trỏ về tập dài. Không xem thử từ IP Việt Nam trong 48h đầu.
+- **Shorts 0–2s:** `tts-project.mjs` & `audio.mjs` đã tự động set `LEAD = 0.12s`, `GAP_SENTENCE = 0.18s`, `bedFadeIn = 0.25s` cho mọi slug có `short` — bắt buộc khung 0 có chuyển động + câu hỏi gây sốc và CTA tương tác cuối clip.
+- **Video dài 0–15s & CTR:** Mở đầu bằng xung đột đời thực + Open Loop *trước* khi nêu tên nghiên cứu khoa học; chuẩn bị **2 phương án Thumbnail tương phản** để chạy A/B *Test & Compare* trong YouTube Studio.

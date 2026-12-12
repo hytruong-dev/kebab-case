@@ -1,0 +1,315 @@
+{
+  "voice": {
+    "engine": "kokoro",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "tempo": 1.12
+  },
+  "chapters": [
+    {
+      "id": "c1",
+      "title": "47 Open Tabs at 2 AM",
+      "sentences": [
+        {
+          "shot": "hook_two_am",
+          "say": "It is two zero seven in the morning, your body is completely exhausted, yet your brain is wide awake replaying a four-second conversation from Tuesday.",
+          "show": "2:07 AM · Exhausted body, racing mind"
+        },
+        {
+          "shot": "hook_open_tabs",
+          "say": "You already finished ten hard tasks today, yet your mind ignores all ten wins and obsessively loops the one email you forgot to send.",
+          "show": "10 wins ignored · 1 open tab loops"
+        },
+        {
+          "shot": "hook_not_insomnia",
+          "say": "You do not suffer from a broken brain; your working memory is trapped by an ancient background-alert glitch called the Zeigarnik Effect.",
+          "show": "The Zeigarnik Noise Trap"
+        },
+        {
+          "shot": "hook_promise",
+          "say": "In the next ten minutes, we trace Bluma Zeigarnik's waiter discovery, Florida State's cognitive-offload study, and the four-step Evening Tab Closer that silences midnight chatter.",
+          "show": "Zeigarnik + Baumeister · 4-Step Closer"
+        },
+        {
+          "shot": "hook_cost_sleep",
+          "say": "Leaving forty-seven open loops running overnight destroys deep-sleep memory replay and turns tomorrow morning into groggy brain fog before breakfast.",
+          "show": "Open loops steal deep-sleep repair"
+        },
+        {
+          "shot": "hook_phantom_buzz",
+          "say": "You already turned off your laptop and brushed your teeth, yet a phantom buzz inside your forehead keeps whispering that something important is still incomplete.",
+          "show": "Phantom mental buzz after shutdown"
+        },
+        {
+          "shot": "hook_sleep_stealer",
+          "say": "Instead of drifting into deep slow-wave sleep, you lie awake negotiating tomorrow's calendar with yourself for ninety miserable minutes.",
+          "show": "90-minute midnight calendar loops"
+        },
+        {
+          "shot": "hook_roadmap",
+          "say": "Let's trace why unfinished loops hijack memory twice as hard as completed wins—and the exact biological off-switch discovered in Florida.",
+          "show": "Why open loops hijack memory 2×"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "title": "Why Unfinished Tasks Scream Twice As Loud",
+      "sentences": [
+        {
+          "shot": "zeigarnik_1927",
+          "say": "In nineteen twenty-seven, psychologist Bluma Zeigarnik sat in a bustling Vienna cafe and noticed something bizarre about the waiters.",
+          "show": "Bluma Zeigarnik (Vienna, 1927)"
+        },
+        {
+          "shot": "waiter_memory",
+          "say": "Waiters remembered complex, unpaid food orders down to the tiniest side dish—yet the instant the customer paid the bill, their memory of the order vanished completely.",
+          "show": "Unpaid bill = crystal recall · Paid = erased"
+        },
+        {
+          "shot": "lab_2x_recall",
+          "say": "Zeigarnik tested this in the lab by interrupting people mid-puzzle; participants recalled unfinished tasks nearly twice as often as tasks they had cleanly completed.",
+          "show": "Interrupted tasks recalled ~2× more"
+        },
+        {
+          "shot": "tension_ping",
+          "say": "When you start a goal, commit to a promise, or leave a conflict unresolved, your brain opens a low-grade tension ping to keep that thread alive.",
+          "show": "Open loop = persistent tension ping"
+        },
+        {
+          "shot": "ram_leak_modern",
+          "say": "In nineteen twenty-seven, you might carry three open physical chores; in modern life, notifications, Slack threads, and vague goals leave dozens of tabs pinging nonstop.",
+          "show": "Modern feeds spawn 47 open loops"
+        },
+        {
+          "shot": "dmn_midnight",
+          "say": "During the day, incoming stimuli mask the noise; the moment you lie down in a dark quiet room, your Default Mode Network hands the microphone to every unfinished loop.",
+          "show": "Quiet dark room amplifies DMN noise"
+        },
+        {
+          "shot": "amygdala_urgent",
+          "say": "Worse, your brain cannot tell the difference between an unfinished tax form and an unresolved survival threat—both get tagged as high-priority midnight alarms.",
+          "show": "Brain tags chores like survival threats"
+        },
+        {
+          "shot": "no_closure_loop",
+          "say": "That is why scrolling your phone in bed makes overthinking worse: you pile twenty fresh micro-curiosities on top of the unfinished loops already spinning.",
+          "show": "Bedtime scrolling adds 20 more tabs"
+        },
+        {
+          "shot": "kurt_lewin_tension",
+          "say": "Zeigarnik's advisor Kurt Lewin called this a quasi-need: starting a goal builds psychic pressure that only discharges when closure arrives.",
+          "show": "Kurt Lewin: Unfinished tension state"
+        },
+        {
+          "shot": "good_for_cliffhangers",
+          "say": "Television writers use this exact mechanism every week—ending an episode mid-crisis so your brain keeps thinking about the show for seven days.",
+          "show": "Cliffhangers exploit Zeigarnik tension"
+        },
+        {
+          "shot": "bad_for_2am_brains",
+          "say": "Inside your own life, however, forty-seven micro-cliffhangers—unanswered messages, half-planned projects, vague worries—turn your sleep window into a noisy newsroom.",
+          "show": "47 micro-cliffhangers jam sleep"
+        },
+        {
+          "shot": "stroop_interference",
+          "say": "Cognitive tests prove active unclosed loops steal working-memory slots even while you try to focus on an unrelated book or conversation.",
+          "show": "Open loops steal working memory"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "title": "The Baumeister Plot Twist: Completion Is Not Required",
+      "sentences": [
+        {
+          "shot": "rehook_cant_finish",
+          "say": "Wait—if finishing a task is the only way to erase the Zeigarnik ping, what happens when a big project or messy relationship cannot be finished tonight?",
+          "show": "RE-HOOK: What if it can't be finished?"
+        },
+        {
+          "shot": "baumeister_2011",
+          "say": "In twenty eleven, Roy Baumeister and E.J. Masicampo at Florida State University discovered a loophole that changes everything about overthinking.",
+          "show": "Baumeister & Masicampo (FSU, 2011)"
+        },
+        {
+          "shot": "plan_shuts_off",
+          "say": "They interrupted participants on an important task—causing intrusive thoughts on the next test—except for one group allowed to write down a specific plan for where and when they would finish.",
+          "show": "Writing a specific plan stopped intrusions"
+        },
+        {
+          "shot": "unconscious_trusts",
+          "say": "Simply writing a concrete next action and time convinced the unconscious brain that the loop was safely stored outside working memory, turning the alarm completely off.",
+          "show": "Brain trusts external concrete plans"
+        },
+        {
+          "shot": "vague_vs_specific",
+          "say": "Notice the catch: writing 'deal with client' keeps the alarm screaming; writing 'Tuesday nine AM open draft and reply three lines' closes the tab instantly.",
+          "show": "Vague note = Ping · Specific plan = Off"
+        },
+        {
+          "shot": "baylor_sleep_recall",
+          "say": "This is the exact mechanism behind the Baylor sleep study from Episode Six: offloading specific tomorrow tasks cut sleep-onset latency dramatically.",
+          "show": "Baylor Lab: Offload speeds sleep onset"
+        },
+        {
+          "shot": "chatter_kross",
+          "say": "Still, some midnight loops are not tasks—they are emotional replays, which psychologist Ethan Kross calls mental chatter.",
+          "show": "Ethan Kross: Emotional mental chatter"
+        },
+        {
+          "shot": "rumination_cost",
+          "say": "Replaying an awkward argument feels like problem-solving, yet fMRI studies show pure rumination shrinks executive clarity while spiking evening cortisol.",
+          "show": "Rumination spikes cortisol, cuts clarity"
+        },
+        {
+          "shot": "baumeister_stroop_drop",
+          "say": "In Baumeister's experiment, participants who wrote a specific plan saw their cognitive interference scores drop back to baseline immediately.",
+          "show": "Specific plan restored baseline IQ"
+        },
+        {
+          "shot": "external_hard_drive",
+          "say": "Your brain does not demand instant completion—it only demands proof that a trusted external system holds the exact next move.",
+          "show": "Trusted external system = Closure"
+        },
+        {
+          "shot": "bad_vague_list",
+          "say": "That is why ordinary vague to-do lists fail at night: staring at 'Fix finances' leaves your amygdala guessing when and how, keeping the alarm screaming.",
+          "show": "'Fix finances' keeps alarm screaming"
+        },
+        {
+          "shot": "good_concrete_cue",
+          "say": "By contrast, writing 'Wednesday ten AM open banking sheet for fifteen minutes' gives your Basal Ganglia a concrete cue and shuts the ping off.",
+          "show": "Day + Hour + First Action = Silent"
+        },
+        {
+          "shot": "kross_fly_on_wall",
+          "say": "For pure emotional chatter, Ethan Kross recommends 'fly-on-the-wall' third-person journaling—describing the argument using your own name to cool limbic heat.",
+          "show": "Third-person journaling cools emotion"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "title": "The 4-Step Tab Closer Protocol",
+      "sentences": [
+        {
+          "shot": "rehook_four_steps",
+          "say": "So how do you close both unfinished tasks and emotional replays in under ten minutes before your head hits the pillow?",
+          "show": "LATE RE-HOOK: Close all tabs in 10 min"
+        },
+        {
+          "shot": "step1_brain_dump",
+          "say": "Step One: Run a three-minute Paper Shutdown—dump every nagging thought onto physical paper outside your bedroom with zero neat formatting.",
+          "show": "STEP 1 · 3-min Paper Brain Dump"
+        },
+        {
+          "shot": "step2_triage_three",
+          "say": "Step Two: Tag every item with one of three verdicts—Do Tomorrow at a specific hour, Park in a dated Friday list, or Drop Forever.",
+          "show": "STEP 2 · Do (Time) · Park (Date) · Drop"
+        },
+        {
+          "shot": "step3_worry_window",
+          "say": "Step Three: Schedule a fifteen-minute Worry Window tomorrow afternoon; Penn State trials show postponing rumination to a fixed slot cuts nightly worry sharply.",
+          "show": "STEP 3 · Penn State 15-min Worry Window"
+        },
+        {
+          "shot": "borkovec_proof",
+          "say": "When a two AM thought pops up, you do not fight it—you tell your brain, 'Saved for four PM tomorrow,' and return to slow nasal exhales.",
+          "show": "Postponing beats fighting thoughts"
+        },
+        {
+          "shot": "step4_physiological_sigh",
+          "say": "Step Four: Pair that closed notebook with two physiological sighs—double inhale through the nose, long slow exhale—to drop heart rate and shift into rest.",
+          "show": "STEP 4 · Double-inhale physiological sigh"
+        },
+        {
+          "shot": "no_phone_nightstand",
+          "say": "Keep the phone across the hallway like we wired in Episode Five so a glowing screen never reopens forty fresh tabs at midnight.",
+          "show": "Hallway charger seals closed tabs"
+        },
+        {
+          "shot": "morning_clarity",
+          "say": "When you wake up, your mind enters deep work cleanly because your prefrontal cortex did not spend eight hours babysitting unpaid waiter tickets.",
+          "show": "Wake up with zero mental static"
+        },
+        {
+          "shot": "step1_zero_judgment",
+          "say": "Do not organize while dumping—empty every half-baked errand, text, and annoyance out of your head onto one messy page first.",
+          "show": "Dump messy first · Sort second"
+        },
+        {
+          "shot": "step2_drop_permission",
+          "say": "Give yourself explicit permission to cross off three low-value obligations forever; an intentionally dropped loop stops pinging completely.",
+          "show": "Dropping a loop also grants closure"
+        },
+        {
+          "shot": "step3_penn_state_stat",
+          "say": "Thomas Borkovec's Penn State trials showed that confining worry to a single scheduled daytime window reduced nightly intrusive thoughts within one week.",
+          "show": "Scheduled worry cuts night noise"
+        },
+        {
+          "shot": "step4_co2_reset",
+          "say": "That long slow exhale activates the vagus nerve and slows heart rate within thirty seconds, signaling physically that today's shift is over.",
+          "show": "Long exhale triggers vagus calm"
+        },
+        {
+          "shot": "evening_ritual_lock",
+          "say": "Repeat that same ten-minute shutdown at the same desk lamp each night so your brain associates closing the notebook with shutting down work.",
+          "show": "Notebook close = Workday over cue"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "title": "When Closed Loops Expose Ego Battles & Next Episode",
+      "sentences": [
+        {
+          "shot": "quiet_mind_payoff",
+          "say": "Closing open loops every evening turns mental noise from an uncontrollable storm into a simple nightly maintenance habit.",
+          "show": "Nightly shutdown clears mental RAM"
+        },
+        {
+          "shot": "bridge_ego_debates",
+          "say": "Wait—have you ever noticed that the loudest midnight loops are often arguments where you desperately wanted to prove someone else wrong?",
+          "show": "Wait: Why do debates loop so hard?"
+        },
+        {
+          "shot": "wrong_feels_right",
+          "say": "Why does your brain double down on a shaky opinion, dismiss obvious evidence, and feel a strange rush of victory even when you are completely wrong?",
+          "show": "Why being wrong feels like winning"
+        },
+        {
+          "shot": "bridge_ep09",
+          "say": "In Episode Nine, we dissect the Dunning-Kruger Illusion and Motivated Reasoning—why your brain rewards defending errors with dopamine, and how to build a Scout Mindset.",
+          "show": "NEXT: Why Being Wrong Feels Right (EP09)"
+        },
+        {
+          "shot": "morning_fresh_ram",
+          "say": "When you wake with zero midnight chatter, you protect both your emotional mood and the myelin-building sleep cycles from Episode Six.",
+          "show": "Clean sleep protects myelin gains"
+        },
+        {
+          "shot": "ego_loop_bridge",
+          "say": "Yet if you pay close attention during your evening brain dump, you will notice one stubborn category of thoughts that resists logic altogether.",
+          "show": "One loop resists pure logic"
+        },
+        {
+          "shot": "sleep_depth_win",
+          "say": "When your nervous system trusts that every open tab is safely written down outside your skull, slow-wave sleep deepens and repairs memory effortlessly.",
+          "show": "Closed tabs deepen slow-wave sleep"
+        },
+        {
+          "shot": "closing_summary_ep08",
+          "say": "Three minutes on paper, one concrete next time, and two slow sighs—that simple shutdown turns off all forty-seven midnight tabs tonight.",
+          "show": "3-min dump · Concrete plan · 2 sighs"
+        },
+        {
+          "shot": "pride_over_truth",
+          "say": "Why does your brain feel a rush of pride when defending a bad argument—even after facts quietly prove you wrong?",
+          "show": "Why defending errors feels good"
+        }
+      ]
+    }
+  ]
+}

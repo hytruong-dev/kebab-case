@@ -1,0 +1,335 @@
+{
+  "voice": {
+    "engine": "kokoro",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "tempo": 1.12
+  },
+  "chapters": [
+    {
+      "id": "c1",
+      "title": "The 2-Second Silent Verdict",
+      "sentences": [
+        {
+          "shot": "hook_two_sec_room",
+          "say": "Before you finish saying hello in a meeting or on a first call, every brain in that room has already graded your status, competence, and authority.",
+          "show": "Judged before finishing hello"
+        },
+        {
+          "shot": "hook_ideas_ignored",
+          "say": "That is why your clearest argument gets brushed aside—until a louder colleague repeats the exact same point ten minutes later and earns nods.",
+          "show": "Same idea · Different reaction"
+        },
+        {
+          "shot": "hook_halo_system",
+          "say": "People are not consciously dismissing your logic; their brains are running two ancient shortcuts called Thin-Slicing and the Halo Effect.",
+          "show": "Thin-Slicing + The Halo Effect"
+        },
+        {
+          "shot": "hook_promise",
+          "say": "In the next ten minutes, we unpack Harvard's two-second judgment study, Michigan's professor Halo test, and five tiny habits quietly leaking your power daily.",
+          "show": "Harvard 2s Study · 5 Silent Power Leaks"
+        },
+        {
+          "shot": "hook_not_arrogance",
+          "say": "Fixing this does not require acting fake, dominating rooms, or copying loud alpha stereotypes that immediately trigger social distrust.",
+          "show": "Calm clarity > Fake dominance"
+        },
+        {
+          "shot": "hook_cost_career",
+          "say": "Leave these micro-leaks unchecked, however, and you keep working twice as hard for half the credit, respect, and listening time you already earned.",
+          "show": "2× work for 0.5× credit"
+        },
+        {
+          "shot": "hook_video_box",
+          "say": "Notice it happens faster on video calls too—before your slides even finish loading, silent tone and posture decide whether colleagues lean in or skim emails.",
+          "show": "2s snap verdict hits video calls too"
+        },
+        {
+          "shot": "hook_roadmap_halo",
+          "say": "Let's walk inside the cognitive shortcut behind those first two seconds—and expose every subtle habit quietly shrinking your perceived standing.",
+          "show": "Inside the 2-second social filter"
+        },
+        {
+          "shot": "hook_open_loop",
+          "say": "Let's look inside the first two seconds of human perception to see what strangers notice before a single spreadsheet or credential appears.",
+          "show": "What strangers see in 2.0s"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "title": "Harvard Thin-Slicing & Michigan Halo Proof",
+      "sentences": [
+        {
+          "shot": "ambady_1993",
+          "say": "In nineteen ninety-three, Harvard psychologists Nalini Ambady and Robert Rosenthal showed college students silent video clips lasting just ten, five, and even two seconds.",
+          "show": "Ambady & Rosenthal (Harvard, 1993)"
+        },
+        {
+          "shot": "two_second_match",
+          "say": "Astonishingly, strangers watching two-second mute clips rated teachers almost identically to real students who had spent an entire semester inside their classrooms.",
+          "show": "2-second mute clip ≈ full semester"
+        },
+        {
+          "shot": "zero_audio_cues",
+          "say": "With zero words, zero slides, and zero credentials audible, two seconds of posture, pace, and facial ease predicted end-of-year scores accurately.",
+          "show": "Zero words needed · Snap verdict formed"
+        },
+        {
+          "shot": "nisbett_wilson_1977",
+          "say": "Sixteen years earlier at Michigan, Richard Nisbett and Timothy Wilson exposed how that split-second impression warps every trait that follows.",
+          "show": "Nisbett & Wilson (Michigan, 1977)"
+        },
+        {
+          "shot": "belgian_professor",
+          "say": "Students watched the exact same Belgian lecturer record two videos: one warm and unhurried, the other cold, rushed, and mildly irritated.",
+          "show": "Same lecturer · Warm vs Cold reel"
+        },
+        {
+          "shot": "halo_distortion",
+          "say": "When asked afterward about his physical appearance, accent clarity, and intelligence, students praised the warm version across every unrelated category.",
+          "show": "Warm Halo lifted unrelated scores"
+        },
+        {
+          "shot": "horn_effect_flip",
+          "say": "Conversely, students viewing the tense reel rated his identical accent harsher and his identical suit sloppier, despite never noticing they were biased.",
+          "show": "Cold Horn dragged every trait down"
+        },
+        {
+          "shot": "blind_to_bias",
+          "say": "Most revealing of all, students insisted their judgment of his accent had nothing to do with his warmth—their brains hid the shortcut completely.",
+          "show": "Brains deny the Halo bias"
+        },
+        {
+          "shot": "asch_central_traits",
+          "say": "Pioneer Solomon Asch showed back in nineteen forty-six that a single central cue like warmth or composure reorganizes the entire personality sketch around it.",
+          "show": "Solomon Asch (1946): Central traits"
+        },
+        {
+          "shot": "energy_saving_brain",
+          "say": "Why does System One gamble so heavily on two seconds? Because scanning every coworker from scratch burns precious metabolic glucose all day long.",
+          "show": "Halo saves cognitive energy"
+        },
+        {
+          "shot": "thorndike_1920",
+          "say": "Psychologist Edward Thorndike first named this spillover effect in nineteen twenty when military officers rated soldiers identically high or low across completely unrelated skills.",
+          "show": "Edward Thorndike (1920): Coined Halo Effect"
+        },
+        {
+          "shot": "silence_reads_truth",
+          "say": "In job interviews and client pitches, evaluators reach ninety percent of their gut impression long before the structured analytical questions ever begin.",
+          "show": "90% of gut score forms early"
+        },
+        {
+          "shot": "first_second_multiplier",
+          "say": "That first impression becomes a lens filter: strong calm signals multiply your later competence, while nervous leaks quietly discount brilliant ideas.",
+          "show": "Lens filter multiplies or discounts"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "title": "5 Tiny Habits Silently Leaking Your Power",
+      "sentences": [
+        {
+          "shot": "rehook_five_leaks",
+          "say": "So if intelligent people carry great ideas inside, which five micro-habits silently turn that two-second Halo upside down without them realizing?",
+          "show": "RE-HOOK: 5 silent status leaks"
+        },
+        {
+          "shot": "leak1_apologize",
+          "say": "Leak One: Pre-emptive apologizing—opening an email with 'Sorry to bother you' or whispering 'Excuse me, stupid question' frames your contribution as an intrusion.",
+          "show": "LEAK 1 · Pre-emptive apologies"
+        },
+        {
+          "shot": "apology_cost",
+          "say": "Notice the subtle trade: apologizing when no harm occurred begs forgiveness for taking up space, lowering perceived authority before you present data.",
+          "show": "Unneeded 'sorry' drops authority"
+        },
+        {
+          "shot": "leak2_hedging",
+          "say": "Leak Two: Hedging qualifiers and upward inflection—packing sentences with 'I just think, maybe, kinda' and turning calm statements into hesitant questions.",
+          "show": "LEAK 2 · 'Just / Maybe' + Uptalk"
+        },
+        {
+          "shot": "linguistics_uptalk",
+          "say": "Linguistic studies find excessive fillers and rising pitch endings signal internal doubt, inviting listeners to interrupt mid-sentence.",
+          "show": "Rising pitch invites interruptions"
+        },
+        {
+          "shot": "leak3_fear_pause",
+          "say": "Leak Three: Sprinting to fill two seconds of silence—the moment someone asks a sharp question, anxious speakers rush in at one hundred eighty words per minute.",
+          "show": "LEAK 3 · Sprinting past silence"
+        },
+        {
+          "shot": "rushing_cortisol",
+          "say": "Under threat, adrenaline tightens vocal cords and accelerates speech rate, broadcasting unconsciously that you are pleading for rapid approval.",
+          "show": "Rushed tempo signals stress"
+        },
+        {
+          "shot": "leak4_overexplain",
+          "say": "Leak Four: Over-explaining simple boundaries—instead of saying 'Thursday won't work; let's try Friday,' insecure brains attach a four-sentence defense trial.",
+          "show": "LEAK 4 · Defending simple 'No's"
+        },
+        {
+          "shot": "self_defense_trial",
+          "say": "Psychologically, only people unsure of their standing furnish three unrequested alibis for a normal schedule boundary.",
+          "show": "Three alibis imply weak standing"
+        },
+        {
+          "shot": "leak5_fidget_shrink",
+          "say": "Leak Five: Micro-shrinking before speaking—glancing around to ask unspoken permission, crossing arms tight, or retracting your point the second someone frowns.",
+          "show": "LEAK 5 · Scanning for permission"
+        },
+        {
+          "shot": "treadmill_compliance",
+          "say": "Together, these five habits tell every nervous system across the table: 'Discount me softly—I already expect to lose.'",
+          "show": "Micro-leaks invite discounting"
+        },
+        {
+          "shot": "micro_qualifier_cost",
+          "say": "Notice that a single apologetic qualifier inside a written slide title can cut how confidently teammates champion your recommendation later.",
+          "show": "Hedges shrink team buy-in later"
+        },
+        {
+          "shot": "breathless_rush_pitch",
+          "say": "When you rush through your best finding without breathing at punctuation marks, listeners assume the speaker expects disagreement any second.",
+          "show": "No pauses = Expecting rejection"
+        },
+        {
+          "shot": "head_nod_excess",
+          "say": "Excessive submissive nodding while pitching a neutral proposal signals nervous pleading instead of calm conviction.",
+          "show": "Over-nodding signals anxious pleading"
+        },
+        {
+          "shot": "spotlight_overlap",
+          "say": "Remember Episode Seven: because your internal spotlight worries about keeping everyone comfortable, you volunteer low-status signals unprompted.",
+          "show": "Spotlight anxiety feeds power leaks"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "title": "5 Calm Authority Calibration Shifts",
+      "sentences": [
+        {
+          "shot": "rehook_calm_flip",
+          "say": "Notice the hidden trap here: trying to act loud, rigid, or aggressive backfires fast—so how do quiet people seal all five leaks naturally?",
+          "show": "LATE RE-HOOK: Calm authority flips"
+        },
+        {
+          "shot": "fix1_gratitude_swap",
+          "say": "Shift One: Run the Gratitude Swap—every time your thumb types 'Sorry I'm late' or 'Sorry to bother you,' replace it with 'Thank you for your patience' or direct greeting.",
+          "show": "SHIFT 1 · Swap 'Sorry' → 'Thank you'"
+        },
+        {
+          "shot": "gratitude_status",
+          "say": "Appreciation elevates both people symmetrically without shrinking your position or blaming anyone else.",
+          "show": "Mutual respect > Self-shrinking"
+        },
+        {
+          "shot": "fix2_clean_period",
+          "say": "Shift Two: Land statements cleanly downward—delete 'just,' 'actually,' and 'does that make sense,' and drop your vocal pitch gently on the final word.",
+          "show": "SHIFT 2 · Delete 'just' · Land downward"
+        },
+        {
+          "shot": "cialdini_pre_suasion",
+          "say": "Robert Cialdini's Pre-Suasion research proves how clean, unhedged opening frames prime listeners to treat the very next claim as weighty.",
+          "show": "Cialdini: Clean framing primes weight"
+        },
+        {
+          "shot": "fix3_two_sec_pause",
+          "say": "Shift Three: Take a silent two-second Crown Pause before answering tough questions—breathe once through your nose, look calmly, then speak ten percent slower.",
+          "show": "SHIFT 3 · 2-second calm pause first"
+        },
+        {
+          "shot": "pause_confidence",
+          "say": "Calm silence signals your brain is actually thinking rather than defending; high-status speakers own pauses without rushing to apologize.",
+          "show": "Pause = Confidence in processing"
+        },
+        {
+          "shot": "fix4_verdict_first",
+          "say": "Shift Four: Lead with the verdict, keep justification brief—state 'Friday at ten works best for this sprint' and stop talking cleanly afterward.",
+          "show": "SHIFT 4 · Verdict first · Stop cleanly"
+        },
+        {
+          "shot": "economy_of_words",
+          "say": "When you trust one clean sentence to stand on its own legs, people lean forward instead of tuning out defensive noise.",
+          "show": "Few clean words pull focus in"
+        },
+        {
+          "shot": "fix5_open_warmth",
+          "say": "Shift Five: Pair steady posture with relaxed warmth—Ambady's two-second winners were never robotic; they combined relaxed shoulders with genuine curiosity.",
+          "show": "SHIFT 5 · Calm posture + Warm eye contact"
+        },
+        {
+          "shot": "amy_warmth_trust",
+          "say": "Princeton researcher Susan Fiske proved charisma needs both Competence and Warmth—strength without warmth reads threatening, warmth without strength gets ignored.",
+          "show": "Susan Fiske: Warmth × Competence"
+        },
+        {
+          "shot": "silence_power_shift",
+          "say": "In negotiation labs, confident bargainers comfortably tolerate three full seconds of quiet air after naming a fair number—never rushing to bid against themselves.",
+          "show": "Calm negotiators hold 3s silence"
+        },
+        {
+          "shot": "vocal_chest_drop",
+          "say": "Taking one relaxed exhale through your mouth right before speaking drops vocal tension naturally and gives everyday phrasing effortless warmth.",
+          "show": "Exhale before speaking drops tension"
+        },
+        {
+          "shot": "boundary_no_padding",
+          "say": "Practicing short, polite calendar boundaries builds deeper long-term respect because teammates quickly recognize your time carries real structure.",
+          "show": "Clean boundaries build team respect"
+        },
+        {
+          "shot": "record_ten_seconds",
+          "say": "Test this tonight: record yourself explaining one work project for thirty seconds, delete every filler hedge, and watch your presence transform on playback.",
+          "show": "Test: 30s self-recording audit"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "title": "From First Impressions to Herd Conformity",
+      "sentences": [
+        {
+          "shot": "calm_room_payoff",
+          "say": "When all five silent leaks are sealed, meetings require half the repetition because the initial two-second Halo now works in your favor.",
+          "show": "Halo works FOR your ideas"
+        },
+        {
+          "shot": "s3_map_open",
+          "say": "Welcome to Season Three of CurioShift, where we decode social dynamics, status illusions, and the hidden forces shaping how groups think.",
+          "show": "Season 3 · Social Power & Influence"
+        },
+        {
+          "shot": "room_compound_week",
+          "say": "Across thirty normal meetings, owning the opening two seconds compounds into cleaner leadership opportunities with less emotional exhaustion.",
+          "show": "Calm presence compounds across 30 rooms"
+        },
+        {
+          "shot": "wait_crowd_pressure",
+          "say": "Wait—even once you carry calm personal authority into a room, what happens when six colleagues or an entire social feed confidently insists a lie is true?",
+          "show": "WAIT: What when a whole crowd is wrong?"
+        },
+        {
+          "shot": "asch_teaser_visual",
+          "say": "Why would seventy-five percent of intelligent adults look at a line that is obviously too short and agree out loud with the crowd anyway?",
+          "show": "75% conformed to an obvious lie"
+        },
+        {
+          "shot": "berns_fmri_teaser",
+          "say": "Shockingly, brain scans show they are not even pretending—their visual cortex literally bends perception until the crowd's falsehood starts looking real.",
+          "show": "Visual cortex warps under crowd pressure"
+        },
+        {
+          "shot": "bridge_ep12",
+          "say": "In Episode Twelve, we uncover the Herd Conformity Trap and Subtle Manipulation—plus three diagnostic questions that protect independent judgment anywhere.",
+          "show": "NEXT: Herd Conformity Trap (EP12)"
+        }
+      ]
+    }
+  ]
+}

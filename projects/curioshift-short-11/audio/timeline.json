@@ -1,0 +1,115 @@
+{
+ "total": 43.284,
+ "items": [
+  {
+   "id": "s11_01",
+   "chapter": "s11",
+   "chapterTitle": "[SHORT_11]",
+   "first": true,
+   "shot": "s11_01_hook",
+   "show": "GRADED IN|2.0 SECONDS.",
+   "start": 0.12,
+   "dur": 3.632,
+   "file": "vo/s11_01.wav"
+  },
+  {
+   "id": "s11_02",
+   "chapter": "s11",
+   "chapterTitle": "[SHORT_11]",
+   "first": false,
+   "shot": "s11_02_harvard",
+   "show": "HARVARD 1993:|MUTE 2-SEC CLIP.",
+   "start": 3.932,
+   "dur": 4.79,
+   "file": "vo/s11_02.wav"
+  },
+  {
+   "id": "s11_03",
+   "chapter": "s11",
+   "chapterTitle": "[SHORT_11]",
+   "first": false,
+   "shot": "s11_03_halo",
+   "show": "ONE HALO FLIPS|ALL CREDIBILITY.",
+   "start": 8.902,
+   "dur": 4.329,
+   "file": "vo/s11_03.wav"
+  },
+  {
+   "id": "s11_04",
+   "chapter": "s11",
+   "chapterTitle": "[SHORT_11]",
+   "first": false,
+   "shot": "s11_04_leak1",
+   "show": "LEAK 1 ·|'SORRY TO BOTHER'",
+   "start": 13.411,
+   "dur": 3.752,
+   "file": "vo/s11_04.wav"
+  },
+  {
+   "id": "s11_05",
+   "chapter": "s11",
+   "chapterTitle": "[SHORT_11]",
+   "first": false,
+   "shot": "s11_05_leak2",
+   "show": "LEAK 2 ·|HEDGING + UPTALK.",
+   "start": 17.343,
+   "dur": 4.184,
+   "file": "vo/s11_05.wav"
+  },
+  {
+   "id": "s11_06",
+   "chapter": "s11",
+   "chapterTitle": "[SHORT_11]",
+   "first": false,
+   "shot": "s11_06_leak3",
+   "show": "LEAK 3 ·|RUSHED TEMPO.",
+   "start": 21.706,
+   "dur": 3.889,
+   "file": "vo/s11_06.wav"
+  },
+  {
+   "id": "s11_07",
+   "chapter": "s11",
+   "chapterTitle": "[SHORT_11]",
+   "first": false,
+   "shot": "s11_07_fix1",
+   "show": "FIX 1 ·|THANK > SORRY.",
+   "start": 25.775,
+   "dur": 4.196,
+   "file": "vo/s11_07.wav"
+  },
+  {
+   "id": "s11_08",
+   "chapter": "s11",
+   "chapterTitle": "[SHORT_11]",
+   "first": false,
+   "shot": "s11_08_fix2",
+   "show": "FIX 2 ·|2-SECOND PAUSE.",
+   "start": 30.151,
+   "dur": 4.286,
+   "file": "vo/s11_08.wav"
+  },
+  {
+   "id": "s11_09",
+   "chapter": "s11",
+   "chapterTitle": "[SHORT_11]",
+   "first": false,
+   "shot": "s11_09_warm",
+   "show": "SAVE FOR NEXT|MEETING.",
+   "start": 34.618,
+   "dur": 4.929,
+   "file": "vo/s11_09.wav"
+  },
+  {
+   "id": "s11_10",
+   "chapter": "s11",
+   "chapterTitle": "[SHORT_11]",
+   "first": false,
+   "shot": "s11_10_cta",
+   "show": "5 POWER LEAKS|FULL VIDEO ↓",
+   "start": 39.726,
+   "dur": 3.377,
+   "file": "vo/s11_10.wav"
+  }
+ ]
+}

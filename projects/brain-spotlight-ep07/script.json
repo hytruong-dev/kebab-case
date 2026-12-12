@@ -1,0 +1,310 @@
+{
+  "voice": {
+    "engine": "kokoro",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "tempo": 1.12
+  },
+  "chapters": [
+    {
+      "id": "c1",
+      "title": "The Invisible Stage Illusion",
+      "sentences": [
+        {
+          "shot": "hook_awkward_room",
+          "say": "You walk into a room three minutes late, drop your keys once, and for the next two hours your chest feels like every single person is secretly replaying that mistake.",
+          "show": "1 tiny slip · 2 hours of dread"
+        },
+        {
+          "shot": "hook_social_drain",
+          "say": "You leave normal dinners, meetings, and coffee lines completely exhausted—not because people attacked you, but because performing for an imaginary jury burns massive energy.",
+          "show": "Social exhaustion without conflict"
+        },
+        {
+          "shot": "hook_not_shyness",
+          "say": "You are not broken or overly sensitive; your brain is running an ancient egocentric rendering glitch called the Spotlight Effect.",
+          "show": "The Spotlight Effect brain glitch"
+        },
+        {
+          "shot": "hook_promise",
+          "say": "In the next ten minutes, we unpack Cornell and UCLA neuroscience proving how little people actually notice you—and four fast resets to switch off social hyper-vigilance.",
+          "show": "Cornell + UCLA · 4 Social Resets"
+        },
+        {
+          "shot": "hook_cost_silence",
+          "say": "Until you calibrate that mental spotlight, it quietly shrinks your voice, blocks bold ideas in meetings, and drains your evening energy before real work begins.",
+          "show": "High self-awareness shrinks action"
+        },
+        {
+          "shot": "hook_zoom_call",
+          "say": "Even on a video call with twelve coworkers, you spend half the meeting staring at your own tiny corner thumbnail instead of listening to the speaker.",
+          "show": "Self-view box hijacks meeting focus"
+        },
+        {
+          "shot": "hook_roadmap",
+          "say": "Let's step inside the brain's social spotlight first to see why your nervous system insists every eye is locked onto you.",
+          "show": "Inside the brain's social spotlight"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "title": "Cornell's Barry Manilow Proof",
+      "sentences": [
+        {
+          "shot": "gilovich_2000",
+          "say": "In two thousand, Cornell psychologist Thomas Gilovich ran a delightfully awkward experiment that exposed how badly our social radar miscalculates reality.",
+          "show": "Thomas Gilovich (Cornell, 2000)"
+        },
+        {
+          "shot": "manilow_tshirt",
+          "say": "Students walked into a crowded room wearing an embarrassing bright-yellow Barry Manilow T-shirt, stayed briefly, and then estimated how many classmates noticed it.",
+          "show": "Embarrassing shirt in crowded room"
+        },
+        {
+          "shot": "predicted_vs_actual",
+          "say": "The shirt wearers predicted roughly fifty percent of the room was staring at them—when in reality, fewer than twenty-three percent even registered the shirt.",
+          "show": "Predicted 50% vs Actual 23%"
+        },
+        {
+          "shot": "observer_anchor",
+          "say": "Even more surprising, when outside observers watched the same entrance, they guessed accurately—proving the distortion only happens inside the person wearing the spotlight.",
+          "show": "Observers saw reality · Self amplified it"
+        },
+        {
+          "shot": "ego_anchor_bias",
+          "say": "Psychologists call this anchoring and adjustment failure: because your own sensations sit at one hundred percent volume inside your skull, you assume everyone else hears them too.",
+          "show": "100% internal volume ≠ external view"
+        },
+        {
+          "shot": "savitsky_transparency",
+          "say": "Gilovich and Kenneth Savitsky later tested the Illusion of Transparency, where nervous speakers rated their anxiety as painfully obvious while audiences barely detected a flicker.",
+          "show": "Savitsky: Illusion of Transparency"
+        },
+        {
+          "shot": "audience_busy_brain",
+          "say": "Why do people miss your slip-ups so easily? Because every person in that room is staring into their own private spotlight, worrying about their own hair, rent, and next sentence.",
+          "show": "Everyone stares at their own stage"
+        },
+        {
+          "shot": "half_second_forget",
+          "say": "What feels like a permanent stain on your reputation lasts roughly two seconds in someone else's working memory before their next notification erases it completely.",
+          "show": "2-second memory in others' minds"
+        },
+        {
+          "shot": "bad_hair_day_test",
+          "say": "In follow-up bad-hair-day tests, participants felt twice as judged as reality, confirming our self-monitoring cortex systematically doubles perceived social scrutiny.",
+          "show": "Brain doubles perceived judgment"
+        },
+        {
+          "shot": "savitsky_speech_stat",
+          "say": "In Savitsky's public-speaking trial, nervous speakers rated their visible shaking twice as high as observers sitting three feet away ever noticed.",
+          "show": "Speakers rated anxiety 2× higher"
+        },
+        {
+          "shot": "illusion_of_asymmetry",
+          "say": "You experience every racing heartbeat and sweaty palm from the inside, while observers only see a calm posture and a normal voice.",
+          "show": "Racing pulse stays invisible outside"
+        },
+        {
+          "shot": "cocktail_party_focus",
+          "say": "In a noisy room, people barely retain twenty percent of your clothes or phrasing because their own working memory is busy scanning for food, status, and safety.",
+          "show": "Others' working memory is already full"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "title": "Why Social Pain Feels Like Physical Fire",
+      "sentences": [
+        {
+          "shot": "rehook_why_hurts",
+          "say": "Wait—if nobody is actually watching closely, why does a tiny awkward pause or unanswered text still feel like a physical punch in the stomach?",
+          "show": "RE-HOOK: Why does it still HURT?"
+        },
+        {
+          "shot": "tribe_survival_math",
+          "say": "For ninety-nine percent of human history, being rejected by a tribe of one hundred fifty people meant losing food, shelter, and protection overnight.",
+          "show": "Ancestral exile = physical death"
+        },
+        {
+          "shot": "eisenberger_ucla",
+          "say": "UCLA neuroscientist Naomi Eisenberger scanned brains during social exclusion and found the dorsal anterior cingulate cortex—the same alarm region triggered by physical pain.",
+          "show": "Naomi Eisenberger (UCLA): dACC pain"
+        },
+        {
+          "shot": "cyberball_scan",
+          "say": "Even when participants knew they were tossing a digital ball with strangers on a screen, being left out lit up somatic distress circuits within milliseconds.",
+          "show": "Even trivial exclusion fires pain alarm"
+        },
+        {
+          "shot": "prefrontal_exhaustion",
+          "say": "Every time you enter a social space, your brain spins up an invisible PR department trying to predict what thirty different faces are thinking every three seconds.",
+          "show": "Invisible PR simulation burns RAM"
+        },
+        {
+          "shot": "self_monitoring_tax",
+          "say": "Running two threads at once—speaking normally while watching yourself from the ceiling—splits working memory just like the attention residue trap from Episode Three.",
+          "show": "Self-watching splits working memory"
+        },
+        {
+          "shot": "camera_lens_trap",
+          "say": "Instead of listening to the person in front of you, your mental camera stays flipped inward like a selfie lens checking for micro-flaws.",
+          "show": "Selfie-lens focus traps anxiety"
+        },
+        {
+          "shot": "safety_behaviors",
+          "say": "Worse, subtle safety behaviors like rehearsing every sentence twice or hiding behind your phone tell your amygdala the room is genuinely dangerous.",
+          "show": "Hiding confirms false threat"
+        },
+        {
+          "shot": "dunbar_150_group",
+          "say": "Anthropologist Robin Dunbar showed human brains evolved inside tight bands of roughly one hundred fifty people where reputation literally decided survival.",
+          "show": "Dunbar's 150-person survival tribe"
+        },
+        {
+          "shot": "modern_city_mismatch",
+          "say": "Your ancient amygdala still treats five hundred strangers on a subway or ten thousand viewers online like the exact same life-or-death village council.",
+          "show": "Ancient alarm fires in modern crowds"
+        },
+        {
+          "shot": "cortisol_after_party",
+          "say": "That is why replaying a five-second greeting on the drive home floods your bloodstream with stress hormones long after everyone else went to sleep.",
+          "show": "Post-event replay spikes cortisol"
+        },
+        {
+          "shot": "avoidance_shrinks_world",
+          "say": "Every time you stay silent in a meeting to avoid looking foolish, you reinforce the brain's false belief that speaking up is physically unsafe.",
+          "show": "Silence reinforces false social fear"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "title": "The Spotlight Calibration Protocol",
+      "sentences": [
+        {
+          "shot": "rehook_flip_lens",
+          "say": "So how do you switch off that exhausting inner camera in the middle of a real conversation—without faking fake extrovert confidence?",
+          "show": "LATE RE-HOOK: Switch off the camera"
+        },
+        {
+          "shot": "step1_flip_outward",
+          "say": "Reset One: Flip the camera lens outward within five seconds of entering any room by hunting for two concrete details about the other person.",
+          "show": "STEP 1 · Flip camera outward in 5s"
+        },
+        {
+          "shot": "curiosity_over_ego",
+          "say": "Brain scans show genuine outward curiosity and self-conscious rumination compete for the exact same attentional bandwidth; you cannot run both at full power.",
+          "show": "Curiosity starves self-consciousness"
+        },
+        {
+          "shot": "step2_name_the_spotlight",
+          "say": "Reset Two: Label the illusion silently—tell yourself, 'My brain is doubling the twenty-three percent rule right now'—which engages prefrontal regulation immediately.",
+          "show": "STEP 2 · Name the 23% spotlight rule"
+        },
+        {
+          "shot": "kross_distanced_talk",
+          "say": "University of Michigan research by Ethan Kross found that shifting from first-person panic to third-person observation drops social threat reactivity dramatically.",
+          "show": "Ethan Kross: Distanced self-talk"
+        },
+        {
+          "shot": "step3_micro_flaw",
+          "say": "Reset Three: Drop one small, harmless imperfection on purpose—admit you forgot a word or smile after stumbling—to trigger what psychologists call the Pratfall Effect.",
+          "show": "STEP 3 · Pratfall Effect builds warmth"
+        },
+        {
+          "shot": "pratfall_aronson",
+          "say": "Elliot Aronson's classic study showed competent people actually become noticeably more likable after a small human slip because perfection reads as cold and guarded.",
+          "show": "Aronson: Small flaws boost likability"
+        },
+        {
+          "shot": "step4_five_year_rule",
+          "say": "Reset Four: Run the Five-Year Filter—ask whether anyone in this room will remember this exact sentence five days from now, let alone five years.",
+          "show": "STEP 4 · 5-Day & 5-Year filter"
+        },
+        {
+          "shot": "benjamin_franklin_flip",
+          "say": "People rarely remember your exact phrasing; they remember how relaxed and present they felt while standing beside you.",
+          "show": "Presence beats polished perfection"
+        },
+        {
+          "shot": "step1_two_questions",
+          "say": "Ask two concrete questions about their work or perspective—instantly shifting neural blood flow from self-referential midline cortex into active listening.",
+          "show": "2 curious questions kill self-focus"
+        },
+        {
+          "shot": "step2_spotlight_math",
+          "say": "Remind yourself that seventy-seven percent of the room did not even register the tiny slip you are currently agonizing over.",
+          "show": "77% of the room missed the slip"
+        },
+        {
+          "shot": "step3_warm_openness",
+          "say": "Laughing lightly at a minor stumble signals psychological safety, inviting everyone else in the room to drop their armor too.",
+          "show": "Light humor relaxes the whole room"
+        },
+        {
+          "shot": "step4_ten_ten_ten",
+          "say": "Suzy Welch's Ten-Ten-Ten rule pairs cleanly here: will this awkward pause matter in ten days, ten months, or ten years?",
+          "show": "10-10-10 Rule: 10 days · 10 months · 10 years"
+        },
+        {
+          "shot": "exposure_rewires",
+          "say": "Each time you speak slightly imperfectly and survive unharmed, your amygdala deletes a layer of false social threat through prediction error.",
+          "show": "Imperfect reps erase false threat"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "title": "Reclaiming Social Battery & Next Loop",
+      "sentences": [
+        {
+          "shot": "quiet_room_win",
+          "say": "Within one week of flipping the lens outward, normal conversations stop feeling like stage auditions and your evening energy returns intact.",
+          "show": "Social battery stays charged"
+        },
+        {
+          "shot": "s2_arc_open",
+          "say": "Welcome to Season Two of CurioShift, where we map the invisible social illusions and cognitive traps running quietly outside your awareness.",
+          "show": "Season 2 · Social & Cognitive Traps"
+        },
+        {
+          "shot": "bridge_night_noise",
+          "say": "Yet even after you leave the room, get into pajamas, and turn off every light, why does your brain still refuse to go quiet at two AM?",
+          "show": "Wait: Why won't 2 AM brain shut off?"
+        },
+        {
+          "shot": "zeigarnik_teaser",
+          "say": "Why can you remember a tiny unfinished argument or half-written email at midnight far louder than twenty big wins you already finished?",
+          "show": "Unfinished loops scream loudest"
+        },
+        {
+          "shot": "bridge_ep08",
+          "say": "In Episode Eight, we uncover the Zeigarnik Noise Trap—why open mental loops hijack your Default Mode Network at night and how to close all forty-seven tabs before sleep.",
+          "show": "NEXT: The Zeigarnik Noise Trap (EP08)"
+        },
+        {
+          "shot": "confident_presence",
+          "say": "You do not need to become the loudest person in the room—just someone whose energy belongs to the moment instead of an imaginary jury.",
+          "show": "Presence > Imaginary jury"
+        },
+        {
+          "shot": "s2_social_freedom",
+          "say": "And once you turn down the external stage lights, you recover hours of evening bandwidth for deep creative work.",
+          "show": "Reclaim hours of evening energy"
+        },
+        {
+          "shot": "open_loop_transition",
+          "say": "Notice how quickly your attention shifts from what people thought of you at dinner to what you still have not finished at work.",
+          "show": "Social worry → Unfinished work loops"
+        },
+        {
+          "shot": "preview_ep08_47_tabs",
+          "say": "Why do unfinished obligations hijack your quiet bedroom ceiling like forty-seven glowing browser tabs?",
+          "show": "47 glowing tabs above your pillow"
+        }
+      ]
+    }
+  ]
+}

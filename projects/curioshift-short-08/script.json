@@ -1,0 +1,66 @@
+{
+  "voice": {
+    "engine": "kokoro",
+    "voice": "am_michael",
+    "speed": 1.14,
+    "tempo": 1.08
+  },
+  "chapters": [
+    {
+      "id": "s8",
+      "title": "[SHORT_08]",
+      "sentences": [
+        {
+          "shot": "s8_01_hook",
+          "say": "Here is why your brain replays tiny mistakes at two in the morning.",
+          "show": "WHY YOUR BRAIN|LOOPS AT 2 AM."
+        },
+        {
+          "shot": "s8_02_waiter",
+          "say": "In nineteen twenty-seven, Bluma Zeigarnik noticed waiters only remembered unpaid orders.",
+          "show": "UNPAID ORDERS|STAYED LOCKED IN."
+        },
+        {
+          "shot": "s8_03_2x",
+          "say": "Once the bill was paid, memory erased—because unfinished loops ping twice as loud.",
+          "show": "OPEN LOOPS PING|2× LOUDER."
+        },
+        {
+          "shot": "s8_04_night",
+          "say": "At midnight, quiet rooms hand the microphone to all forty-seven open tabs.",
+          "show": "47 OPEN TABS|HIJACK 2 AM."
+        },
+        {
+          "shot": "s8_05_fsu",
+          "say": "Florida State researchers found you do not even need to finish the task tonight.",
+          "show": "YOU DON'T NEED|TO FINISH TONIGHT."
+        },
+        {
+          "shot": "s8_06_plan",
+          "say": "Simply writing a specific time and next step shuts the brain alarm right off.",
+          "show": "CONCRETE PLAN =|ALARM TURNS OFF."
+        },
+        {
+          "shot": "s8_07_dump",
+          "say": "Do a three-minute paper shutdown outside your bed before lights out.",
+          "show": "3-MINUTE PAPER|BRAIN DUMP."
+        },
+        {
+          "shot": "s8_08_worry",
+          "say": "Park leftover worries into a fixed fifteen-minute slot tomorrow afternoon.",
+          "show": "SAVE WORRIES FOR|4 PM TOMORROW."
+        },
+        {
+          "shot": "s8_09_sigh",
+          "say": "Finish with two slow physiological sighs and leave your phone in the hall.",
+          "show": "2 SLOW SIGHS|CLEAR RAM."
+        },
+        {
+          "shot": "s8_10_cta",
+          "say": "Watch the full Zeigarnik Noise Trap episode on CurioShift below.",
+          "show": "FULL 2 AM RESET|ON CURIOSHIFT ↓"
+        }
+      ]
+    }
+  ]
+}

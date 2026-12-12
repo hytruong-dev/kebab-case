@@ -1,0 +1,42 @@
+{
+ "intro": "The attached image shows the MASCOT and exact flat 2D vector art style. We will generate 24 separate illustration assets for EP11 about Thin-Slicing, The Halo Effect & 5 Subtle Power Leaks. One image per message, NO TEXT anywhere.",
+ "chat": "https://gemini.google.com/app/60d6f03fec417cd5",
+ "invariants": "STYLE for every image: flat 2D vector illustration, modern minimalist editorial infographic style (like Kurzgesagt), clean geometric shapes, crisp edges, subtle cel-shading, palette: deep navy #0F172A, slate #1E293B, warm amber #F59E0B, coral #F43F5E, off-white #F8FAFC, soft teal #2DD4BF, sky blue #38BDF8.",
+ "refs": [
+  "projects/brain-procrastination-ep01/assets/ref_mascot.png"
+ ],
+ "steps": [
+  [
+   "H1_two_second_halo",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Atmospheric dark navy conference room #0F172A: the charcoal-turtleneck mascot enters through frosted doors while three seated silhouettes silently stamp invisible amber and coral judgment rings within two seconds. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H2_ambady_warm_cold",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Clean split editorial diagram on deep navy #0F172A: on the left a calm warm-lit lecturer silhouette shines bright golden amber Halo waves; on the right a rushed stiff silhouette emits cracked coral static waves. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H3_five_power_leaks",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Dramatic visual metaphor on deep navy #0F172A: a glowing amber energy tank labeled silently by height cracks in five places leaking luminous streams downward while tiny megaphone speech bubbles float away. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H4_fiske_warm_strong",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Clean architectural infographic backdrop on deep navy #0F172A: two overlapping luminous rings—one teal ring of calm strength and one warm amber ring of relaxed warmth—glow brightly above a clean calm desk. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H5_crown_pause_calm",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Warm serene studio scene on deep navy #0F172A: the mascot stands relaxed with steady shoulders and soft golden spotlight halo while attentive colleagues lean forward listening calmly. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H6_crowd_line_ep12",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Atmospheric cliffhanger scene on deep navy #0F172A: six tall identical dark-slate silhouettes raise fingers pointing straight at a crooked coral line while the lone mascot stands questioning in the shadows. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "T1_thumb_silent_leak",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). YouTube thumbnail focal illustration on solid dark navy #0F172A: close-up on the right of the charcoal-turtleneck mascot looking shocked as glowing coral energy cracks and drains out of a golden Halo ring above his head, clean empty negative space on top left. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "T2_thumb_two_seconds",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). YouTube thumbnail focal illustration on solid dark navy #0F172A: giant dramatic glowing golden stopwatch stopped at two seconds magnifying the mascot's calm eye and a bright crimson judgment gauge, clean empty negative space on top left. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ]
+ ]
+}

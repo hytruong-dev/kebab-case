@@ -1,0 +1,42 @@
+{
+ "intro": "The attached image shows the MASCOT and exact flat 2D vector art style. We will generate 24 separate illustration assets for EP13 about Fake Rest, Functional Freeze & Nervous System Reset. One image per message, NO TEXT anywhere.",
+ "chat": "https://gemini.google.com/app/06cae66138e6051f",
+ "invariants": "STYLE for every image: flat 2D vector illustration, modern minimalist editorial infographic style (like Kurzgesagt), clean geometric shapes, crisp edges, subtle cel-shading, palette: deep navy #0F172A, slate #1E293B, warm amber #F59E0B, coral #F43F5E, off-white #F8FAFC, soft teal #2DD4BF, sky blue #38BDF8.",
+ "refs": [
+  "projects/brain-procrastination-ep01/assets/ref_mascot.png"
+ ],
+ "steps": [
+  [
+   "H1_couch_twelve_battery",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Atmospheric dark navy living room #0F172A: the charcoal-turtleneck mascot slumps exhausted on a slate sofa bathed in cold blue TV glare while a huge glowing coral brain battery above him is stuck flashing 12 percent. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H2_gas_brake_freeze",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Clean editorial cutaway metaphor on deep navy #0F172A: a sleek cross-section brain desk shows both a coral gas pedal and a coral emergency brake pressed down simultaneously while steam vents softly into the dark. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H3_glymphatic_night_wash",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Dramatic neuroscience diagram on deep navy #0F172A: luminous sky-blue and teal ocean wave currents washing calmly through shrinking brain cells inside a peaceful starry midnight silhouette. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H4_four_reset_gears",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Calm hopeful editorial workspace on deep navy #0F172A: four glowing luminous teal medallions—walking shoe, calm sleeping mask, tactile wooden craft bowl, and dimmed amber bedside lamp—arranged cleanly. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H5_recharged_morning",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Warm bright morning studio on deep navy #0F172A: the mascot sits alert and smiling beside a steaming mug and crisp notebook while his overhead brain battery glows solid emerald-teal at one hundred percent. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H6_cracked_trophy_ep14",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Atmospheric Season 3 cliffhanger on deep navy #0F172A: on a lonely desk sits a cracked golden A-plus school trophy casting a sharp shadow over the tense mascot staring at a blank white sheet. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "T1_thumb_fake_rest",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). YouTube thumbnail focal illustration on solid dark navy #0F172A: dramatic close-up of a glowing coral-red brain battery stuck near empty inside a hazy sleeping mascot silhouette above a dim couch, clean empty negative space on top left. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "T2_thumb_still_drained",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). YouTube thumbnail focal illustration on solid dark navy #0F172A: two contrasting neural toggle switches side by side—top red switch jammed at FREEZE pouring sparks, bottom bright teal switch sliding smoothly to RESET, clean empty negative space on top left. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ]
+ ]
+}

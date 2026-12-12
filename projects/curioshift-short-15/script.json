@@ -1,0 +1,66 @@
+{
+  "voice": {
+    "engine": "kokoro",
+    "voice": "am_michael",
+    "speed": 1.14,
+    "tempo": 1.08
+  },
+  "chapters": [
+    {
+      "id": "s15",
+      "title": "[SHORT_15]",
+      "sentences": [
+        {
+          "shot": "s15_01_hook",
+          "say": "Read the exact same page four times and remember almost zero afterward?",
+          "show": "RE-READ 4 TIMES·|RETAINED ZERO?"
+        },
+        {
+          "shot": "s15_02_fscan",
+          "say": "Vertical feeds rewire your visual cortex into rapid F-scanning that hates deep paragraphs.",
+          "show": "FEEDS TRAINED|F-SCAN CIRCUITS."
+        },
+        {
+          "shot": "s15_03_google",
+          "say": "Plus Columbia proved the Google Effect silently dumps facts brains expect phones to hold.",
+          "show": "GOOGLE EFFECT|DUMPS MEMORY."
+        },
+        {
+          "shot": "s15_04_meta",
+          "say": "A study of one hundred seventy-one thousand readers showed paper crushes screens on recall.",
+          "show": "171,000 READERS:|PAPER WINS."
+        },
+        {
+          "shot": "s15_05_step1",
+          "say": "Fix it fast: start a zero-shame two-minute timer beside one printed book page.",
+          "show": "STEP 1 ·|02:00 BOOK TIMER."
+        },
+        {
+          "shot": "s15_06_pen",
+          "say": "Trace a pen smoothly under each line so your eyes stop skipping ahead.",
+          "show": "STEP 2 ·|PEN PACER GUIDE."
+        },
+        {
+          "shot": "s15_07_recall",
+          "say": "Close the page for ten seconds after reading and recall one claim from memory.",
+          "show": "STEP 3 ·|10s CLOSED RECALL."
+        },
+        {
+          "shot": "s15_08_testing",
+          "say": "Active retrieval beats passive rereading by fifty percent one week later.",
+          "show": "RECALL BEATS|REREAD BY 50%."
+        },
+        {
+          "shot": "s15_09_save",
+          "say": "Try eight minutes tonight instead of mindless feeds. Save this two-minute reset.",
+          "show": "SAVE THIS|8-MIN REWIRE."
+        },
+        {
+          "shot": "s15_10_cta",
+          "say": "Watch the full Scroll-Broken Memory breakdown on CurioShift.",
+          "show": "MEMORY REWIRE|FULL VIDEO ↓"
+        }
+      ]
+    }
+  ]
+}

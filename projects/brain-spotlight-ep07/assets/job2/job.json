@@ -1,0 +1,46 @@
+{
+ "intro": "The attached image shows the MASCOT and exact flat 2D vector art style. We will generate 25 separate illustration assets for EP07 about The Spotlight Effect & Social Exhaustion. One image per message, NO TEXT anywhere.",
+ "chat": "https://gemini.google.com/app/e3865b4e728c83a8",
+ "invariants": "STYLE for every image: flat 2D vector illustration, modern minimalist editorial infographic style (like Kurzgesagt), clean geometric shapes, crisp edges, subtle cel-shading, palette: deep navy #0F172A, slate #1E293B, warm amber #F59E0B, coral #F43F5E, off-white #F8FAFC, soft teal #2DD4BF, sky blue #38BDF8.",
+ "refs": [
+  "projects/brain-procrastination-ep01/assets/ref_mascot.png"
+ ],
+ "steps": [
+  [
+   "T3_thumb_lens",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). YouTube thumbnail focal illustration on solid dark navy #0F172A: dramatic split face of the mascot—left side tangled in harsh red stage lights, right side calm deep teal clarity, clean empty negative space on top left. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "O142_manilow_shirt",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A bright glowing golden-amber T-shirt icon with a bold retro star emblem centered neatly. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O143_stage_cone",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A single sharp downward glowing coral-red theater spotlight cone illuminating a tiny dot. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O144_split_percent",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. Two clean contrasting pie-ring badges side by side: a big coral half-ring and a small teal quarter-slice. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O145_transparent_glass",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A sleek frosted glass shield turning crystal clear on one side with calm teal light passing through. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O146_self_megaphone",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A glowing amber megaphone pointed backward directly at a small silhouette brain. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O147_dacc_spark",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A minimalist side-profile brain glowing with a sharp coral-red lightning alarm dot at the upper center. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O148_cyberball",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. Three minimalist circular nodes in a triangle tossing a glowing teal ball while one node stays dark. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O149_pr_headset",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A sleek dark-slate headset with an amber radar dish spinning above it. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ]
+ ]
+}

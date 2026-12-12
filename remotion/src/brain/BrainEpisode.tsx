@@ -12,9 +12,22 @@ import { SHOTS as EP03 } from "./ep03/shots";
 import { SHOTS as EP04 } from "./ep04/shots";
 import { SHOTS as EP05 } from "./ep05/shots";
 import { SHOTS as EP06 } from "./ep06/shots";
+import { SHOTS as EP07 } from "./ep07/shots";
+import { SHOTS as EP08 } from "./ep08/shots";
+import { SHOTS as EP09 } from "./ep09/shots";
+import { SHOTS as EP10 } from "./ep10/shots";
+import { SHOTS as EP11 } from "./ep11/shots";
+import { SHOTS as EP12 } from "./ep12/shots";
+import { SHOTS as EP13 } from "./ep13/shots";
+import { SHOTS as EP14 } from "./ep14/shots";
+import { SHOTS as EP15 } from "./ep15/shots";
 
 /** Episode registry: add `epNN: SHOTS` when a new episode gets its own shots file (src/brain/epNN/shots.tsx). */
-const EPISODES: Record<string, Record<string, React.FC<ShotProps>>> = { ep01: EP01, ep02: EP02, ep03: EP03, ep04: EP04, ep05: EP05, ep06: EP06 };
+const EPISODES: Record<string, Record<string, React.FC<ShotProps>>> = {
+  ep01: EP01, ep02: EP02, ep03: EP03, ep04: EP04, ep05: EP05,
+  ep06: EP06, ep07: EP07, ep08: EP08, ep09: EP09, ep10: EP10,
+  ep11: EP11, ep12: EP12, ep13: EP13, ep14: EP14, ep15: EP15,
+};
 
 export type BItem = { id: string; chapter: string; chapterTitle: string; first: boolean; shot: string; show: string; start: number; dur: number };
 export type BrainEpisodeProps = { items: BItem[]; total: number; tail: number; withAudio: boolean; assets?: string[]; ep?: string };
@@ -41,6 +54,15 @@ const SELF_STAGED = new Set([
   "hook_notebook", "jam_24_crowd", "fmri_crash_24", "maximizer_trap", "step_funnel_two", "bridge_ep05",
   "hook_loved_goal", "graybiel_lab_2005", "schultz_1997", "rehook_love_paradox", "rehook_rewriter", "bridge_ep06",
   "hook_detox_fail", "merzenich_adult_gate", "rehook_grind_myth", "day3_boredom_walk", "day5_nsdr_pause", "bridge_season2_ep07",
+  "hook_awkward_room", "gilovich_2000", "rehook_why_hurts", "rehook_flip_lens", "step3_micro_flaw", "bridge_night_noise", "bridge_ep08",
+  "hook_two_am", "zeigarnik_1927", "rehook_cant_finish", "rehook_four_steps", "morning_clarity", "bridge_ep09",
+  "hook_argument_rush", "dunning_kruger_1999", "rehook_smart_people", "lawyer_brain_mode", "rehook_flip_soldier", "bridge_ep10",
+  "hook_smart_trap", "trap1_confirmation", "rehook_numbers_lie", "rehook_social_trap", "hygiene_60s_intro", "s2_complete_map", "bridge_ep11",
+  "hook_two_sec_room", "ambady_1993", "rehook_five_leaks", "rehook_calm_flip", "amy_warmth_trust", "wait_crowd_pressure", "bridge_ep12",
+  "hook_six_fingers", "asch_1951", "darley_latane_smoke", "rehook_creepy_scan", "rehook_how_defend", "shield4_first_dissenter", "collapse_friday_night", "bridge_ep13",
+  "hook_couch_monday", "porges_polyvagal", "rehook_sleep_fail", "rehook_what_works", "full_battery_morning", "energy_back_still_stuck", "bridge_ep14",
+  "hook_top_kid_freeze", "mueller_dweck_1998", "rehook_flat_anhedonia", "rehook_restart_joy", "habit4_unwatched_craft", "page_blank_still_blurry", "bridge_ep15",
+  "hook_reread_four", "delgado_2018_meta", "rehook_repair_possible", "rehook_eight_min", "step4_morning_teachback", "bridge_s3_outro",
 ]);
 const EPISODE_STAGE: Record<string, Record<string, { mood: StageMood; bgImg: string }>> = {
   ep01: {
@@ -97,6 +119,77 @@ const EPISODE_STAGE: Record<string, Record<string, { mood: StageMood; bgImg: str
     c6: { mood: "warm",  bgImg: "H6_spotlight_season2.jpg" },
     c7: { mood: "warm",  bgImg: "H5_nsdr_night_offload.jpg" },
   },
+  ep07: {
+    c1: { mood: "alert", bgImg: "H1_spotlight_crowd.jpg" },
+    c2: { mood: "mind",  bgImg: "H2_manilow_room.jpg" },
+    c3: { mood: "alert", bgImg: "H3_dacc_pain_alarm.jpg" },
+    c4: { mood: "lab",   bgImg: "H4_selfie_vs_outward.jpg" },
+    c5: { mood: "warm",  bgImg: "H6_midnight_tabs_ep08.jpg" },
+    c6: { mood: "warm",  bgImg: "H5_pratfall_warmth.jpg" },
+    c7: { mood: "warm",  bgImg: "H5_pratfall_warmth.jpg" },
+  },
+  ep08: {
+    c1: { mood: "alert", bgImg: "H1_two_am_tabs.jpg" },
+    c2: { mood: "mind",  bgImg: "H2_vienna_waiter.jpg" },
+    c3: { mood: "alert", bgImg: "H3_baumeister_plan.jpg" },
+    c4: { mood: "lab",   bgImg: "H4_rumination_vs_sigh.jpg" },
+    c5: { mood: "warm",  bgImg: "H6_wrong_cliff_ep09.jpg" },
+    c6: { mood: "warm",  bgImg: "H5_night_shutdown.jpg" },
+    c7: { mood: "warm",  bgImg: "H5_night_shutdown.jpg" },
+  },
+  ep09: {
+    c1: { mood: "alert", bgImg: "H1_courtroom_brain.jpg" },
+    c2: { mood: "mind",  bgImg: "H2_dunning_curve.jpg" },
+    c3: { mood: "alert", bgImg: "H3_fmri_rationalize.jpg" },
+    c4: { mood: "lab",   bgImg: "H4_soldier_vs_scout.jpg" },
+    c5: { mood: "warm",  bgImg: "H6_five_strings_ep10.jpg" },
+    c6: { mood: "warm",  bgImg: "H5_software_patch.jpg" },
+    c7: { mood: "warm",  bgImg: "H5_software_patch.jpg" },
+  },
+  ep10: {
+    c1: { mood: "alert", bgImg: "H1_five_puppet_traps.jpg" },
+    c2: { mood: "mind",  bgImg: "H2_wason_sunk_ski.jpg" },
+    c3: { mood: "alert", bgImg: "H3_wheel_and_plane.jpg" },
+    c4: { mood: "desk",  bgImg: "H4_attribution_spotlight.jpg" },
+    c5: { mood: "warm",  bgImg: "H6_season3_halo_ep11.jpg" },
+    c6: { mood: "warm",  bgImg: "H5_hygiene_checklist.jpg" },
+    c7: { mood: "warm",  bgImg: "H5_hygiene_checklist.jpg" },
+  },
+  ep11: {
+    c1: { mood: "alert", bgImg: "H1_two_second_halo.jpg" },
+    c2: { mood: "mind",  bgImg: "H2_ambady_warm_cold.jpg" },
+    c3: { mood: "alert", bgImg: "H3_five_power_leaks.jpg" },
+    c4: { mood: "lab",   bgImg: "H4_fiske_warm_strong.jpg" },
+    c5: { mood: "warm",  bgImg: "H5_crown_pause_calm.jpg" },
+  },
+  ep12: {
+    c1: { mood: "alert", bgImg: "H1_six_wrong_fingers.jpg" },
+    c2: { mood: "mind",  bgImg: "H2_smoke_room_crowd.jpg" },
+    c3: { mood: "alert", bgImg: "H3_berns_fmri_warp.jpg" },
+    c4: { mood: "lab",   bgImg: "H4_shield_four_check.jpg" },
+    c5: { mood: "warm",  bgImg: "H5_one_ally_unlock.jpg" },
+  },
+  ep13: {
+    c1: { mood: "alert", bgImg: "H1_couch_twelve_battery.jpg" },
+    c2: { mood: "mind",  bgImg: "H2_gas_brake_freeze.jpg" },
+    c3: { mood: "alert", bgImg: "H3_glymphatic_night_wash.jpg" },
+    c4: { mood: "lab",   bgImg: "H4_four_reset_gears.jpg" },
+    c5: { mood: "warm",  bgImg: "H5_recharged_morning.jpg" },
+  },
+  ep14: {
+    c1: { mood: "alert", bgImg: "H1_cracked_smart_badge.jpg" },
+    c2: { mood: "mind",  bgImg: "H2_dweck_split_paths.jpg" },
+    c3: { mood: "alert", bgImg: "H3_flat_spark_meter.jpg" },
+    c4: { mood: "lab",   bgImg: "H4_draft_zero_desk.jpg" },
+    c5: { mood: "warm",  bgImg: "H5_unwatched_play_glow.jpg" },
+  },
+  ep15: {
+    c1: { mood: "alert", bgImg: "H1_scroll_broken_page.jpg" },
+    c2: { mood: "mind",  bgImg: "H2_paper_vs_screen.jpg" },
+    c3: { mood: "alert", bgImg: "H3_testing_effect_bridge.jpg" },
+    c4: { mood: "lab",   bgImg: "H4_two_min_pen_pacer.jpg" },
+    c5: { mood: "warm",  bgImg: "H5_feynman_clarity_sun.jpg" },
+  },
 };
 
 const ShotPlayer: React.FC<{ ep: string; shots: Record<string, React.FC<ShotProps>>; shot: string; chapter: string; idx: number; d: number; durF: number }> = ({ ep, shots, shot, chapter, idx, d, durF }) => {
@@ -104,9 +197,15 @@ const ShotPlayer: React.FC<{ ep: string; shots: Record<string, React.FC<ShotProp
   const Fn = shots[shot];
   if (!Fn) throw new Error(`Unknown shot ${shot}`);
   const kind: TransitionKind = SHOT_TRANSITIONS[shot] ?? TRANS_CYCLE[idx % TRANS_CYCLE.length];
-  const enter = interpolate(f, [0, 0.28 * FPS], [0, 1], { extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
-  const exit = interpolate(f, [durF - 0.18 * FPS, durF], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const enter = idx === 0
+    ? 1
+    : interpolate(f, [0, 0.18 * FPS], [0, 1], { extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
+  const hookPunch = idx === 0
+    ? interpolate(f, [0, 0.22 * FPS], [1.05, 1], { extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) })
+    : null;
+  const exit = interpolate(f, [durF - 0.14 * FPS, durF], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   const transform =
+    hookPunch !== null ? `scale(${hookPunch})` :
     kind === "whip-left" ? `translateX(${(1 - enter) * 120}px)` :
     kind === "whip-up" ? `translateY(${(1 - enter) * 80}px)` :
     kind === "zoom-in" ? `scale(${0.93 + 0.07 * enter})` :

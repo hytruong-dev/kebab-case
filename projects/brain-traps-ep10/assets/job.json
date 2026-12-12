@@ -1,0 +1,110 @@
+{
+  "intro": "The attached image shows the MASCOT and exact flat 2D vector art style. We will generate 25 separate illustration assets for EP10 about 5 Cognitive Biases & Decision Hygiene. One image per message, NO TEXT anywhere.",
+  "chat": null,
+  "invariants": "STYLE for every image: flat 2D vector illustration, modern minimalist editorial infographic style (like Kurzgesagt), clean geometric shapes, crisp edges, subtle cel-shading, palette: deep navy #0F172A, slate #1E293B, warm amber #F59E0B, coral #F43F5E, off-white #F8FAFC, soft teal #2DD4BF, sky blue #38BDF8.",
+  "refs": [
+    "projects/brain-procrastination-ep01/assets/ref_mascot.png"
+  ],
+  "steps": [
+    [
+      "H1_five_puppet_traps",
+      "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Atmospheric dark navy editorial scene #0F172A: the charcoal-turtleneck mascot smiles cheerfully at a desk while five distinct glowing coral strings pull his hands onto flashing wrong buttons. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+    ],
+    [
+      "H2_wason_sunk_ski",
+      "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Clean split editorial diagram on deep navy #0F172A: on the left a magnifying glass highlights only matching amber blocks ignoring red X blocks; on the right a skier stubbornly skis into a storm cloud holding a torn ticket. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+    ],
+    [
+      "H3_wheel_and_plane",
+      "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Dramatic visual metaphor on deep navy #0F172A: a giant glowing rigged casino wheel labeled 65 looms over a tiny calculator while a dramatic coral paper airplane casts a giant shadow on a calm highway. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+    ],
+    [
+      "H4_attribution_spotlight",
+      "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Atmospheric social scene on deep navy #0F172A: a bright coral spotlight blames one silhouette person while hiding heavy slate boulders strapped to their back in the shadows. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+    ],
+    [
+      "H5_hygiene_checklist",
+      "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Crisp calm dark navy workspace #0F172A: a glowing teal four-step decision clipboard floats above clean balanced scales and clear sky-blue lenses. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+    ],
+    [
+      "H6_season3_halo_ep11",
+      "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Atmospheric wide perspective on deep navy #0F172A: a mysterious stranger silhouette steps forward glowing with a bright golden halo ring that hypnotizes tiny brain nodes, teasing Season 3. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+    ],
+    [
+      "T1_thumb_5_lies",
+      "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). YouTube thumbnail focal illustration on solid dark navy #0F172A: close-up of the mascot smiling unaware while five glowing coral puppet strings wrap around his wrists above glowing trap buttons, clean empty negative space on top left. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+    ],
+    [
+      "T2_thumb_anchor_trap",
+      "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). YouTube thumbnail focal illustration on solid dark navy #0F172A: dramatic glowing rigged golden wheel pulling a magnet straight into the mascot's forehead while five red trap icons orbit, clean empty negative space on top left. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+    ],
+    [
+      "T3_thumb_scissors",
+      "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). YouTube thumbnail focal illustration on solid dark navy #0F172A: glowing teal scissors slicing through five tangled coral puppet strings above a calm golden brain, clean empty negative space on top left. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+    ],
+    [
+      "O190_heuristic_bolt",
+      "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A fast glowing amber lightning arrow skipping across three dark-slate stepping stones. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+    ],
+    [
+      "O191_filter_sieve",
+      "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A sleek dark-slate funnel sieve letting glowing amber squares pass while blocking coral triangles. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+    ],
+    [
+      "O192_triplet_blocks",
+      "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. Three crisp glowing teal number tiles floating neatly beside a tiny coral test-cross. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+    ],
+    [
+      "O193_sunk_coins",
+      "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A stack of cracked dull grey coins sinking into a dark vortex beside a fresh golden coin. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+    ],
+    [
+      "O194_ski_ticket",
+      "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A torn coral-and-amber ski lift pass beside a tiny dark storm cloud. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+    ],
+    [
+      "O195_clean_slate",
+      "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A sparkling clean dark-slate chalkboard with a glowing teal fresh-start arrow. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+    ],
+    [
+      "O196_anchor_iron",
+      "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A heavy glowing coral boat anchor chained to a floating golden price tag. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+    ],
+    [
+      "O197_rigged_wheel",
+      "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A sleek dark-slate fortune wheel with a bright glowing amber pointer pin. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+    ],
+    [
+      "O198_vivid_tv",
+      "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A glowing coral television screen projecting a huge dramatic shark silhouette. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+    ],
+    [
+      "O199_base_rate_grid",
+      "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A tidy ten-by-ten grid of tiny slate dots with only two glowing teal dots. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+    ],
+    [
+      "O200_finger_blame",
+      "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A sharp coral pointing arrow aimed at a silhouette while hidden weights sit behind it. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+    ],
+    [
+      "O201_coin_essay",
+      "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A shiny flipping silver coin hovering above a dark-slate document page. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+    ],
+    [
+      "O202_invisible_bag",
+      "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A translucent glowing sky-blue backpack filled with heavy slate stones. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+    ],
+    [
+      "O203_hygiene_board",
+      "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A crisp dark-slate clipboard with four glowing teal checkmarks and a sixty-second timer. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+    ],
+    [
+      "O204_ten_ep_crown",
+      "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A sleek golden circular emblem with ten luminous teal star nodes around the rim. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+    ],
+    [
+      "O205_halo_ring",
+      "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A radiant floating golden halo ring hovering above a dark minimalist silhouette head. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+    ]
+  ]
+}

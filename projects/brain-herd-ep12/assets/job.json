@@ -1,0 +1,106 @@
+{
+  "intro": "The attached image shows the MASCOT and exact flat 2D vector art style. We will generate 24 separate illustration assets for EP12 about Social Conformity, fMRI Vision Warping & Subtle Manipulation. One image per message, NO TEXT anywhere.",
+  "chat": null,
+  "invariants": "STYLE for every image: flat 2D vector illustration, modern minimalist editorial infographic style (like Kurzgesagt), clean geometric shapes, crisp edges, subtle cel-shading, palette: deep navy #0F172A, slate #1E293B, warm amber #F59E0B, coral #F43F5E, off-white #F8FAFC, soft teal #2DD4BF, sky blue #38BDF8.",
+  "refs": [
+    "projects/brain-procrastination-ep01/assets/ref_mascot.png"
+  ],
+  "steps": [
+    [
+      "H1_six_wrong_fingers",
+      "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Atmospheric dark navy experimental room #0F172A: seven uniform dark-slate silhouettes point confidently at a crooked coral line while the lone charcoal-turtleneck mascot looks back at a clear true card in disbelief. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+    ],
+    [
+      "H2_smoke_room_crowd",
+      "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Clean editorial illustration on deep navy #0F172A: faint grey smoke creeps under a closed slate door while three seated figures stare calmly at phones ignoring the glowing coral alarm bell in the corner. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+    ],
+    [
+      "H3_berns_fmri_warp",
+      "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Dramatic neuroscience diagram on deep navy #0F172A: glowing side-profile human brain scan where external crowd echoes bend golden optic pathways while the central amygdala flashes sharp coral warning pulses. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+    ],
+    [
+      "H4_shield_four_check",
+      "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Clean serene tactical studio on deep navy #0F172A: the mascot holds up a luminous soft teal glass shield deflecting incoming coral arrows and billboard signs while checking calm notes on a clipboard. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+    ],
+    [
+      "H5_one_ally_unlock",
+      "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Warm triumphant editorial scene on deep navy #0F172A: one lone figure steps beside the mascot snapping bright teal clarity rings across a dim crowd as grey silhouettes slowly turn toward truth. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+    ],
+    [
+      "H6_couch_drain_ep13",
+      "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Atmospheric Season 3 cliffhanger on deep navy #0F172A: the mascot slumps deeply onto a slate sofa in front of a glowing cold TV screen while a giant brain battery overhead sits stuck pulsing red at low charge. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+    ],
+    [
+      "T1_thumb_herd_trap",
+      "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). YouTube thumbnail focal illustration on solid dark navy #0F172A: close-up on the right of five shadowed hands pointing aggressively at a warped red arrow while the charcoal-turtleneck mascot stares shocked holding one bright teal truth bar, clean empty negative space on top left. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+    ],
+    [
+      "T2_thumb_say_no",
+      "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). YouTube thumbnail focal illustration on solid dark navy #0F172A: dramatic glowing coral marionette puppet strings wrapping around a giant speech bubble while bright teal scissors hover ready to cut them, clean empty negative space on top left. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+    ],
+    [
+      "O222_asch_cards",
+      "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. Two crisp white-and-slate comparison cards showing one obvious short line and a tall mismatched line. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+    ],
+    [
+      "O223_seventy_five_ring",
+      "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A bold glowing coral circular progress ring stopped firmly at seventy-five percent. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+    ],
+    [
+      "O224_lone_ally",
+      "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A row of four grey silhouette pawns beside one bright glowing amber-and-teal standing pawn. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+    ],
+    [
+      "O225_smoke_door",
+      "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A dark-slate closed room door with wisps of curling grey mist creeping underneath. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+    ],
+    [
+      "O226_like_swarm",
+      "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A swarm of glowing coral thumb-up badges forming an overwhelming downward storm wave. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+    ],
+    [
+      "O227_optic_warp",
+      "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A calm glowing teal optical lens being bent sharply by a wavy red echo beam. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+    ],
+    [
+      "O228_amygdala_flare",
+      "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A minimalist deep-slate brain core flashing sharp urgent coral threat lightning. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+    ],
+    [
+      "O229_tiny_postcard",
+      "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A cute clean tiny teal postcard beside a massive towering coral yard billboard. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+    ],
+    [
+      "O230_stepping_ladder",
+      "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. Three ascending dark-slate stair steps turning from soft yellow at bottom to red warning on top. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+    ],
+    [
+      "O231_fake_deadline",
+      "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A dark-slate digital countdown timer flashing red urgent alarm sparks. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+    ],
+    [
+      "O232_isolated_mirror",
+      "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A sleek calm glowing sky-blue solo desk standing isolated inside a protective ring. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+    ],
+    [
+      "O233_cut_ladder",
+      "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. Luminous teal glass scissors slicing cleanly through a dotted red connection line. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+    ],
+    [
+      "O234_twentyfour_clock",
+      "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A calm teal round analog clock face glowing quietly with a clean twenty-four-hour arc. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+    ],
+    [
+      "O235_silent_ballot",
+      "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. Four sealed crisp off-white paper note cards hovering calmly above a dark slate table. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+    ],
+    [
+      "O236_truth_megaphone",
+      "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A calm bright teal question badge gently scattering heavy grey storm clouds. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+    ],
+    [
+      "O237_couch_battery",
+      "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A soft slate sofa silhouette paired with a low coral battery flashing twelve percent. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+    ]
+  ]
+}

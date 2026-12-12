@@ -1,0 +1,115 @@
+{
+ "total": 45.973,
+ "items": [
+  {
+   "id": "s12_01",
+   "chapter": "s12",
+   "chapterTitle": "[SHORT_12]",
+   "first": true,
+   "shot": "s12_01_hook",
+   "show": "75% AGREE WITH|AN OBVIOUS LIE.",
+   "start": 0.12,
+   "dur": 4.427,
+   "file": "vo/s12_01.wav"
+  },
+  {
+   "id": "s12_02",
+   "chapter": "s12",
+   "chapterTitle": "[SHORT_12]",
+   "first": false,
+   "shot": "s12_02_asch",
+   "show": "ASCH TEST:|7 ACTORS LIED.",
+   "start": 4.727,
+   "dur": 5.119,
+   "file": "vo/s12_02.wav"
+  },
+  {
+   "id": "s12_03",
+   "chapter": "s12",
+   "chapterTitle": "[SHORT_12]",
+   "first": false,
+   "shot": "s12_03_fmri",
+   "show": "CROWD PRESSURE|WARPS VISION.",
+   "start": 10.026,
+   "dur": 4.832,
+   "file": "vo/s12_03.wav"
+  },
+  {
+   "id": "s12_04",
+   "chapter": "s12",
+   "chapterTitle": "[SHORT_12]",
+   "first": false,
+   "shot": "s12_04_pain",
+   "show": "STANDING ALONE =|THREAT ALARM.",
+   "start": 15.037,
+   "dur": 4.841,
+   "file": "vo/s12_04.wav"
+  },
+  {
+   "id": "s12_05",
+   "chapter": "s12",
+   "chapterTitle": "[SHORT_12]",
+   "first": false,
+   "shot": "s12_05_door",
+   "show": "TINY YES →|4X COMPLIANCE.",
+   "start": 20.058,
+   "dur": 4.694,
+   "file": "vo/s12_05.wav"
+  },
+  {
+   "id": "s12_06",
+   "chapter": "s12",
+   "chapterTitle": "[SHORT_12]",
+   "first": false,
+   "shot": "s12_06_stanford",
+   "show": "17% JUMPED|TO 76% YES.",
+   "start": 24.932,
+   "dur": 5.17,
+   "file": "vo/s12_06.wav"
+  },
+  {
+   "id": "s12_07",
+   "chapter": "s12",
+   "chapterTitle": "[SHORT_12]",
+   "first": false,
+   "shot": "s12_07_shield1",
+   "show": "SHIELD 1 ·|DECIDE ALONE.",
+   "start": 30.282,
+   "dur": 4.026,
+   "file": "vo/s12_07.wav"
+  },
+  {
+   "id": "s12_08",
+   "chapter": "s12",
+   "chapterTitle": "[SHORT_12]",
+   "first": false,
+   "shot": "s12_08_shield2",
+   "show": "SHIELD 2 ·|24H QUARANTINE.",
+   "start": 34.487,
+   "dur": 4.085,
+   "file": "vo/s12_08.wav"
+  },
+  {
+   "id": "s12_09",
+   "chapter": "s12",
+   "chapterTitle": "[SHORT_12]",
+   "first": false,
+   "shot": "s12_09_ally",
+   "show": "SAVE THIS TO|STAY SHARP.",
+   "start": 38.753,
+   "dur": 4.298,
+   "file": "vo/s12_09.wav"
+  },
+  {
+   "id": "s12_10",
+   "chapter": "s12",
+   "chapterTitle": "[SHORT_12]",
+   "first": false,
+   "shot": "s12_10_cta",
+   "show": "HERD TRAP GUIDE|FULL VIDEO ↓",
+   "start": 43.231,
+   "dur": 2.562,
+   "file": "vo/s12_10.wav"
+  }
+ ]
+}

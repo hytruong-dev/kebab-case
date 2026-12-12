@@ -1,0 +1,325 @@
+{
+  "voice": {
+    "engine": "kokoro",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "tempo": 1.12
+  },
+  "chapters": [
+    {
+      "id": "c1",
+      "title": "Six Strangers & One Obvious Lie",
+      "sentences": [
+        {
+          "shot": "hook_six_fingers",
+          "say": "Imagine sitting in a bright room watching six strangers point straight at a mismatched line and calmly insist all of them match perfectly.",
+          "show": "6 people agree on an obvious lie"
+        },
+        {
+          "shot": "hook_say_yes",
+          "say": "Your eyes clearly see the truth, yet when the spotlight turns to you, seventy-five percent of intelligent adults swallow reality and nod with the crowd.",
+          "show": "75% swallow truth to blend in"
+        },
+        {
+          "shot": "hook_not_cowardice",
+          "say": "Worse, modern brain scans prove people are not merely pretending to be polite—social pressure physically warps what your visual cortex believes it sees.",
+          "show": "Peer pressure alters visual cortex"
+        },
+        {
+          "shot": "hook_promise",
+          "say": "In the next ten minutes, we explore Solomon Asch's conformity shock, Emory brain scans, Stanford's seventy-six percent compliance trick, and four shields against herd control.",
+          "show": "Asch + Emory fMRI · 4 Truth Shields"
+        },
+        {
+          "shot": "hook_daily_nudges",
+          "say": "Outside the lab, the exact same hardware drives viral bandwagons, overpriced bad purchases, and polite favors you swore you would never agree to.",
+          "show": "Same glitch drives daily compliance"
+        },
+        {
+          "shot": "hook_cost_autonomy",
+          "say": "When you outsource common sense to group pressure, you make career, money, and moral decisions that you regret the second you sit alone again.",
+          "show": "Regret hits once room empties"
+        },
+        {
+          "shot": "hook_office_table",
+          "say": "Inside modern offices, the same silence keeps smart engineers smiling politely while everyone signs off on an obviously flawed launch deadline.",
+          "show": "Rooms agree on flawed deadlines"
+        },
+        {
+          "shot": "hook_roadmap_herd",
+          "say": "Understanding why groups twist literal perception—and how manipulators stack tiny agreements—gives you rare mental independence anywhere.",
+          "show": "Decode herd warp + Micro-yes traps"
+        },
+        {
+          "shot": "hook_open_loop",
+          "say": "Let's step back into nineteen fifty-one to see how one simple three-line card broke critical thinking in front of everyone's eyes.",
+          "show": "1951: 3 lines break independent minds"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "title": "Asch Conformity & The Smoke-Filled Room",
+      "sentences": [
+        {
+          "shot": "asch_1951",
+          "say": "In nineteen fifty-one at Swarthmore College, psychologist Solomon Asch invited volunteers into what was disguised as a simple visual perception eye test.",
+          "show": "Solomon Asch (Swarthmore, 1951)"
+        },
+        {
+          "shot": "three_lines_test",
+          "say": "Participants looked at one target line and simply named which of three comparison bars matched its length—an answer so obvious people got ninety-nine percent right alone.",
+          "show": "99% accurate when answering alone"
+        },
+        {
+          "shot": "confederates_lie",
+          "say": "What the volunteer did not know was that all seven other people in the room were paid actors instructed to announce the exact same wrong line on twelve critical trials.",
+          "show": "7 paid actors unanimously lied"
+        },
+        {
+          "shot": "seventy_five_stat",
+          "say": "Three out of four participants conformed to the group's false answer at least once, bending against their own clear eyesight thirty-seven percent of the time overall.",
+          "show": "75% conformed · 37% total error"
+        },
+        {
+          "shot": "one_ally_cuts_80",
+          "say": "Yet here is the hopeful surprise: adding just one single dissenting ally who also spoke the true letter slashed conformity by roughly eighty percent overnight.",
+          "show": "1 lone ally cuts conformity by 80%"
+        },
+        {
+          "shot": "darley_latane_smoke",
+          "say": "Years later, John Darley and Bibb Latané put students into a waiting room and secretly pumped white smoke underneath the locked door.",
+          "show": "Darley & Latané (1968): Smoke Room"
+        },
+        {
+          "shot": "smoke_stat_compare",
+          "say": "When alone, seventy-five percent jumped up and reported the hazard; when surrounded by two calm actors staring at magazines, only ten percent moved even as fog thickened.",
+          "show": "75% alone vs 10% in passive crowd"
+        },
+        {
+          "shot": "pluralistic_ignorance",
+          "say": "Psychologists call this Pluralistic Ignorance: everyone silently assumes that because nobody else is panicking, there must be nothing actually wrong.",
+          "show": "Pluralistic Ignorance paralyzes rooms"
+        },
+        {
+          "shot": "social_proof_shortcut",
+          "say": "In unfamiliar uncertainty, human brains default to Social Proof—using crowd behavior as a lazy compass instead of analyzing the raw evidence yourself.",
+          "show": "Social proof replaces raw logic"
+        },
+        {
+          "shot": "echo_chamber_digital",
+          "say": "Online, thousands of visible likes, comments, and trending badges simulate an entire stadium nodding at once before you ever finish reading a headline.",
+          "show": "Like counters simulate stadium consensus"
+        },
+        {
+          "shot": "public_vs_private",
+          "say": "Crucially, when Asch allowed volunteers to write answers privately on paper instead of speaking out loud, conformity collapsed immediately—proving social gaze was the trap.",
+          "show": "Private paper vote erased conformity"
+        },
+        {
+          "shot": "groupthink_janis",
+          "say": "Yale psychologist Irving Janis documented how cohesive expert committees silence doubt until entire institutions walk blindly into avoidable disasters.",
+          "show": "Irving Janis: Expert Groupthink trap"
+        },
+        {
+          "shot": "algorithmic_conformity",
+          "say": "Scrolling an endless stream of identical opinions activates the exact same crowd-calibration circuits Asch triggered around a wooden table.",
+          "show": "Feeds replicate wooden-table conformity"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "title": "fMRI Warping & Foot-in-the-Door Tricks",
+      "sentences": [
+        {
+          "shot": "rehook_creepy_scan",
+          "say": "Wait—were Asch's volunteers merely lying out loud to avoid looking weird, or did the pressure actually reach deeper into perception itself?",
+          "show": "RE-HOOK: Pretending or hallucinating?"
+        },
+        {
+          "shot": "berns_2005_fmri",
+          "say": "In two thousand five, Emory neuroscientist Gregory Berns put Asch's exact geometric test inside a functional MRI scanner to watch brains in real time.",
+          "show": "Gregory Berns (Emory, 2005 fMRI)"
+        },
+        {
+          "shot": "visual_cortex_warp",
+          "say": "When subjects yielded to the wrong crowd, the posterior parietal and occipital visual networks lit up differently—the crowd genuinely twisted how their brains perceived the shape.",
+          "show": "Group pressure twisted visual networks"
+        },
+        {
+          "shot": "amygdala_pain_stand",
+          "say": "Meanwhile, participants who stayed independent and defied the group showed sharp bursts of activity in the right amygdala—the brain's raw emotional threat hub.",
+          "show": "Defying crowds triggers amygdala pain"
+        },
+        {
+          "shot": "ancient_banishment",
+          "say": "To an ancestral mammal brain, disagreeing visibly with the whole clan carries the same biological panic signal as walking alone into dark predator territory.",
+          "show": "Standing alone = Ancestral survival threat"
+        },
+        {
+          "shot": "foot_in_door_1966",
+          "say": "Skilled persuaders weaponize a quieter sibling trick discovered by Stanford researchers Jonathan Freedman and Scott Fraser in nineteen sixty-six.",
+          "show": "Freedman & Fraser (Stanford, 1966)"
+        },
+        {
+          "shot": "safe_driving_stat",
+          "say": "When researchers asked suburban homeowners directly to plant a huge ugly Drive Carefully billboard on their front lawn, only seventeen percent agreed.",
+          "show": "Cold big ask: Only 17% said yes"
+        },
+        {
+          "shot": "tiny_card_ladder",
+          "say": "However, neighbors who first agreed two weeks earlier to stick a tiny three-inch Safe Driver postcard in their window later said yes to the giant billboard seventy-six percent of the time.",
+          "show": "Tiny postcard → 76% big billboard"
+        },
+        {
+          "shot": "consistency_trap",
+          "say": "This Foot-in-the-Door loop works because saying yes once rewires your self-image to 'I am someone who supports this'—locking you into future demands.",
+          "show": "Small yes rewires identity toward more"
+        },
+        {
+          "shot": "reciprocity_guilt",
+          "say": "Pair that with tiny unearned favors or urgent group consensus—'Everybody already chipped in'—and polite people pay high prices just to dodge momentary friction.",
+          "show": "Fake guilt + urgency = Compliance"
+        },
+        {
+          "shot": "critical_thinking_decay",
+          "say": "Notice the cumulative cost: every unexamined bandwagon weakens independent prefrontal judgment until critical thinking turns into silent reflex mimicry.",
+          "show": "Repeated compliance weakens logic"
+        },
+        {
+          "shot": "bandwagon_pricing",
+          "say": "Retailers copy this digitally with flashing banners claiming eighty-four other shoppers already have the exact item inside their carts tonight.",
+          "show": "'84 viewing now' fakes crowd consensus"
+        },
+        {
+          "shot": "door_in_face_pair",
+          "say": "A sibling tactic asks an outrageously big favor you refuse first, then smoothly swaps in a smaller secondary demand that now feels tiny and guilty to decline.",
+          "show": "Huge first ask makes ask #2 feel cheap"
+        },
+        {
+          "shot": "false_urgency_bell",
+          "say": "Whenever a salesperson, peer group, or viral post tries to rush your answer inside ten seconds, they are betting System One will sign before System Two wakes up.",
+          "show": "Rushed deadlines bypass System 2"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "title": "4 Shields Against Herd Control & Manipulation",
+      "sentences": [
+        {
+          "shot": "rehook_how_defend",
+          "say": "So how do you keep clear independent judgment without turning cynical, paranoid, or needlessly combative with normal friends?",
+          "show": "LATE RE-HOOK: 4 anti-herd shields"
+        },
+        {
+          "shot": "shield1_isolated_truth",
+          "say": "Shield One: Run the Isolated-Truth Test—ask silently, 'If zero people were watching and nobody knew what everyone else picked, would I still choose this?'",
+          "show": "SHIELD 1 · Isolated-Truth mental filter"
+        },
+        {
+          "shot": "erase_like_counts",
+          "say": "Removing visible crowd applause mentally exposes weak logic instantly, turning loud bandwagon pressure back into plain numbers.",
+          "show": "Hide applause to weigh bare facts"
+        },
+        {
+          "shot": "shield2_step_ladder",
+          "say": "Shield Two: Spot the Micro-Yes Ladder—whenever a tiny harmless favor suddenly escalates into a bigger commitment, evaluate request two as if request one never happened.",
+          "show": "SHIELD 2 · Sever Step 1 from Step 2"
+        },
+        {
+          "shot": "pre_suasion_check",
+          "say": "Saying 'I helped earlier, yet this next piece does not fit my week' breaks the Foot-in-the-Door lock cleanly without awkward hostility.",
+          "show": "Breaks commitment lock politely"
+        },
+        {
+          "shot": "shield3_24h_quarantine",
+          "say": "Shield Three: Enforce a Twenty-Four-Hour Cooling Quarantine on all high-stakes group calls—say 'Let me check numbers offline and message tomorrow.'",
+          "show": "SHIELD 3 · 24-hour offline quarantine"
+        },
+        {
+          "shot": "time_cools_amygdala",
+          "say": "Walking out of the room drops Berns' amygdala alarm completely within twenty minutes, letting cold prefrontal math review the offer unhurried.",
+          "show": "20 min alone drops crowd alarm"
+        },
+        {
+          "shot": "shield4_first_dissenter",
+          "say": "Shield Four: Ask one calm open question—'What evidence would change our assumption here?'—to become the single ally who frees half the room to speak up.",
+          "show": "SHIELD 4 · 1 calm question frees room"
+        },
+        {
+          "shot": "asch_ally_power",
+          "say": "Remember Asch's hidden finding: one calm dissenting voice slashes group conformity by eighty percent because everyone else was quietly doubting too.",
+          "show": "1 honest voice breaks false consensus"
+        },
+        {
+          "shot": "steelman_no_aggression",
+          "say": "Combine this with Episode Nine's Scout Mindset: question assumptions with gentle curiosity rather than sarcasm, and peers respect rather than resent you.",
+          "show": "Curious questions > Cynical attacks"
+        },
+        {
+          "shot": "write_before_vote",
+          "say": "In team meetings, encourage everyone to write their view silently on paper before speaking out loud—preventing the loudest first speaker from anchoring the table.",
+          "show": "Silent notes before group talk"
+        },
+        {
+          "shot": "pre_commit_notebook",
+          "say": "Carrying three written decision criteria inside your phone notes lets you score any sudden pitch against your own math rather than group energy.",
+          "show": "Check offers against written criteria"
+        },
+        {
+          "shot": "red_team_habit",
+          "say": "Healthy teams assign one rotating Devil's Advocate for ten minutes so questioning a popular idea feels like helpful engineering instead of personal treason.",
+          "show": "Assigned Red-Team frees honest debate"
+        },
+        {
+          "shot": "say_no_graceful",
+          "say": "Saying 'That sounds thoughtful, yet I am going to hold off for now' ends polite pressure calmly without inviting endless bargaining.",
+          "show": "Clean calm refusal ends pressure"
+        },
+        {
+          "shot": "mental_sovereignty",
+          "say": "Within days of practicing these four shields, you stop waking up wondering why you volunteered time and energy to priorities that were never yours.",
+          "show": "Protect your calendar and mind"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "title": "From Social Pressure to Fake Weekend Exhaustion",
+      "sentences": [
+        {
+          "shot": "calm_independence",
+          "say": "When calm internal poise meets herd immunity, both your daily relationships and your tough decisions become dramatically cleaner.",
+          "show": "Social poise + Herd immunity"
+        },
+        {
+          "shot": "lone_courage_payoff",
+          "say": "Standing calmly on independent math takes five uncomfortable seconds—yet spares months fixing decisions you never believed in.",
+          "show": "5s courage saves months of regret"
+        },
+        {
+          "shot": "collapse_friday_night",
+          "say": "Yet notice a strange puzzle after any intense week of navigating people, decisions, and work: you finally cancel every plan and collapse onto the couch all Sunday.",
+          "show": "All weekend spent resting..."
+        },
+        {
+          "shot": "monday_still_drained",
+          "say": "You sleep eight hours, watch comfort shows, and barely lift a finger—only to wake up Monday morning feeling heavier and foggier than Friday afternoon.",
+          "show": "Yet Monday feels MORE drained"
+        },
+        {
+          "shot": "freeze_teaser",
+          "say": "Why can lying still on a couch for four hours secretly leave your nervous system MORE exhausted than an afternoon of real work?",
+          "show": "Why 'resting' burns battery to 12%"
+        },
+        {
+          "shot": "bridge_ep13",
+          "say": "In Episode Thirteen, we unpack why passive screen rest traps your brain in Functional Freeze—and the exact nervous-system reset that actually restores 100% energy.",
+          "show": "NEXT: Why 'Resting' Fails You (EP13)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "voice": {
+    "engine": "kokoro",
+    "voice": "am_michael",
+    "speed": 1.14,
+    "tempo": 1.08
+  },
+  "chapters": [
+    {
+      "id": "s7",
+      "title": "[SHORT_07]",
+      "sentences": [
+        {
+          "shot": "s7_01_hook",
+          "say": "Your brain exaggerates how much people notice your awkward moments.",
+          "show": "NOBODY IS WATCHING|LIKE YOU THINK."
+        },
+        {
+          "shot": "s7_02_cornell",
+          "say": "Cornell researchers sent students into a room wearing an embarrassing shirt.",
+          "show": "CORNELL SHIRT|EXPERIMENT."
+        },
+        {
+          "shot": "s7_03_stat",
+          "say": "Students guessed fifty percent stared—only twenty-three percent even noticed.",
+          "show": "GUESSED 50% ·|ONLY 23% NOTICED."
+        },
+        {
+          "shot": "s7_04_busy",
+          "say": "Everyone else in the room is too busy staring at their own mental spotlight.",
+          "show": "EVERYONE WATCHES|THEIR OWN STAGE."
+        },
+        {
+          "shot": "s7_05_pain",
+          "say": "Still, UCLA scans show social rejection hits the exact same brain region as physical pain.",
+          "show": "REJECTION HITS|PAIN CIRCUITS."
+        },
+        {
+          "shot": "s7_06_tax",
+          "say": "Monitoring yourself like a live camera splits focus and drains your social battery.",
+          "show": "SELF-WATCHING|DRAINS YOUR RAM."
+        },
+        {
+          "shot": "s7_07_fix1",
+          "say": "Fix one: flip your attention outward within five seconds by noticing two details about them.",
+          "show": "FLIP THE LENS|OUTWARD IN 5s."
+        },
+        {
+          "shot": "s7_08_fix2",
+          "say": "Fix two: small human slips actually boost likability through the Pratfall Effect.",
+          "show": "SMALL FLAWS|BUILD WARMTH."
+        },
+        {
+          "shot": "s7_09_rule",
+          "say": "Nobody remembers your phrasing next week—only how relaxed you made them feel.",
+          "show": "5-DAY RULE:|DROP PERFECTION."
+        },
+        {
+          "shot": "s7_10_cta",
+          "say": "Watch the full Spotlight Effect breakdown on CurioShift below.",
+          "show": "FULL SPOTLIGHT GUIDE|ON CURIOSHIFT ↓"
+        }
+      ]
+    }
+  ]
+}

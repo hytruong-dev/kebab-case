@@ -1,0 +1,46 @@
+{
+ "intro": "The attached image shows the MASCOT and exact flat 2D vector art style. We will generate 25 separate illustration assets for EP09 about Dunning-Kruger, Motivated Reasoning & Scout Mindset. One image per message, NO TEXT anywhere.",
+ "chat": "https://gemini.google.com/app/94d88dbbba3c9bbf",
+ "invariants": "STYLE for every image: flat 2D vector illustration, modern minimalist editorial infographic style (like Kurzgesagt), clean geometric shapes, crisp edges, subtle cel-shading, palette: deep navy #0F172A, slate #1E293B, warm amber #F59E0B, coral #F43F5E, off-white #F8FAFC, soft teal #2DD4BF, sky blue #38BDF8.",
+ "refs": [
+  "projects/brain-procrastination-ep01/assets/ref_mascot.png"
+ ],
+ "steps": [
+  [
+   "T3_thumb_scout",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). YouTube thumbnail focal illustration on solid dark navy #0F172A: dramatic close-up of a glowing coral blindfold ripping open to reveal luminous teal clarity eyes and sharp geometric map lines, clean empty negative space on top left. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "O174_gavel_shield",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A sleek dark-slate courtroom gavel colliding with a glowing coral defense shield. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O175_percentile_bar",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. Two vertical glowing bars side by side: a tiny coral 12% bar and a tall overconfident amber 62% bar. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O176_lemon_camera",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A cute glowing yellow lemon slice beside a dark-slate security camera lens. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O177_zipper_diagram",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A sleek metallic zipper icon with a glowing teal magnifying glass revealing intricate hidden gears inside. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O178_fmri_dark_front",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A side-profile brain with a dark unplugged frontal lobe and a glowing coral center. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O179_excuse_pill",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A glowing golden-amber dopamine capsule labeled with a tiny shield emblem. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O180_dissonance_crack",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. Two opposing glowing puzzle plates—one coral, one teal—grinding together with sparks. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O181_iq_maze",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A tall glowing golden staircase leading in circles inside a clever dark-slate maze. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ]
+ ]
+}

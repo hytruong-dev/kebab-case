@@ -1,0 +1,42 @@
+{
+ "intro": "The attached image shows the MASCOT and exact flat 2D vector art style. We will generate 25 separate illustration assets for EP10 about 5 Cognitive Biases & Decision Hygiene. One image per message, NO TEXT anywhere.",
+ "chat": "https://gemini.google.com/app/2ef7982f02155c94",
+ "invariants": "STYLE for every image: flat 2D vector illustration, modern minimalist editorial infographic style (like Kurzgesagt), clean geometric shapes, crisp edges, subtle cel-shading, palette: deep navy #0F172A, slate #1E293B, warm amber #F59E0B, coral #F43F5E, off-white #F8FAFC, soft teal #2DD4BF, sky blue #38BDF8.",
+ "refs": [
+  "projects/brain-procrastination-ep01/assets/ref_mascot.png"
+ ],
+ "steps": [
+  [
+   "H1_five_puppet_traps",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Atmospheric dark navy editorial scene #0F172A: the charcoal-turtleneck mascot smiles cheerfully at a desk while five distinct glowing coral strings pull his hands onto flashing wrong buttons. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H2_wason_sunk_ski",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Clean split editorial diagram on deep navy #0F172A: on the left a magnifying glass highlights only matching amber blocks ignoring red X blocks; on the right a skier stubbornly skis into a storm cloud holding a torn ticket. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H3_wheel_and_plane",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Dramatic visual metaphor on deep navy #0F172A: a giant glowing rigged casino wheel labeled 65 looms over a tiny calculator while a dramatic coral paper airplane casts a giant shadow on a calm highway. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H4_attribution_spotlight",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Atmospheric social scene on deep navy #0F172A: a bright coral spotlight blames one silhouette person while hiding heavy slate boulders strapped to their back in the shadows. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H5_hygiene_checklist",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Crisp calm dark navy workspace #0F172A: a glowing teal four-step decision clipboard floats above clean balanced scales and clear sky-blue lenses. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H6_season3_halo_ep11",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Atmospheric wide perspective on deep navy #0F172A: a mysterious stranger silhouette steps forward glowing with a bright golden halo ring that hypnotizes tiny brain nodes, teasing Season 3. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "T1_thumb_5_lies",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). YouTube thumbnail focal illustration on solid dark navy #0F172A: close-up of the mascot smiling unaware while five glowing coral puppet strings wrap around his wrists above glowing trap buttons, clean empty negative space on top left. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "T2_thumb_anchor_trap",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). YouTube thumbnail focal illustration on solid dark navy #0F172A: dramatic glowing rigged golden wheel pulling a magnet straight into the mascot's forehead while five red trap icons orbit, clean empty negative space on top left. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ]
+ ]
+}

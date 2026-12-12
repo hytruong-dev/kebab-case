@@ -1,0 +1,66 @@
+{
+  "voice": {
+    "engine": "kokoro",
+    "voice": "am_michael",
+    "speed": 1.14,
+    "tempo": 1.08
+  },
+  "chapters": [
+    {
+      "id": "s12",
+      "title": "[SHORT_12]",
+      "sentences": [
+        {
+          "shot": "s12_01_hook",
+          "say": "Why do seventy-five percent of smart adults agree out loud with an obvious lie?",
+          "show": "75% AGREE WITH|AN OBVIOUS LIE."
+        },
+        {
+          "shot": "s12_02_asch",
+          "say": "In Solomon Asch's experiment, seven actors named the wrong line on a simple eye test.",
+          "show": "ASCH TEST:|7 ACTORS LIED."
+        },
+        {
+          "shot": "s12_03_fmri",
+          "say": "Emory brain scans later proved the crowd literally bends your visual cortex perception.",
+          "show": "CROWD PRESSURE|WARPS VISION."
+        },
+        {
+          "shot": "s12_04_pain",
+          "say": "Standing alone triggers the amygdala—making disagreement feel like ancient danger.",
+          "show": "STANDING ALONE =|THREAT ALARM."
+        },
+        {
+          "shot": "s12_05_door",
+          "say": "Worse, persuaders use Foot-in-the-Door: one tiny yes boosts big compliance fourfold.",
+          "show": "TINY YES →|4X COMPLIANCE."
+        },
+        {
+          "shot": "s12_06_stanford",
+          "say": "Stanford saw giant lawn-sign consent jump from seventeen percent to seventy-six percent.",
+          "show": "17% JUMPED|TO 76% YES."
+        },
+        {
+          "shot": "s12_07_shield1",
+          "say": "Break it cleanly: ask if you would still agree alone with zero people watching.",
+          "show": "SHIELD 1 ·|DECIDE ALONE."
+        },
+        {
+          "shot": "s12_08_shield2",
+          "say": "Enforce a twenty-four-hour offline pause before saying yes in group heat.",
+          "show": "SHIELD 2 ·|24H QUARANTINE."
+        },
+        {
+          "shot": "s12_09_ally",
+          "say": "One honest voice slashes conformity eighty percent. Save this to stay sharp.",
+          "show": "SAVE THIS TO|STAY SHARP."
+        },
+        {
+          "shot": "s12_10_cta",
+          "say": "Watch the full Herd Trap breakdown on CurioShift.",
+          "show": "HERD TRAP GUIDE|FULL VIDEO ↓"
+        }
+      ]
+    }
+  ]
+}

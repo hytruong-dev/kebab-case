@@ -1,0 +1,315 @@
+{
+  "voice": {
+    "engine": "kokoro",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "tempo": 1.12
+  },
+  "chapters": [
+    {
+      "id": "c1",
+      "title": "The Blind Confidence Glitch",
+      "sentences": [
+        {
+          "shot": "hook_argument_rush",
+          "say": "You are ten seconds into a debate, a fact appears that quietly proves you wrong, and instead of updating your view, your chest tightens and your brain immediately hunts for a comeback.",
+          "show": "Wrong fact appears · Brain hunts comeback"
+        },
+        {
+          "shot": "hook_weird_reward",
+          "say": "Even stranger, winning an argument using shaky logic feels weirdly satisfying—like a small chemical victory lap inside your own skull.",
+          "show": "Defending an error feels like winning"
+        },
+        {
+          "shot": "hook_not_stubborn",
+          "say": "You are not uniquely arrogant; every human brain runs two built-in distortion engines called the Dunning-Kruger Illusion and Motivated Reasoning.",
+          "show": "Dunning-Kruger + Motivated Reasoning"
+        },
+        {
+          "shot": "hook_promise",
+          "say": "In the next ten minutes, we unpack Cornell's famous competence gap, Emory University's fMRI argument scans, and four Scout Mindset habits that turn wrong turns into rapid skill.",
+          "show": "Cornell + Emory fMRI · 4 Scout Habits"
+        },
+        {
+          "shot": "hook_cost_blindness",
+          "say": "When your ego treats every mistake like a physical attack, you stop learning after age twenty-five while staying one hundred percent confident in outdated mental maps.",
+          "show": "Ego defense stalls learning"
+        },
+        {
+          "shot": "hook_preview_map",
+          "say": "Let's look inside the brain's hidden courtroom to see why ignorance feels like certainty—and why changing your mind triggers a literal dopamine reward when you refuse to budge.",
+          "show": "Inside the brain's hidden courtroom"
+        },
+        {
+          "shot": "hook_comment_wars",
+          "say": "Whether it happens in a boardroom, at a family dinner, or in a comment thread, nobody ever pauses mid-sentence to say, 'Wait—my data is shaky.'",
+          "show": "Nobody pauses mid-argument to check"
+        },
+        {
+          "shot": "hook_why_study",
+          "say": "Understanding why certainty feels so good—and why errors hide from the person making them—is the fastest way to upgrade your judgment.",
+          "show": "Upgrade judgment by spotting blind spots"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "title": "Cornell 1999: Why Beginners Feel Like Experts",
+      "sentences": [
+        {
+          "shot": "dunning_kruger_1999",
+          "say": "In nineteen ninety-nine, Cornell psychologists David Dunning and Justin Kruger tested students on humor, logical reasoning, and English grammar.",
+          "show": "Dunning & Kruger (Cornell, 1999)"
+        },
+        {
+          "shot": "bottom_quartile_stat",
+          "say": "Participants scoring in the bottom twelfth percentile on actual logic tests estimated their own performance at the sixty-second percentile—more than five times higher than reality.",
+          "show": "Scored 12th %ile · Estimated 62nd %ile"
+        },
+        {
+          "shot": "double_curse",
+          "say": "Dunning called this the Double Curse: the exact cognitive skills required to produce a correct answer are the same skills needed to recognize when an answer is wrong.",
+          "show": "Double Curse: Blind to own errors"
+        },
+        {
+          "shot": "mount_stupid_curve",
+          "say": "On a skill curve, knowing just enough jargon creates a steep peak of false confidence, while real mastery reveals how huge the surrounding ocean actually is.",
+          "show": "Early jargon spawns false peak"
+        },
+        {
+          "shot": "expert_underestimate",
+          "say": "Ironically, top performers in the Cornell study slightly underestimated their rank because they assumed tasks that felt easy to them were equally easy for everyone else.",
+          "show": "Experts underestimate their edge"
+        },
+        {
+          "shot": "metacognition_gap",
+          "say": "Metacognition—the brain's ability to audit its own thinking—only turns on once you have suffered enough real feedback to map your own blind spots.",
+          "show": "Real feedback builds metacognition"
+        },
+        {
+          "shot": "lemon_juice_origin",
+          "say": "The study was inspired by a nineteen ninety-five bank robber who rubbed lemon juice on his face believing it would make him invisible to security cameras, just like invisible ink.",
+          "show": "1995 lemon-juice bank robber case"
+        },
+        {
+          "shot": "calibration_unlock",
+          "say": "Crucially, when Dunning gave the lowest-scoring group brief formal training in logic, their accuracy rose—and their inflated self-estimates finally dropped into reality.",
+          "show": "Training shrinks false confidence"
+        },
+        {
+          "shot": "social_media_echo",
+          "say": "Today, thirty-second explainer clips hand everyone the vocabulary of expertise without the calibration scars, turning every comment section into Mount Confidence.",
+          "show": "30s clips mimic mastery without scars"
+        },
+        {
+          "shot": "illusion_of_depth",
+          "say": "Yale psychologist Frank Keil proved this with the Illusion of Explanatory Depth: people rate their understanding of zippers or toilets at seven out of ten until asked to draw how they work.",
+          "show": "Yale: Illusion of Explanatory Depth"
+        },
+        {
+          "shot": "four_quartiles_chart",
+          "say": "When Dunning and Kruger plotted all four quartiles, the bottom group wildly overshot reality while the top group stayed modest and calibrated.",
+          "show": "Bottom quartile overshot by 50 pts"
+        },
+        {
+          "shot": "jargon_trap",
+          "say": "Learning five impressive technical words creates an illusion of mastery because your brain mistakes recognizing terms for understanding underlying mechanics.",
+          "show": "Recognizing words ≠ Understanding"
+        },
+        {
+          "shot": "keil_helicopter_test",
+          "say": "In Frank Keil's Yale experiments, confident adults suddenly stalled halfway through explaining how a simple helicopter or flush toilet actually works.",
+          "show": "Simple objects expose shallow maps"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "title": "Emory fMRI: Why Defending Lies Releases Dopamine",
+      "sentences": [
+        {
+          "shot": "rehook_smart_people",
+          "say": "Wait—if Dunning-Kruger mainly traps beginners, why do brilliant scientists, doctors, and executives also fight dirty to defend beliefs that are demonstrably false?",
+          "show": "RE-HOOK: Why do smart brains double down?"
+        },
+        {
+          "shot": "westen_2006_fmri",
+          "say": "In two thousand six, Emory University neuroscientist Drew Westen placed committed partisans inside an fMRI scanner and fed them blatant contradictions from their favorite leaders.",
+          "show": "Drew Westen (Emory, 2006 fMRI)"
+        },
+        {
+          "shot": "dlpfc_silent",
+          "say": "Shockingly, the dorsolateral prefrontal cortex—the brain's cold, logical reasoning engine—went virtually silent while processing the contradiction.",
+          "show": "Cold logic cortex went silent"
+        },
+        {
+          "shot": "amygdala_striatum",
+          "say": "Instead, the insula and amygdala lit up with genuine threat distress, followed immediately by a surge in the ventral striatum reward center the moment the brain invented an excuse.",
+          "show": "Excuse triggers Striatum reward surge"
+        },
+        {
+          "shot": "rationalization_drug",
+          "say": "Your brain literally hits you with a tiny burst of relief dopamine not for finding the truth, but for successfully protecting your tribal identity from embarrassment.",
+          "show": "Dopamine rewards protecting ego"
+        },
+        {
+          "shot": "festinger_1957",
+          "say": "Leon Festinger named this Cognitive Dissonance in nineteen fifty-seven: when reality clashes with identity, changing reality's story feels cheaper than rewriting who you think you are.",
+          "show": "Festinger (1957): Cognitive Dissonance"
+        },
+        {
+          "shot": "lawyer_brain_mode",
+          "say": "Author Julia Galef calls this Soldier Mindset—your intellect stops acting like a scientist seeking maps and turns into a defense attorney burying bad evidence.",
+          "show": "Julia Galef: Soldier vs Scout Mindset"
+        },
+        {
+          "shot": "identity_fusion",
+          "say": "The deeper a belief ties into your status, career, or friend group, the harder your amygdala guards it with confirmation bias.",
+          "show": "Status beliefs trigger threat guards"
+        },
+        {
+          "shot": "smart_rationalizer",
+          "say": "Worse, higher IQ does not automatically cure Soldier Mindset—smarter brains simply invent more sophisticated, airtight rationalizations for their favorite mistakes.",
+          "show": "High IQ builds prettier excuses"
+        },
+        {
+          "shot": "cost_of_defending",
+          "say": "Winning an argument feels great for ninety seconds, yet staying married to a broken mental map quietly costs you years of bad career, health, and relationship bets.",
+          "show": "90s ego win · Years of bad bets"
+        },
+        {
+          "shot": "tribal_brain_ancestry",
+          "say": "Evolutionarily, being right about objective physics mattered less for daily survival than staying loyal to your tribe's shared story.",
+          "show": "Tribal loyalty beat objective math"
+        },
+        {
+          "shot": "motivate_search_bias",
+          "say": "When motivated reasoning turns on, your brain asks 'Can I believe this?' for friendly claims, and 'Must I believe this?' for threatening facts.",
+          "show": "'Can I?' vs 'Must I?' double standard"
+        },
+        {
+          "shot": "backfire_friction",
+          "say": "Shoving raw statistics at a defensive brain rarely persuades; it simply forces their inner defense attorney to work overtime.",
+          "show": "Raw facts trigger defense attorney"
+        },
+        {
+          "shot": "cortisol_ego_hit",
+          "say": "Admitting 'I was wrong' triggers a brief social-pain flare in the insula—unless you deliberately retrain what updating means.",
+          "show": "Ego updates hurt unless reframed"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "title": "How to Build a Scout Mindset",
+      "sentences": [
+        {
+          "shot": "rehook_flip_soldier",
+          "say": "So how do you rewire your brain to feel curious—not threatened—the exact second someone points out a flaw in your thinking?",
+          "show": "LATE RE-HOOK: Make updates feel good"
+        },
+        {
+          "shot": "step1_detach_ego",
+          "say": "Habit One: Separate your identity from your current draft—treat every opinion as Version One Point Zero software waiting for a patch, never as a permanent tattoo.",
+          "show": "HABIT 1 · Beliefs = v1.0 Software"
+        },
+        {
+          "shot": "version_language",
+          "say": "Notice the wording shift: saying 'My current working hypothesis is' keeps prefrontal curiosity open, whereas 'I am the kind of person who' locks the courtroom doors.",
+          "show": "'Working hypothesis' keeps cortex open"
+        },
+        {
+          "shot": "step2_steelman",
+          "say": "Habit Two: Run the Steelman Test—before rebutting an opponent, summarize their strongest argument cleanly until they would say, 'Yes, that is exactly my point.'",
+          "show": "HABIT 2 · Steelman before rebuttal"
+        },
+        {
+          "shot": "steelman_proof",
+          "say": "When you can articulate the opposing case better than your opponent can, your amygdala stands down because understanding feels like strength, not surrender.",
+          "show": "Steelmanning signals high status"
+        },
+        {
+          "shot": "step3_falsify",
+          "say": "Habit Three: Ask the Karl Popper question—'What single piece of real evidence would convince me I am wrong?'—before you argue.",
+          "show": "HABIT 3 · Define your falsifier upfront"
+        },
+        {
+          "shot": "unfalsifiable_trap",
+          "say": "If no possible evidence could ever change your mind, you are no longer holding a reasoned view; you are protecting a tribal badge.",
+          "show": "Zero falsifier = Tribal badge"
+        },
+        {
+          "shot": "step4_probability",
+          "say": "Habit Four: Replace binary 'right or wrong' labels with percentages—say 'I am seventy percent confident' instead of 'I am certain.'",
+          "show": "HABIT 4 · Think in % probabilities"
+        },
+        {
+          "shot": "tetlock_superforecasters",
+          "say": "Philip Tetlock's multi-year Superforecaster research proved that people who update predictions in small three-to-five percent increments crush rigid experts in real-world accuracy.",
+          "show": "Tetlock: Small % updates beat experts"
+        },
+        {
+          "shot": "celebrate_update",
+          "say": "Finally, reward yourself out loud when you catch an error early—tag updating your map with a tiny dopamine smile just like BJ Fogg's habit rule.",
+          "show": "Reward catching errors early"
+        },
+        {
+          "shot": "scout_curiosity_shift",
+          "say": "A Scout does not want one side to win; a Scout wants the most accurate map of the terrain before walking across it.",
+          "show": "Scout goal: Accurate terrain map"
+        },
+        {
+          "shot": "pre_mortem_tool",
+          "say": "Psychologist Gary Klein recommends a Pre-Mortem: imagine your project failed one year from now and write three likely reasons why—before you launch.",
+          "show": "Gary Klein: Pre-Mortem before launch"
+        },
+        {
+          "shot": "brier_score_habit",
+          "say": "Tracking a few predictions in a private notes app reveals over months where your intuition shines and where your confidence runs hot.",
+          "show": "Track predictions to calibrate gut"
+        },
+        {
+          "shot": "gratitude_for_catch",
+          "say": "Saying 'Good catch—thanks for updating my map' turns potential embarrassment into visible intellectual confidence.",
+          "show": "'Good catch' = High-status calm"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "title": "From Ego Defense to Decision Hygiene & Episode 10",
+      "sentences": [
+        {
+          "shot": "scout_payoff",
+          "say": "Once updating feels like upgrading your operating system instead of losing a fight, you learn twice as fast with half the social friction.",
+          "show": "Scout Mindset = 2× faster upgrades"
+        },
+        {
+          "shot": "invisible_traps_wait",
+          "say": "Yet even the calmest Scout Mindset still walks straight into hidden cognitive traps baked into how human memory and numbers work.",
+          "show": "Wait: Smart Scouts still hit 5 traps"
+        },
+        {
+          "shot": "five_traps_teaser",
+          "say": "Why do random wheel numbers skew your salary negotiation, why do you pour extra years into failing projects, and why do plane crashes scare us more than daily risks?",
+          "show": "Anchors · Sunk Costs · Vivid Lies"
+        },
+        {
+          "shot": "bridge_ep10",
+          "say": "In Episode Ten—our Season Two Finale—we expose the Five Mental Traps Quietly Sabotaging Smart Brains Daily, plus a sixty-second Decision Hygiene Checklist.",
+          "show": "NEXT: 5 Mental Traps (EP10)"
+        },
+        {
+          "shot": "map_over_ego",
+          "say": "Every time you trade a fragile ego win for a sharper mental map, your future decisions compound quietly in your favor.",
+          "show": "Sharper maps compound every year"
+        },
+        {
+          "shot": "smart_blunders_still",
+          "say": "Still, even a humble Scout Mindset can get ambushed when numbers, prices, and dramatic headlines exploit built-in hardware shortcuts.",
+          "show": "Hardware shortcuts still ambush Scouts"
+        }
+      ]
+    }
+  ]
+}

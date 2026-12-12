@@ -20,9 +20,10 @@ const OUT = join(P, "audio", "vo");
 mkdirSync(RAW, { recursive: true });
 mkdirSync(OUT, { recursive: true });
 
-const GAP_SENTENCE = 0.35; // pause after each sentence
+const isShort = /short/i.test(P);
+const GAP_SENTENCE = script.gapSentence ?? (isShort ? 0.18 : 0.35); // tighter pacing for Shorts
 const GAP_CHAPTER = 2.2; // extra pause at chapter boundaries: room for the torn-paper chapter card
-const LEAD = 0.8; // silence before the first word (a caption at 0s looks pre-existing)
+const LEAD = script.lead ?? (isShort ? 0.12 : 0.8); // Shorts start voice immediately at 0.12s to prevent 0-2s swipe-away
 
 const items = [];
 for (const ch of script.chapters)

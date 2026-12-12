@@ -1,0 +1,115 @@
+{
+ "total": 46.219,
+ "items": [
+  {
+   "id": "s15_01",
+   "chapter": "s15",
+   "chapterTitle": "[SHORT_15]",
+   "first": true,
+   "shot": "s15_01_hook",
+   "show": "RE-READ 4 TIMES·|RETAINED ZERO?",
+   "start": 0.12,
+   "dur": 4.187,
+   "file": "vo/s15_01.wav"
+  },
+  {
+   "id": "s15_02",
+   "chapter": "s15",
+   "chapterTitle": "[SHORT_15]",
+   "first": false,
+   "shot": "s15_02_fscan",
+   "show": "FEEDS TRAINED|F-SCAN CIRCUITS.",
+   "start": 4.487,
+   "dur": 5.583,
+   "file": "vo/s15_02.wav"
+  },
+  {
+   "id": "s15_03",
+   "chapter": "s15",
+   "chapterTitle": "[SHORT_15]",
+   "first": false,
+   "shot": "s15_03_google",
+   "show": "GOOGLE EFFECT|DUMPS MEMORY.",
+   "start": 10.249,
+   "dur": 5.091,
+   "file": "vo/s15_03.wav"
+  },
+  {
+   "id": "s15_04",
+   "chapter": "s15",
+   "chapterTitle": "[SHORT_15]",
+   "first": false,
+   "shot": "s15_04_meta",
+   "show": "171,000 READERS:|PAPER WINS.",
+   "start": 15.52,
+   "dur": 4.994,
+   "file": "vo/s15_04.wav"
+  },
+  {
+   "id": "s15_05",
+   "chapter": "s15",
+   "chapterTitle": "[SHORT_15]",
+   "first": false,
+   "shot": "s15_05_step1",
+   "show": "STEP 1 ·|02:00 BOOK TIMER.",
+   "start": 20.694,
+   "dur": 4.754,
+   "file": "vo/s15_05.wav"
+  },
+  {
+   "id": "s15_06",
+   "chapter": "s15",
+   "chapterTitle": "[SHORT_15]",
+   "first": false,
+   "shot": "s15_06_pen",
+   "show": "STEP 2 ·|PEN PACER GUIDE.",
+   "start": 25.629,
+   "dur": 3.696,
+   "file": "vo/s15_06.wav"
+  },
+  {
+   "id": "s15_07",
+   "chapter": "s15",
+   "chapterTitle": "[SHORT_15]",
+   "first": false,
+   "shot": "s15_07_recall",
+   "show": "STEP 3 ·|10s CLOSED RECALL.",
+   "start": 29.505,
+   "dur": 4.218,
+   "file": "vo/s15_07.wav"
+  },
+  {
+   "id": "s15_08",
+   "chapter": "s15",
+   "chapterTitle": "[SHORT_15]",
+   "first": false,
+   "shot": "s15_08_testing",
+   "show": "RECALL BEATS|REREAD BY 50%.",
+   "start": 33.903,
+   "dur": 4.176,
+   "file": "vo/s15_08.wav"
+  },
+  {
+   "id": "s15_09",
+   "chapter": "s15",
+   "chapterTitle": "[SHORT_15]",
+   "first": false,
+   "shot": "s15_09_save",
+   "show": "SAVE THIS|8-MIN REWIRE.",
+   "start": 38.259,
+   "dur": 4.298,
+   "file": "vo/s15_09.wav"
+  },
+  {
+   "id": "s15_10",
+   "chapter": "s15",
+   "chapterTitle": "[SHORT_15]",
+   "first": false,
+   "shot": "s15_10_cta",
+   "show": "MEMORY REWIRE|FULL VIDEO ↓",
+   "start": 42.737,
+   "dur": 3.302,
+   "file": "vo/s15_10.wav"
+  }
+ ]
+}

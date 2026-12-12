@@ -347,6 +347,184 @@ export const StageSpotlight = obj<P>("O139_stage_spotlight", 300, 280);
 export const ReceptorsUp = obj<P>("O140_receptors_up", 300, 270);
 export const Season1Compass = obj<P>("O141_season1_compass", 290, 290);
 
+/* ---------- EP07 spotlight-effect objects (Gemini assets) ---------- */
+export const ManilowShirt = obj<P>("O142_manilow_shirt", 290, 280);
+export const StageCone = obj<P>("O143_stage_cone", 290, 290);
+export const SplitPercent = obj<P>("O144_split_percent", 310, 250);
+export const TransparentGlass = obj<P>("O145_transparent_glass", 290, 280);
+export const SelfMegaphone = obj<P>("O146_self_megaphone", 300, 260);
+export const DaccSpark = obj<P & { t?: number }>("O147_dacc_spark", 290, 270, {
+  under: (p) => <circle r={145} fill={C.coral} opacity={0.16 + 0.08 * Math.sin((p.t ?? 0) * 6)} />,
+});
+export const Cyberball = obj<P>("O148_cyberball", 290, 280);
+export const PrHeadset = obj<P>("O149_pr_headset", 290, 270);
+export const CameraFlip = obj<P>("O150_camera_flip", 290, 270);
+export const NameTag = obj<P>("O151_name_tag", 290, 270);
+export const ThirdPerson = obj<P>("O152_third_person", 310, 260);
+export const CoffeeSpill = obj<P>("O153_coffee_spill", 280, 270);
+export const CalendarFive = obj<P>("O154_calendar_five", 290, 270);
+export const BatterySocial = obj<P>("O155_battery_social", 250, 300);
+export const TwoAmClock = obj<P & { t?: number }>("O156_two_am_clock", 290, 250, {
+  under: (p) => <circle r={140} fill={C.coral} opacity={0.14 + 0.08 * Math.sin((p.t ?? 0) * 6)} />,
+});
+export const OpenBrowserTab = obj<P>("O157_open_browser_tab", 310, 270);
+
+/* ---------- EP08 zeigarnik-noise objects (Gemini assets) ---------- */
+export const UnpaidTicket = obj<P>("O158_unpaid_ticket", 280, 290);
+export const PaidReceipt = obj<P>("O159_paid_receipt", 270, 290);
+export const TensionBell = obj<P & { t?: number }>("O160_tension_bell", 280, 270, {
+  under: (p) => <circle r={140} fill={C.coral} opacity={0.16 + 0.08 * Math.sin((p.t ?? 0) * 7)} />,
+});
+export const DmnNetwork = obj<P>("O161_dmn_network", 300, 270);
+export const MidnightFeed = obj<P>("O162_midnight_feed", 240, 310);
+export const PlanCheckbox = obj<P>("O163_plan_checkbox", 300, 260);
+export const VagueCloud = obj<P>("O164_vague_cloud", 300, 260);
+export const ChatterWave = obj<P>("O165_chatter_wave", 290, 280);
+export const PaperDump = obj<P>("O166_paper_dump", 290, 280);
+export const ThreeBuckets = obj<P>("O167_three_buckets", 320, 240);
+export const WorrySlot = obj<P>("O168_worry_slot", 290, 270);
+export const BreathLungs = obj<P>("O169_breath_lungs", 290, 280);
+export const ClosedTabs = obj<P>("O170_closed_tabs", 310, 260);
+export const MorningSunDesk = obj<P>("O171_morning_sun_desk", 300, 260);
+export const EgoShieldClash = obj<P>("O172_ego_shield_clash", 310, 260);
+export const CliffPeak = obj<P>("O173_cliff_peak", 300, 280);
+
+/* ---------- EP09 dunning-kruger objects (Gemini assets) ---------- */
+export const GavelShield = obj<P>("O174_gavel_shield", 300, 270);
+export const PercentileBar = obj<P>("O175_percentile_bar", 290, 280);
+export const LemonCamera = obj<P>("O176_lemon_camera", 300, 260);
+export const ZipperDiagram = obj<P>("O177_zipper_diagram", 290, 280);
+export const FmriDarkFront = obj<P>("O178_fmri_dark_front", 290, 270);
+export const ExcusePill = obj<P>("O179_excuse_pill", 280, 260);
+export const DissonanceCrack = obj<P>("O180_dissonance_crack", 300, 260);
+export const IqMaze = obj<P>("O181_iq_maze", 290, 280);
+export const SoftwareV1 = obj<P>("O182_software_v1", 290, 270);
+export const SteelmanGear = obj<P>("O183_steelman_gear", 300, 270);
+export const FalsifyTarget = obj<P>("O184_falsify_target", 290, 280);
+export const PercentDial = obj<P>("O185_percent_dial", 280, 280);
+export const ForecasterChart = obj<P>("O186_forecaster_chart", 310, 260);
+export const HappyPatch = obj<P>("O187_happy_patch", 290, 270);
+export const AnchorWheel = obj<P>("O188_anchor_wheel", 290, 290);
+export const PuppetStrings = obj<P>("O189_puppet_strings", 300, 280);
+
+/* ---------- EP10 mental-traps objects (Gemini assets) ---------- */
+export const HeuristicBolt = obj<P>("O190_heuristic_bolt", 300, 260);
+export const FilterSieve = obj<P>("O191_filter_sieve", 290, 280);
+export const TripletBlocks = obj<P>("O192_triplet_blocks", 310, 250);
+export const SunkCoins = obj<P>("O193_sunk_coins", 300, 270);
+export const SkiTicket = obj<P>("O194_ski_ticket", 290, 270);
+export const CleanSlate = obj<P>("O195_clean_slate", 300, 270);
+export const AnchorIron = obj<P>("O196_anchor_iron", 290, 280);
+export const RiggedWheel = obj<P>("O197_rigged_wheel", 290, 290);
+export const VividTv = obj<P>("O198_vivid_tv", 300, 260);
+export const BaseRateGrid = obj<P>("O199_base_rate_grid", 290, 280);
+export const FingerBlame = obj<P>("O200_finger_blame", 300, 260);
+export const CoinEssay = obj<P>("O201_coin_essay", 280, 280);
+export const InvisibleBag = obj<P>("O202_invisible_bag", 280, 290);
+export const HygieneBoard = obj<P>("O203_hygiene_board", 290, 290);
+export const TenEpCrown = obj<P>("O204_ten_ep_crown", 290, 290);
+export const HaloRing = obj<P>("O205_halo_ring", 290, 280);
+
+/* ---------- EP11 halo-effect objects (Gemini assets) ---------- */
+export const TwoSecTimer = obj<P & { t?: number }>("O206_two_sec_timer", 290, 290, {
+  under: (p) => <circle r={145} fill={C.amber} opacity={0.14 + 0.08 * Math.sin((p.t ?? 0) * 6)} />,
+});
+export const HaloLens = obj<P>("O207_halo_lens", 290, 280);
+export const MuteScreen = obj<P>("O208_mute_screen", 300, 260);
+export const WarmColdReel = obj<P>("O209_warm_cold_reel", 310, 250);
+export const AccentWave = obj<P>("O210_accent_wave", 310, 250);
+export const SorryStamp = obj<P>("O211_sorry_stamp", 280, 280);
+export const HedgeScissors = obj<P>("O212_hedge_scissors", 290, 270);
+export const UptalkCurve = obj<P>("O213_uptalk_curve", 300, 260);
+export const SilentPauseOrb = obj<P>("O214_silent_pause_orb", 280, 280);
+export const OverexplainStack = obj<P>("O215_overexplain_stack", 310, 260);
+export const ShrinkingChair = obj<P>("O216_shrinking_chair", 270, 290);
+export const GratitudeBadge = obj<P>("O217_gratitude_badge", 280, 280);
+export const DownwardArrow = obj<P>("O218_downward_arrow", 290, 260);
+export const VerdictCard = obj<P>("O219_verdict_card", 280, 280);
+export const WarmthCompass = obj<P>("O220_warmth_compass", 290, 280);
+export const CrowdConform = obj<P>("O221_crowd_conform", 310, 260);
+
+/* ---------- EP12 herd-conformity objects (Gemini assets) ---------- */
+export const AschCards = obj<P>("O222_asch_cards", 310, 260);
+export const SeventyFiveRing = obj<P>("O223_seventy_five_ring", 280, 280);
+export const LoneAlly = obj<P>("O224_lone_ally", 310, 250);
+export const SmokeDoor = obj<P>("O225_smoke_door", 280, 290);
+export const LikeSwarm = obj<P>("O226_like_swarm", 300, 270);
+export const OpticWarp = obj<P>("O227_optic_warp", 300, 260);
+export const AmygdalaFlare = obj<P & { t?: number }>("O228_amygdala_flare", 280, 280, {
+  under: (p) => <circle r={140} fill={C.coral} opacity={0.16 + 0.08 * Math.sin((p.t ?? 0) * 6)} />,
+});
+export const TinyPostcard = obj<P>("O229_tiny_postcard", 310, 260);
+export const SteppingLadder = obj<P>("O230_stepping_ladder", 290, 280);
+export const FakeDeadline = obj<P>("O231_fake_deadline", 290, 260);
+export const IsolatedMirror = obj<P>("O232_isolated_mirror", 290, 280);
+export const CutLadder = obj<P>("O233_cut_ladder", 300, 260);
+export const TwentyFourClock = obj<P>("O234_twentyfour_clock", 280, 280);
+export const SilentBallot = obj<P>("O235_silent_ballot", 300, 260);
+export const TruthMegaphone = obj<P>("O236_truth_megaphone", 300, 260);
+export const CouchBattery = obj<P>("O237_couch_battery", 310, 250);
+
+/* ---------- EP13 fake-rest objects (Gemini assets) ---------- */
+export const BatteryTwelve = obj<P & { t?: number }>("O238_battery_twelve", 250, 300, {
+  under: (p) => <circle r={135} fill={C.coral} opacity={0.16 + 0.08 * Math.sin((p.t ?? 0) * 6)} />,
+});
+export const GasBrake = obj<P>("O239_gas_brake", 300, 260);
+export const FreezeCube = obj<P>("O240_freeze_cube", 280, 280);
+export const GuiltCloud = obj<P>("O241_guilt_cloud", 290, 260);
+export const BlueGlare = obj<P>("O242_blue_glare", 260, 300);
+export const GlymphWave = obj<P>("O243_glymph_wave", 310, 260);
+export const SonnentagGrid = obj<P>("O244_sonnentag_grid", 280, 280);
+export const TactileBowl = obj<P>("O245_tactile_bowl", 300, 260);
+export const SprintSpark = obj<P>("O246_sprint_spark", 290, 270);
+export const VagalScale = obj<P>("O247_vagal_scale", 310, 250);
+export const BriskWalk = obj<P>("O248_brisk_walk", 300, 250);
+export const NsdrMask = obj<P>("O249_nsdr_mask", 300, 250);
+export const DimLamp = obj<P>("O250_dim_lamp", 270, 290);
+export const ThreeSighs = obj<P>("O251_three_sighs", 300, 260);
+export const BatteryHundred = obj<P>("O252_battery_hundred", 250, 300);
+export const CrackedTrophy = obj<P>("O253_cracked_trophy", 270, 290);
+
+/* ---------- EP14 gifted-freeze objects (Gemini assets) ---------- */
+export const GoldAPlus = obj<P>("O254_gold_a_plus", 270, 290);
+export const BlankPageLock = obj<P>("O255_blank_page_lock", 270, 290);
+export const PraiseBubbles = obj<P>("O256_praise_bubbles", 310, 250);
+export const EasyVsSteep = obj<P>("O257_easy_vs_steep", 310, 260);
+export const NinetyDial = obj<P>("O258_ninety_dial", 280, 280);
+export const HiddenScorecard = obj<P>("O259_hidden_scorecard", 290, 270);
+export const ImposterScale = obj<P>("O260_imposter_scale", 300, 260);
+export const FlatDopamine = obj<P>("O261_flat_dopamine", 310, 250);
+export const CriticLoupe = obj<P>("O262_critic_loupe", 290, 280);
+export const DraftZeroPad = obj<P>("O263_draft_zero_pad", 290, 280);
+export const RepGrid30 = obj<P>("O264_rep_grid_30", 290, 280);
+export const OneMmWin = obj<P>("O265_one_mm_win", 300, 260);
+export const PrivateClay = obj<P>("O266_private_clay", 290, 270);
+export const SparkBulb = obj<P & { t?: number }>("O267_spark_bulb", 270, 290, {
+  under: (p) => <circle r={135} fill={C.amber} opacity={0.16 + 0.08 * Math.sin((p.t ?? 0) * 5)} />,
+});
+export const ArmorShed = obj<P>("O268_armor_shed", 290, 280);
+export const BlurryTextPage = obj<P>("O269_blurry_text_page", 290, 270);
+
+/* ---------- EP15 memory-rewire objects (Gemini assets) ---------- */
+export const BlurParagraph = obj<P>("O270_blur_paragraph", 280, 290);
+export const WetCementBook = obj<P>("O271_wet_cement_book", 300, 260);
+export const FScanZigzag = obj<P>("O272_f_scan_zigzag", 260, 300);
+export const PaperBookGlow = obj<P>("O273_paper_book_glow", 310, 260);
+export const GoogleCloudLeak = obj<P>("O274_google_cloud_leak", 300, 270);
+export const TwoMinDial = obj<P & { t?: number }>("O275_two_min_dial", 280, 280, {
+  under: (p) => <circle r={140} fill={C.amber} opacity={0.16 + 0.08 * Math.sin((p.t ?? 0) * 6)} />,
+});
+export const DelayedHill = obj<P>("O276_delayed_hill", 310, 260);
+export const ClosedBookRecall = obj<P>("O277_closed_book_recall", 290, 270);
+export const SynapseGlue = obj<P>("O278_synapse_glue", 300, 260);
+export const ThreeIndexCards = obj<P>("O279_three_index_cards", 300, 270);
+export const SpatialCornerMap = obj<P>("O280_spatial_corner_map", 290, 270);
+export const HallwayWallPhone = obj<P>("O281_hallway_wall_phone", 300, 270);
+export const PenPacerTrack = obj<P>("O282_pen_pacer_track", 310, 250);
+export const MarginPencil = obj<P>("O283_margin_pencil", 290, 270);
+export const FourteenDayLadder = obj<P>("O284_fourteen_day_ladder", 310, 260);
+export const Season3Compass = obj<P>("O285_season3_compass", 290, 290);
+
 /** O22 balance scale (900x692, w=560). Pans sit around (±174, 58); props rest INSIDE the pans instead of floating above ropes. */
 export const Scale: React.FC<P & { tilt?: number; left?: React.ReactNode; right?: React.ReactNode }> = ({ tilt = 0, left, right, ...p }) => {
   const a = tilt * 7;

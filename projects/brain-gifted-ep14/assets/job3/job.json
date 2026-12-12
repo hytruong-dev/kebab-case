@@ -1,0 +1,42 @@
+{
+ "intro": "The attached image shows the MASCOT and exact flat 2D vector art style. We will generate 24 separate illustration assets for EP14 about Gifted-Kid Burnout, Identity Threat & Anhedonia. One image per message, NO TEXT anywhere.",
+ "chat": "https://gemini.google.com/app/7178c219c28fca0d",
+ "invariants": "STYLE for every image: flat 2D vector illustration, modern minimalist editorial infographic style (like Kurzgesagt), clean geometric shapes, crisp edges, subtle cel-shading, palette: deep navy #0F172A, slate #1E293B, warm amber #F59E0B, coral #F43F5E, off-white #F8FAFC, soft teal #2DD4BF, sky blue #38BDF8.",
+ "refs": [
+  "projects/brain-procrastination-ep01/assets/ref_mascot.png"
+ ],
+ "steps": [
+  [
+   "O262_critic_loupe",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A harsh coral magnifying glass glaring down onto a tiny imperfect rough sketch. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O263_draft_zero_pad",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A cheerful dark-slate sketchpad filled with bold bright teal messy loops and stars. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O264_rep_grid_30",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A clean thirty-square checkmark grid card glowing halfway filled in bright warm amber. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O265_one_mm_win",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A bright glowing sky-blue ruler showing a tiny gleaming golden step forward. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O266_private_clay",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A peaceful teal ceramic mug and wooden modeling loop far from any camera lens. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O267_spark_bulb",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A bright transparent glass lightbulb bursting back alive with glowing golden neural filaments. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O268_armor_shed",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. Heavy cracked grey iron shoulder armor lifting gently away from a warm glowing core. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O269_blurry_text_page",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. An open off-white book page whose bottom half dissolves into drifting coral static dots. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ]
+ ]
+}

@@ -1,0 +1,28 @@
+"""Compose CurioShift EP08 High-CTR final thumbnail."""
+import os
+from PIL import Image, ImageDraw, ImageFont
+
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
+src = os.path.join(ROOT, "remotion/public/brain/ep08/T1_thumb_47_tabs.jpg")
+out_dir = os.path.join(ROOT, "out/thumbnails")
+os.makedirs(out_dir, exist_ok=True)
+
+im = Image.open(src).convert("RGBA").resize((1280, 720), Image.Resampling.LANCZOS)
+draw = ImageDraw.Draw(im)
+
+font_candidates = [
+    r"C:\Windows\Fonts\ariblk.ttf",
+    r"C:\Windows\Fonts\seguibl.ttf",
+    r"C:\Windows\Fonts\arialbd.ttf",
+    r"C:\Windows\Fonts\impact.ttf",
+]
+fpath = next((p for p in font_candidates if os.path.exists(p)), None)
+f_big = ImageFont.truetype(fpath, 88) if fpath else ImageFont.load_default()
+
+draw.text((54, 54), '47 OPEN', font=f_big, fill="#F8FAFC", stroke_width=7, stroke_fill="#0B1120")
+draw.text((54, 158), 'TABS.', font=f_big, fill='#F59E0B', stroke_width=7, stroke_fill="#0B1120")
+draw.rounded_rectangle([58, 280, 410, 300], radius=6, fill="#F43F5E")
+
+out_jpg = os.path.join(out_dir, 'curioshift_ep08_thumbnail_final.jpg')
+im.convert("RGB").save(out_jpg, quality=94)
+print(f"Saved {out_jpg}")

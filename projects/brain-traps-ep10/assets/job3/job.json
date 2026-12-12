@@ -1,0 +1,42 @@
+{
+ "intro": "The attached image shows the MASCOT and exact flat 2D vector art style. We will generate 25 separate illustration assets for EP10 about 5 Cognitive Biases & Decision Hygiene. One image per message, NO TEXT anywhere.",
+ "chat": "https://gemini.google.com/app/4490ac38ba1f29fc",
+ "invariants": "STYLE for every image: flat 2D vector illustration, modern minimalist editorial infographic style (like Kurzgesagt), clean geometric shapes, crisp edges, subtle cel-shading, palette: deep navy #0F172A, slate #1E293B, warm amber #F59E0B, coral #F43F5E, off-white #F8FAFC, soft teal #2DD4BF, sky blue #38BDF8.",
+ "refs": [
+  "projects/brain-procrastination-ep01/assets/ref_mascot.png"
+ ],
+ "steps": [
+  [
+   "O198_vivid_tv",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A glowing coral television screen projecting a huge dramatic shark silhouette. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O199_base_rate_grid",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A tidy ten-by-ten grid of tiny slate dots with only two glowing teal dots. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O200_finger_blame",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A sharp coral pointing arrow aimed at a silhouette while hidden weights sit behind it. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O201_coin_essay",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A shiny flipping silver coin hovering above a dark-slate document page. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O202_invisible_bag",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A translucent glowing sky-blue backpack filled with heavy slate stones. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O203_hygiene_board",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A crisp dark-slate clipboard with four glowing teal checkmarks and a sixty-second timer. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O204_ten_ep_crown",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A sleek golden circular emblem with ten luminous teal star nodes around the rim. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ],
+  [
+   "O205_halo_ring",
+   "Same flat 2D vector style, line weight, and colour palette as the earlier images in this chat. A radiant floating golden halo ring hovering above a dark minimalist silhouette head. Square 1:1. Isolated single subject centered with generous margin. BACKGROUND: every pixel that is not the subject is ONE flat solid pure chroma-key green (#00FF00) right up to all four edges: no gradient, no shadow on the green, no green glow, no green inside the subject. No text, no letters, no numbers."
+  ]
+ ]
+}

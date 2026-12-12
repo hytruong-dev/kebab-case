@@ -1,0 +1,42 @@
+{
+ "intro": "The attached image shows the MASCOT and exact flat 2D vector art style. We will generate 25 separate illustration assets for EP08 about The Zeigarnik Effect & 2 AM Overthinking. One image per message, NO TEXT anywhere.",
+ "chat": "https://gemini.google.com/app/9cf1f2d91984a74f",
+ "invariants": "STYLE for every image: flat 2D vector illustration, modern minimalist editorial infographic style (like Kurzgesagt), clean geometric shapes, crisp edges, subtle cel-shading, palette: deep navy #0F172A, slate #1E293B, warm amber #F59E0B, coral #F43F5E, off-white #F8FAFC, soft teal #2DD4BF, sky blue #38BDF8.",
+ "refs": [
+  "projects/brain-procrastination-ep01/assets/ref_mascot.png"
+ ],
+ "steps": [
+  [
+   "H1_two_am_tabs",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Atmospheric dark navy bedroom scene #0F172A: the charcoal-turtleneck mascot lies wide awake on a pillow at 2:07 AM while dozens of glowing amber and coral browser tabs float above his head. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H2_vienna_waiter",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Clean editorial cafe illustration on deep navy #0F172A: a minimalist waiter carries a glowing amber tray of order tickets while paid receipts fade into calm dark mist behind him. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H3_baumeister_plan",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Dramatic cognitive diagram on deep navy #0F172A: a screaming coral alarm bell inside a glowing brain immediately turns calm and silent the moment a golden pen writes a concrete time on a notepad. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H4_rumination_vs_sigh",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Atmospheric split-screen illustration on deep navy #0F172A: left side tangled coral thought spirals spiking cortisol; right side serene sky-blue exhale waves settling a glowing brain. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H5_night_shutdown",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Serene focused dark navy desk scene #0F172A: a sleek bedside lamp shines on a closed dark-slate notebook with three tidy checkmarks while a calm golden moon rises outside. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "H6_wrong_cliff_ep09",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). Atmospheric wide perspective on deep navy #0F172A: the charcoal-turtleneck mascot stands blindfolded with a confident thumbs-up on a tiny peak right beside a massive hidden canyon cliff. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "T1_thumb_47_tabs",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). YouTube thumbnail focal illustration on solid dark navy #0F172A: dramatic close-up of the exhausted mascot staring wide-eyed at night while dozens of glowing coral and amber browser tabs swarm behind him, clean empty negative space on top left. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ],
+  [
+   "T2_thumb_2am_loop",
+   "Use the attached reference image for style, line weight, palette, and the exact mascot character (if shown). YouTube thumbnail focal illustration on solid dark navy #0F172A: dramatic glowing red 2:00 AM digital clock beside a tangled glowing coral brain knot over a dark pillow, clean empty negative space on top left. 16:9 landscape, FULL-BLEED edge to edge, no frame, no border, no vignette. Solid flat dark navy blue background #0F172A. No text, no letters, no numbers."
+  ]
+ ]
+}
